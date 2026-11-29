@@ -2,8 +2,8 @@
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="utf-8">
-<meta name="app-version" content="3.6">
-<script>window.MASARI_VERSION="3.6";window.MASARI_BUILD="2 نوفمبر 2026";</script>
+<meta name="app-version" content="3.7">
+<script>window.MASARI_VERSION="3.7";window.MASARI_BUILD="29 نوفمبر 2026";</script>
 <meta name="viewport" content="width=device-width,initial-scale=1,minimum-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
 <meta name="format-detection" content="telephone=no">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -701,6 +701,49 @@ button.bd{cursor:pointer}
 .ivq summary .l-en{margin-inline-start:0}
 .ivq summary>.qn-row{display:flex}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+<style>/* v3.7 — responsive layout: iPad, MacBook and large screens */
+@media (min-width:768px){
+  .wrap{max-width:960px}
+  nav.tabs .in{max-width:960px}
+  #jobList{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;align-items:start}
+  #jobList>:not(article){grid-column:1/-1}
+  #jobList>article.card{margin:0;height:100%}
+  .sheet-bg{align-items:center;padding:24px}
+  .sheet{max-width:680px;max-height:86vh;border-radius:20px;box-shadow:0 30px 80px -20px rgba(0,0,0,.45)}
+  .more-grid{grid-template-columns:repeat(3,1fr)}
+  .board{grid-auto-columns:minmax(230px,1fr)}
+  .hub-grid{grid-template-columns:repeat(3,1fr)!important}
+}
+@media (min-width:1024px){
+  :root{--rail:236px}
+  body{padding-inline-start:var(--rail)}
+  .wrap{max-width:1120px;padding-inline:28px}
+  nav.tabs{top:0;bottom:0;left:auto;right:0;width:var(--rail);border-top:0;border-inline-start:1px solid var(--line);padding:calc(18px + env(safe-area-inset-top,0px)) 12px 18px;box-shadow:-10px 0 30px -24px rgba(16,56,52,.45);display:flex;flex-direction:column}
+  nav.tabs::before{content:"مساري";display:block;font-family:var(--display);font-weight:700;font-size:22px;color:var(--accent);padding:4px 14px 18px}
+  nav.tabs .in{max-width:none;margin:0;display:flex;flex-direction:column;gap:4px}
+  nav.tabs button{flex-direction:row;justify-content:flex-start;gap:12px;padding:11px 14px;font-size:15px;border-radius:12px;color:var(--ink)}
+  nav.tabs button::before{inset:0;width:auto;height:auto;margin:0;top:0;left:0;border-radius:12px}
+  nav.tabs button[aria-selected="true"]::before{transform:none}
+  nav.tabs button[aria-selected="true"] svg{transform:none}
+  nav.tabs button:hover{background:var(--accent-soft)}
+  main{padding-block-end:60px!important}
+  #advisorFab{bottom:24px;left:24px}
+  .toast{bottom:24px!important;margin-inline-start:calc(var(--rail) / -2)}
+  .swipe-hint{display:none}
+  #ptr{display:none}
+  .stack>.card,.stack>.row{min-width:0}
+  main>section:not(#tab-jobs){max-width:920px;margin-inline:auto}
+  #docList{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+  .sheet{max-width:760px}
+}
+@media (min-width:1440px){
+  :root{--rail:260px}
+  .wrap{max-width:1320px}
+  #jobList{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+@media (min-width:768px) and (max-height:560px){.sheet-bg{align-items:flex-end;padding:0}.sheet{border-radius:18px 18px 0 0}}
+@media print{body{padding:0!important}nav.tabs{display:none!important}}
 </style>
 </head>
 <body>
