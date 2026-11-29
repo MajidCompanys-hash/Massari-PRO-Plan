@@ -2,8 +2,8 @@
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="utf-8">
-<meta name="app-version" content="3.7">
-<script>window.MASARI_VERSION="3.7";window.MASARI_BUILD="29 نوفمبر 2026";</script>
+<meta name="app-version" content="3.8">
+<script>window.MASARI_VERSION="3.8";window.MASARI_BUILD="29 نوفمبر 2026";</script>
 <meta name="viewport" content="width=device-width,initial-scale=1,minimum-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
 <meta name="format-detection" content="telephone=no">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -345,7 +345,7 @@ textarea{resize:vertical;min-height:90px}
 .note{font-size:13px;color:var(--muted)}
 .err{color:var(--bad);font-size:13px}
 nav.tabs{position:fixed;bottom:0;left:0;right:0;z-index:6;background:var(--surface);border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom,0px);padding-left:env(safe-area-inset-left,0px);padding-right:env(safe-area-inset-right,0px)}
-nav.tabs .in{max-width:720px;margin:0 auto;display:grid;grid-template-columns:repeat(6,1fr)}
+nav.tabs .in{max-width:720px;margin:0 auto;display:grid;grid-template-columns:repeat(7,1fr)}
 nav.tabs button{border:0;background:none;padding:8px 2px 9px;display:flex;flex-direction:column;align-items:center;gap:2px;font-size:11px;color:var(--muted);cursor:pointer;min-width:0}
 nav.tabs svg{width:22px;height:22px}
 nav.tabs button[aria-selected="true"]{color:var(--accent);font-weight:600}
@@ -744,6 +744,57 @@ button.bd{cursor:pointer}
 }
 @media (min-width:768px) and (max-height:560px){.sheet-bg{align-items:flex-end;padding:0}.sheet{border-radius:18px 18px 0 0}}
 @media print{body{padding:0!important}nav.tabs{display:none!important}}
+
+/* ---------- 3.8 «مسيرتي» ---------- */
+#grPipe button{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:10px 6px;text-align:center;cursor:pointer;color:var(--ink);font:inherit}
+#grPipe button b{display:block;font-family:var(--display);font-size:22px;font-variant-numeric:tabular-nums}
+#grPipe button small{color:var(--muted);font-size:11.5px;line-height:1.3;display:block}
+.pf-imgs{display:flex;gap:6px;overflow-x:auto}
+.pf-imgs img{height:120px;border-radius:10px;border:1px solid var(--line);object-fit:cover;flex:none;max-width:70%}
+.pf-th{position:relative;flex:none}
+.pf-th img{height:72px;max-width:none}
+.pf-th button{position:absolute;top:2px;left:2px;width:24px;height:24px;border-radius:50%;border:0;background:rgba(0,0,0,.6);color:#fff;cursor:pointer;line-height:1}
+.pf-l{font-size:12px;color:var(--accent)}
+.pf-tech{display:flex;flex-wrap:wrap;gap:4px}
+.pf-tech span{font-size:12px;background:var(--accent-soft);color:var(--accent);border-radius:6px;padding:1px 8px}
+.pf-pr-item{border-bottom:1px solid #ccc;padding:8pt 0;break-inside:avoid}
+.pf-pr-item h2{font-size:13pt;margin:0 0 4pt}
+.pf-pr-item p{margin:2pt 0}
+.pf-pr-imgs{display:flex;gap:8pt;margin-top:6pt}
+.pf-pr-imgs img{max-height:60mm;max-width:48%;border:1px solid #ddd}
+.sr-q{font-size:16px;font-weight:600;line-height:1.6}
+.sr-q.alt{font-size:14px;font-weight:400;color:var(--muted)}
+.sr-opt{display:flex;flex-direction:column;align-items:stretch;text-align:start;gap:2px;border:1px solid var(--line);background:var(--bg);border-radius:10px;padding:10px 12px;cursor:pointer;font:inherit;color:var(--ink)}
+.sr-opt small{color:var(--muted);font-size:12.5px}
+.sr-opt.ok{border-color:var(--ok);background:var(--ok-soft)}
+.sr-opt.bad{border-color:var(--bad);background:var(--bad-soft)}
+.sr-a{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:10px 12px;display:flex;flex-direction:column;gap:6px;font-size:14px;white-space:pre-wrap}
+.comp-grid{display:flex;flex-wrap:wrap;gap:6px}
+.comp{font-size:12.5px;border:1px solid var(--line);background:var(--surface);color:var(--muted);border-radius:999px;padding:3px 10px;font-family:inherit;cursor:default}
+button.comp{cursor:pointer}
+.comp.on{background:var(--ok-soft);color:var(--ok);border-color:var(--ok)}
+.star-l{display:flex;flex-direction:column;font-size:14px}
+.star-l b{font-size:12px;color:var(--gold)}
+.sp-timer{font-family:var(--display);font-size:40px;text-align:center;font-variant-numeric:tabular-nums;direction:ltr}
+.mk-row{display:flex;flex-direction:column;gap:4px;padding-block:8px;border-bottom:1px solid var(--line)}
+.mk-row:last-child{border-bottom:0}
+.mk-row .btn{padding:4px 10px;font-size:13px}
+.mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:14px}
+.lab-tbl{overflow:auto;max-height:50vh;border:1px solid var(--line);border-radius:10px}
+.lab-tbl table{border-collapse:collapse;width:100%;font-size:13px}
+.lab-tbl th,.lab-tbl td{padding:6px 8px;border-bottom:1px solid var(--line);text-align:start;white-space:nowrap}
+.lab-tbl th{background:var(--bg);position:sticky;top:0;font-weight:600}
+.sql-nav{display:flex;flex-wrap:wrap;gap:4px}
+.sql-nav button{min-width:34px;height:32px;border:1px solid var(--line);background:var(--surface);border-radius:8px;cursor:pointer;font:inherit;font-size:13px;color:var(--ink)}
+.sql-nav button.on{background:var(--ok-soft);border-color:var(--ok);color:var(--ok)}
+.sql-nav button.cur{outline:2px solid var(--accent);outline-offset:1px}
+.sub-q{font-family:var(--display);font-size:26px;text-align:center;font-variant-numeric:tabular-nums}
+details.scen summary{cursor:pointer;list-style:none}
+details.scen summary::-webkit-details-marker{display:none}
+details.scen summary::after{content:"＋";float:left;color:var(--muted)}
+details.scen[open] summary::after{content:"－"}
+.gr-hub .btn{font-size:13px}
+@media (max-width:380px){nav.tabs button{font-size:10px}#grPipe button small{font-size:10.5px}}
 </style>
 </head>
 <body>
@@ -969,6 +1020,14 @@ button.bd{cursor:pointer}
     </div>
     <div id="actList" class="stack"></div>
   </section>
+
+  <!-- GROW (3.8) -->
+  <section id="tab-grow" class="stack" hidden>
+    <div><h2>مسيرتي المهنية</h2><div class="note">ما يبني مسارك على المدى الطويل: مراجعة ما تعلمته، والشهادات، ومعرض أعمالك، وقصص المقابلة، ومهارات السوق، والتدريب العملي، وعلاقاتك المهنية.</div></div>
+    <div class="pipe" id="grPipe" aria-label="ملخص مسيرتي"></div>
+    <div class="chips" id="grSub"></div>
+    <div id="grHost" class="stack"></div>
+  </section>
 </main>
 
 <nav class="tabs" role="tablist"><div class="in">
@@ -978,6 +1037,7 @@ button.bd{cursor:pointer}
   <button role="tab" data-tab="skills" aria-selected="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3 2 8l10 5 10-5z"/><path d="M6 10v5c3 2.5 9 2.5 12 0v-5"/></svg>التطوير</button>
   <button role="tab" data-tab="en" aria-selected="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg>الإنجليزية</button>
   <button role="tab" data-tab="act" aria-selected="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 12h4l3-8 4 16 3-8h4"/></svg>الأنشطة</button>
+  <button role="tab" data-tab="grow" aria-selected="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 17l6-6 4 4 7-7"/><path d="M14 8h6v6"/></svg>مسيرتي</button>
 </div></nav>
 
 <div id="sheetHost"></div>
@@ -2257,7 +2317,7 @@ const KIND={instagram:"إنستغرام",whatsapp:"واتساب",telegram:"تي�
 function kindOf(url){url=String(url||"");return /instagram\.com/.test(url)?"instagram":/whatsapp\.com|wa\.me/.test(url)?"whatsapp":/t\.me|telegram/.test(url)?"telegram":/x\.com|twitter\.com/.test(url)?"x":"web"}
 function srcRow(it,mine,id){
   return '<div class="src-row"'+(id?' data-sid="'+esc(id)+'"':'')+'><span class="src-k k-'+esc(it.kind||kindOf(it.url))+'">'+esc(KIND[it.kind||kindOf(it.url)]||"موقع")+'</span><div class="t"><b>'+esc(it.name)+'</b>'+(it.note?'<span class="note">'+esc(it.note)+'</span>':'')+
-    '<span class="src-auto'+(it.auto?" on":"")+'">'+(it.auto?"يُفحص تلقائيًا 4 مرات يوميًا":mine?"حسابك: أضف إعلاناته بزر «من إنستغرام أو صورة»":"تتابعه بنفسك")+'</span></div>'+
+    '<span class="src-auto'+(it.auto?" on":"")+'">'+(it.auto?"يُفحص تلقائيًا 3 مرات يوميًا":mine?"حسابك: أضف إعلاناته بزر «من إنستغرام أو صورة»":"تتابعه بنفسك")+'</span></div>'+
     (it.url?'<a class="btn" href="'+esc(it.url)+'" target="_blank" rel="noopener">فتح</a>':'')+(mine?'<button class="btn ghost danger" data-sdel type="button" aria-label="حذف">×</button>':'')+'</div>';
 }
 function badgeSupported(){return "setAppBadge" in navigator}
@@ -2813,6 +2873,720 @@ document.addEventListener("DOMContentLoaded",()=>{let seen=false;try{seen=localS
   if(seen||!("ontouchstart" in window))return;
   setTimeout(()=>{const h=document.createElement("div");h.className="swipe-hint";h.textContent="اسحب يمينًا ويسارًا للتنقل، واسحب للأسفل للتحديث";document.body.appendChild(h);
     setTimeout(()=>h.remove(),4500);try{localStorage.setItem("masari-hint","1")}catch(e){}},1500)});
+})();
+
+</script>
+<script>
+/* مساري 3.8 — «مسيرتي»: معرض الأعمال، الشهادات، المراجعة المتباعدة، قصص STAR، مهارات السوق، المختبر، علاقاتي */
+(function(){
+"use strict";
+const L=window.MasariLocal;if(!L)return;
+const $=(s,r)=>(r||document).querySelector(s);
+const $$=(s,r)=>[...(r||document).querySelectorAll(s)];
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const S=()=>L.S();
+const col=c=>Object.entries(S()[c]||{}).map(([id,v])=>Object.assign({},v,{id}));
+const today=()=>L.todayISO();
+const addDays=(iso,n)=>{const d=new Date(iso+"T12:00:00");d.setDate(d.getDate()+n);return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0")};
+const diffDays=(a,b)=>Math.round((new Date(a+"T12:00:00")-new Date(b+"T12:00:00"))/864e5);
+const fmtD=iso=>{try{return new Date(String(iso).slice(0,10)+"T12:00:00").toLocaleDateString("ar-OM",{day:"numeric",month:"long",year:"numeric"})}catch(e){return iso}};
+const toast=L.toast;
+const nowISO=()=>new Date().toISOString();
+const act=(text,kind)=>{try{L.write("activities",L.genId(),{text,kind:kind||"study",at:nowISO()})}catch(e){}};
+const setting=(k,def)=>Object.assign({},def||{},((S().settings||{})[k])||{});
+const saveSetting=(k,v)=>L.write("settings",k,v);
+const prof=()=>((S().settings||{}).profile)||{};
+const modal=html=>L.modal(html);
+const xBtn='<button class="btn ghost" data-x type="button">إغلاق</button>';
+const head=t=>'<div class="sheet-h"><h2>'+esc(t)+'</h2>'+xBtn+'</div>';
+const val=(el,s)=>{const x=el.querySelector(s);return x?String(x.value||"").trim():""};
+const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+const pct=(a,b)=>b?Math.min(100,Math.round(a/b*100)):0;
+const confirmBtn=(btn,fn)=>{if(btn.dataset.c!=="1"){btn.dataset.c="1";btn.textContent="اضغط للتأكيد";setTimeout(()=>{if(btn.isConnected){btn.dataset.c="";btn.textContent="حذف"}},3000);return}fn()};
+async function askClaude(prompt,title){
+  const smp=await window.claude.use("sample");if(!smp){toast("المساعد غير متاح");return null}
+  try{const r=await smp(prompt);return r&&r.text}catch(e){if(e&&e.code!=="aborted")toast("تعذّر الحصول على الرد");return null}
+}
+async function askClaudeJSON(prompt,title){
+  const smp=await window.claude.use("sample");if(!smp||!smp.json)return null;
+  try{return await smp.json(prompt,{title})}catch(e){if(e&&e.code!=="aborted")toast("تعذّر قراءة الرد");return null}
+}
+function icsFile(title,date,desc){
+  const d=date.replace(/-/g,""),n=addDays(date,1).replace(/-/g,""),stamp=nowISO().replace(/[-:]/g,"").replace(/\.\d+/,"");
+  const e=s=>String(s||"").replace(/\\/g,"\\\\").replace(/;/g,"\\;").replace(/,/g,"\\,").replace(/\r?\n/g,"\\n");
+  const t=["BEGIN:VCALENDAR","VERSION:2.0","PRODID:-//Masari//AR","BEGIN:VEVENT","UID:"+L.genId()+"@masari","DTSTAMP:"+stamp,"DTSTART;VALUE=DATE:"+d,"DTEND;VALUE=DATE:"+n,"SUMMARY:"+e(title),desc?"DESCRIPTION:"+e(desc):"",
+    "BEGIN:VALARM","TRIGGER:-P7D","ACTION:DISPLAY","DESCRIPTION:"+e(title),"END:VALARM","BEGIN:VALARM","TRIGGER:-P1D","ACTION:DISPLAY","DESCRIPTION:"+e(title),"END:VALARM","END:VEVENT","END:VCALENDAR"].filter(Boolean).join("\r\n");
+  const f=new File([t],"masari-"+date+".ics",{type:"text/calendar"}),u=URL.createObjectURL(f),a=document.createElement("a");
+  a.href=u;a.download=f.name;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),60000);
+  toast("اختر «إضافة إلى التقويم» من النافذة التي تظهر");
+}
+const printHTML=h=>window.MasariShare&&window.MasariShare.printHTML?window.MasariShare.printHTML(h):toast("الطباعة غير متاحة");
+async function copy(t){try{await navigator.clipboard.writeText(t);toast("تم النسخ")}catch(e){toast("تعذّر النسخ")}}
+
+/* =====================================================================
+   1) معرض أعمالي — Portfolio
+   ===================================================================== */
+const imgURLs=new Map();
+async function imgURL(id){if(imgURLs.has(id))return imgURLs.get(id);const r=await L.getAsset(id);if(!r||!r.blob)return "";const u=URL.createObjectURL(r.blob);imgURLs.set(id,u);return u}
+const projects=()=>col("portfolio").sort((a,b)=>(a.order??99)-(b.order??99)||(b.year||"").localeCompare(a.year||"")||(b.updatedAt||"").localeCompare(a.updatedAt||""));
+function viewPortfolio(h){
+  const ps=projects();
+  h.innerHTML='<div class="card"><b>معرض أعمالي</b><div class="note">المشاريع والتطبيقات التي بنيتها هي أقوى دليل على مهارتك. لكل مشروع: المشكلة التي يحلّها، ودورك، والتقنيات، والنتيجة، ورابط أو صور. اطبعه PDF وأرفقه مع طلباتك، أو انسخ وصفه إلى LinkedIn وسيرتك.</div>'+
+    '<div class="row"><button class="btn pri" id="pfAdd" type="button">+ مشروع</button>'+(ps.length?'<button class="btn" id="pfPrint" type="button">اطبع المعرض / PDF</button><button class="btn" id="pfText" type="button">نص للسيرة وLinkedIn</button>':'')+'</div></div>'+
+    (ps.length?ps.map((p,i)=>'<article class="card pf" data-id="'+esc(p.id)+'">'+
+      ((p.imgs||[]).length?'<div class="pf-imgs">'+(p.imgs||[]).slice(0,3).map(id=>'<img data-img="'+esc(id)+'" alt="">').join("")+'</div>':'')+
+      '<div class="row" style="justify-content:space-between;align-items:flex-start"><h3>'+esc(p.title)+'</h3><span class="tag f-other">'+esc(p.status||"منشور")+(p.year?' · '+esc(p.year):'')+'</span></div>'+
+      (p.summary?'<div><b class="pf-l">المشكلة والحل</b><div class="note">'+esc(p.summary)+'</div></div>':'')+
+      (p.role?'<div><b class="pf-l">دوري</b><div class="note">'+esc(p.role)+'</div></div>':'')+
+      (p.result?'<div><b class="pf-l">النتيجة</b><div class="note">'+esc(p.result)+'</div></div>':'')+
+      (p.tech?'<div class="pf-tech">'+String(p.tech).split(/[,،]/).map(t=>t.trim()).filter(Boolean).map(t=>'<span>'+esc(t)+'</span>').join("")+'</div>':'')+
+      '<div class="row">'+(p.link?'<a class="btn" href="'+esc(p.link)+'" target="_blank" rel="noopener">فتح المشروع</a>':'')+(p.repo?'<a class="btn" href="'+esc(p.repo)+'" target="_blank" rel="noopener">الكود</a>':'')+
+      '<button class="btn" data-pf="ai" type="button">حسّن الوصف مع Claude</button><button class="btn ghost" data-pf="edit" type="button">تعديل</button>'+
+      (i>0?'<button class="btn ghost" data-pf="up" type="button" aria-label="نقل لأعلى">↑</button>':'')+'</div></article>').join(""):
+      '<div class="empty">لا مشاريع بعد. ابدأ بأهم تطبيق بنيته، واكتب ماذا يحل ولمن.</div>');
+  $$("img[data-img]",h).forEach(async im=>{im.src=await imgURL(im.dataset.img);if(!im.src)im.remove()});
+  $("#pfAdd",h).onclick=()=>projectForm();
+  const pr=$("#pfPrint",h);if(pr)pr.onclick=printPortfolio;
+  const tx=$("#pfText",h);if(tx)tx.onclick=portfolioText;
+  h.onclick=e=>{const b=e.target.closest("[data-pf]");if(!b)return;const p=ps.find(x=>x.id===b.closest(".pf").dataset.id);if(!p)return;
+    if(b.dataset.pf==="edit")projectForm(p);
+    if(b.dataset.pf==="ai")improveProject(p);
+    if(b.dataset.pf==="up"){const i=ps.indexOf(p);ps.splice(i,1);ps.splice(i-1,0,p);ps.forEach((x,k)=>L.update("portfolio",x.id,{order:k}));render()}};
+}
+function projectForm(p){
+  p=p||{};const isNew=!p.id;let imgs=(p.imgs||[]).slice();
+  const m=modal(head(isNew?"مشروع جديد":"تعديل المشروع")+
+    '<label>اسم المشروع<input id="pjT" value="'+esc(p.title)+'" placeholder="مثال: تطبيق إدارة المصاريف الشخصية"></label>'+
+    '<label>المشكلة التي يحلّها والحل باختصار<textarea id="pjS" rows="3" placeholder="مثال: صعوبة متابعة المصاريف اليومية، فبنيت تطبيقًا يسجلها ويعرض تقارير شهرية">'+esc(p.summary)+'</textarea></label>'+
+    '<label>دوري<input id="pjR" value="'+esc(p.role)+'" placeholder="تحليل المتطلبات، التصميم، البرمجة، النشر"></label>'+
+    '<label>التقنيات (افصل بفاصلة)<input id="pjTech" value="'+esc(p.tech)+'" placeholder="HTML, JavaScript, IndexedDB, GitHub Pages"></label>'+
+    '<label>النتيجة أو الأثر (بالأرقام إن أمكن)<input id="pjRes" value="'+esc(p.result)+'" placeholder="يُستخدم يوميًا، وفّر ساعتين أسبوعيًا"></label>'+
+    '<div class="grid2"><label>رابط المشروع<input id="pjL" dir="ltr" value="'+esc(p.link)+'" placeholder="https://"></label><label>رابط الكود<input id="pjRepo" dir="ltr" value="'+esc(p.repo)+'" placeholder="https://github.com/…"></label></div>'+
+    '<div class="grid2"><label>السنة<input id="pjY" inputmode="numeric" value="'+esc(p.year||String(new Date().getFullYear()))+'"></label><label>الحالة<select id="pjSt">'+["منشور","قيد التطوير","نموذج أولي","مشروع دراسي"].map(s=>'<option'+(p.status===s?" selected":"")+'>'+s+'</option>').join("")+'</select></label></div>'+
+    '<label>صور / لقطات شاشة (حتى 4)<input id="pjImg" type="file" accept="image/*" multiple></label><div class="pf-imgs" id="pjImgs"></div>'+
+    '<div class="row" style="justify-content:space-between"><button class="btn pri" id="pjSave" type="button">حفظ</button>'+(isNew?'':'<button class="btn danger" id="pjDel" type="button">حذف</button>')+'</div>');
+  const el=m.el;
+  const drawImgs=async()=>{const box=$("#pjImgs",el);box.innerHTML=imgs.map(id=>'<span class="pf-th"><img data-i="'+esc(id)+'" alt=""><button type="button" data-rm="'+esc(id)+'" aria-label="حذف الصورة">×</button></span>').join("");
+    for(const im of $$("img[data-i]",box))im.src=await imgURL(im.dataset.i)};
+  drawImgs();
+  $("#pjImgs",el).onclick=e=>{const b=e.target.closest("[data-rm]");if(!b)return;imgs=imgs.filter(x=>x!==b.dataset.rm);drawImgs()};
+  $("#pjImg",el).onchange=async e=>{const as=await window.claude.use("assets");if(!as)return;
+    for(const f of [...e.target.files].slice(0,4-imgs.length)){const small=await shrink(f);const r=await as.upload(small);imgs.push(r.id)}e.target.value="";drawImgs()};
+  $("#pjSave",el).onclick=()=>{const d={title:val(el,"#pjT"),summary:val(el,"#pjS"),role:val(el,"#pjR"),tech:val(el,"#pjTech"),result:val(el,"#pjRes"),link:val(el,"#pjL"),repo:val(el,"#pjRepo"),year:val(el,"#pjY"),status:val(el,"#pjSt"),imgs,order:p.order??99,updatedAt:nowISO()};
+    if(!d.title){toast("اكتب اسم المشروع");return}
+    L.write("portfolio",isNew?L.genId():p.id,d);if(isNew)act("أضفت مشروعًا إلى معرض الأعمال: "+d.title,"note");m.close();render();toast("حُفظ المشروع")};
+  const del=$("#pjDel",el);if(del)del.onclick=()=>confirmBtn(del,()=>{L.remove("portfolio",p.id);m.close();render()});
+}
+function shrink(file){return new Promise(res=>{if(!/^image\//.test(file.type)){res(file);return}
+  const u=URL.createObjectURL(file),im=new Image();im.onload=()=>{const max=1400,k=Math.min(1,max/Math.max(im.width,im.height));
+    const c=document.createElement("canvas");c.width=Math.round(im.width*k);c.height=Math.round(im.height*k);c.getContext("2d").drawImage(im,0,0,c.width,c.height);URL.revokeObjectURL(u);
+    c.toBlob(b=>res(b?new File([b],(file.name||"img").replace(/\.\w+$/,"")+".jpg",{type:"image/jpeg"}):file),"image/jpeg",.82)};
+  im.onerror=()=>{URL.revokeObjectURL(u);res(file)};im.src=u})}
+async function improveProject(p){
+  const r=await askClaudeJSON("أنا أبحث عن وظيفة في تقنية المعلومات أو المبيعات في سلطنة عُمان. حسّن وصف هذا المشروع لمعرض أعمالي ليقنع صاحب العمل، دون اختراع أرقام أو حقائق غير موجودة في الوصف.\n"+
+    "الاسم: "+p.title+"\nالمشكلة والحل: "+(p.summary||"")+"\nدوري: "+(p.role||"")+"\nالتقنيات: "+(p.tech||"")+"\nالنتيجة: "+(p.result||"")+
+    '\nأعد JSON بهذا الشكل: {"summary":"جملتان بالعربية: المشكلة والحل","role":"سطر بالعربية","result":"سطر بالعربية","cv_ar":"نقطة واحدة للسيرة الذاتية بالعربية تبدأ بفعل","cv_en":"one CV bullet in English starting with a verb","linkedin_en":"2-3 sentence LinkedIn project description in English"}',"تحسين وصف المشروع");
+  if(!r)return;
+  const m=modal(head("الوصف المقترح")+'<div class="note">راجع النص، ثم احفظ ما يناسبك.</div>'+
+    ["summary","role","result","cv_ar","cv_en","linkedin_en"].filter(k=>r[k]).map(k=>'<label>'+({summary:"المشكلة والحل",role:"دوري",result:"النتيجة",cv_ar:"نقطة للسيرة (عربي)",cv_en:"CV bullet",linkedin_en:"LinkedIn"})[k]+'<textarea rows="3" data-k="'+k+'" dir="auto">'+esc(r[k])+'</textarea></label>').join("")+
+    '<div class="row"><button class="btn pri" id="apSave" type="button">احفظ في المشروع</button></div>');
+  $("#apSave",m.el).onclick=()=>{const g=k=>{const t=m.el.querySelector('[data-k="'+k+'"]');return t?t.value.trim():""};
+    L.update("portfolio",p.id,{summary:g("summary")||p.summary,role:g("role")||p.role,result:g("result")||p.result,cv_ar:g("cv_ar"),cv_en:g("cv_en"),linkedin_en:g("linkedin_en"),updatedAt:nowISO()});m.close();render();toast("حُفظ")};
+}
+function portfolioText(){
+  const ps=projects(),pr=prof();
+  const ar="المشاريع\n"+ps.map(p=>"• "+p.title+(p.year?" ("+p.year+")":"")+": "+(p.cv_ar||p.summary||"")+(p.tech?" — التقنيات: "+p.tech:"")+(p.link?"\n  "+p.link:"")).join("\n");
+  const en="Projects\n"+ps.map(p=>"• "+p.title+(p.year?" ("+p.year+")":"")+": "+(p.cv_en||p.linkedin_en||p.summary||"")+(p.tech?" — Tech: "+p.tech:"")+(p.link?"\n  "+p.link:"")).join("\n");
+  const m=modal(head("نص المشاريع للسيرة وLinkedIn")+'<div class="note">انسخه إلى قسم «المشاريع» في سيرتك أو في LinkedIn. زر «حسّن الوصف مع Claude» في كل مشروع يكتب نسخة إنجليزية أقوى.</div>'+
+    '<label>بالعربية<textarea rows="7" id="ptA" dir="rtl">'+esc(ar)+'</textarea></label><div class="row"><button class="btn" id="ptCA" type="button">نسخ العربي</button></div>'+
+    '<label>English<textarea rows="7" id="ptE" dir="ltr">'+esc(en)+'</textarea></label><div class="row"><button class="btn" id="ptCE" type="button">Copy English</button></div>');
+  $("#ptCA",m.el).onclick=()=>copy($("#ptA",m.el).value);$("#ptCE",m.el).onclick=()=>copy($("#ptE",m.el).value);
+}
+async function printPortfolio(){
+  const ps=projects(),pr=prof();
+  let html='<div class="pr-doc pf-pr" dir="rtl"><div class="pr-head"><b>'+esc(pr.name||"معرض الأعمال")+'</b><span>'+esc([pr.email,pr.phone].filter(Boolean).join(" · "))+'</span></div><h1>معرض الأعمال · Portfolio</h1>';
+  for(const p of ps){const ims=[];for(const id of (p.imgs||[]).slice(0,2)){const u=await imgURL(id);if(u)ims.push(u)}
+    html+='<div class="pf-pr-item"><h2>'+esc(p.title)+(p.year?' <small>('+esc(p.year)+')</small>':'')+'</h2>'+
+      (p.summary?'<p><b>المشكلة والحل:</b> '+esc(p.summary)+'</p>':'')+(p.role?'<p><b>دوري:</b> '+esc(p.role)+'</p>':'')+(p.result?'<p><b>النتيجة:</b> '+esc(p.result)+'</p>':'')+
+      (p.tech?'<p><b>التقنيات:</b> <span dir="ltr">'+esc(p.tech)+'</span></p>':'')+(p.link?'<p><b>الرابط:</b> <span dir="ltr">'+esc(p.link)+'</span></p>':'')+
+      (ims.length?'<div class="pf-pr-imgs">'+ims.map(u=>'<img src="'+u+'" alt="">').join("")+'</div>':'')+'</div>'}
+  html+='</div>';printHTML(html);
+}
+
+/* =====================================================================
+   2) الشهادات المهنية — Certifications roadmap
+   ===================================================================== */
+const CERTS=[
+ {k:"itil4",n:"ITIL 4 Foundation",by:"PeopleCert / AXELOS",lvl:"أساسي",f:"it",h:30,why:"أساس إدارة خدمات تقنية المعلومات، ويُطلب كثيرًا في وظائف الدعم ومكتب الخدمة وإدارة الخدمات.",url:"https://www.axelos.com/certifications/itil-service-management"},
+ {k:"cobit",n:"COBIT 2019 Foundation",by:"ISACA",lvl:"أساسي",f:"it",h:30,why:"الإطار الأشهر لحوكمة تقنية المعلومات، ومناسب مباشرة لوظائف الحوكمة والمخاطر والامتثال.",url:"https://www.isaca.org/resources/cobit"},
+ {k:"iso27001",n:"ISO/IEC 27001 (Foundation / Lead Implementer)",by:"جهات تدريب معتمدة",lvl:"متوسط",f:"it",h:40,why:"نظام إدارة أمن المعلومات، ومطلوب في وظائف أمن المعلومات والامتثال والتدقيق.",url:"https://www.iso.org/isoiec-27001-information-security.html"},
+ {k:"cisa",n:"CISA — مدقق نظم المعلومات",by:"ISACA",lvl:"متقدم",f:"it",h:120,why:"الشهادة الأقوى في تدقيق تقنية المعلومات، وتشترط خبرة عملية للحصول عليها بعد النجاح.",url:"https://www.isaca.org/credentialing/cisa"},
+ {k:"secplus",n:"CompTIA Security+",by:"CompTIA",lvl:"متوسط",f:"it",h:80,why:"أساس قوي في الأمن السيبراني، ومعروفة لدى أغلب جهات التوظيف.",url:"https://www.comptia.org/certifications/security"},
+ {k:"ccna",n:"Cisco CCNA",by:"Cisco",lvl:"متوسط",f:"it",h:100,why:"الشبكات والتوجيه والتحويل، ومطلوبة في وظائف الشبكات والبنية التحتية.",url:"https://www.cisco.com/site/us/en/learn/training-certifications/certifications/enterprise/ccna/index.html"},
+ {k:"ms900",n:"Microsoft 365 Fundamentals (MS-900)",by:"Microsoft",lvl:"أساسي",f:"it",h:15,why:"بداية سهلة وسريعة، وتناسب الدعم الفني في الجهات التي تستخدم Microsoft 365.",url:"https://learn.microsoft.com/en-us/credentials/certifications/microsoft-365-fundamentals/"},
+ {k:"az900",n:"Azure Fundamentals (AZ-900)",by:"Microsoft",lvl:"أساسي",f:"it",h:20,why:"مدخل إلى الحوسبة السحابية، ومفيدة لحوكمة السحابة وإدارة الموردين.",url:"https://learn.microsoft.com/en-us/credentials/certifications/azure-fundamentals/"},
+ {k:"capm",n:"CAPM أو PMP — إدارة المشاريع",by:"PMI",lvl:"متوسط",f:"general",h:60,why:"إدارة المشاريع مهارة مشتركة بين التقنية والمبيعات. CAPM للمبتدئين، وPMP تشترط خبرة.",url:"https://www.pmi.org/certifications"},
+ {k:"hubspot",n:"HubSpot Inbound Sales",by:"HubSpot Academy",lvl:"أساسي",f:"sales",h:8,why:"دورة قصيرة من HubSpot Academy في أساليب البيع الحديثة، وتضيف سطرًا عمليًا لسيرتك في المبيعات.",url:"https://academy.hubspot.com/courses/inbound-sales"}
+];
+const CST={plan:"مخطط لها",study:"أذاكر",booked:"حجزت الاختبار",done:"حصلت عليها"};
+const myCerts=()=>col("certs").sort((a,b)=>({study:0,booked:0,plan:1,done:2}[a.status]??1)-({study:0,booked:0,plan:1,done:2}[b.status]??1)||(a.target||"9").localeCompare(b.target||"9"));
+function certCalc(c){const done=(c.log||[]).reduce((s,x)=>s+(+x.h||0),0),est=+c.est||0,left=Math.max(0,est-done);
+  const end=c.exam||c.target;const weeks=end?Math.max(1,Math.ceil(diffDays(end,today())/7)):0;
+  return {done,est,left,weeks,perWeek:weeks?Math.ceil(left/weeks*10)/10:0,p:pct(done,est),end,late:end&&end<today()&&c.status!=="done"}}
+function viewCerts(h){
+  const mine=myCerts(),have=new Set(mine.map(c=>c.k));
+  h.innerHTML='<div class="card"><b>خريطة الشهادات</b><div class="note">اختر شهادة أو اثنتين فقط تعمل عليهما الآن. حدّد موعدًا مستهدفًا وسجّل ساعات مذاكرتك، فيحسب التطبيق كم ساعة تحتاج أسبوعيًا لتصل في الموعد. الساعات المقترحة تقدير مبدئي يمكنك تعديله.</div></div>'+
+    (mine.length?mine.map(c=>{const k=certCalc(c);return '<article class="card ce" data-id="'+esc(c.id)+'"><div class="row" style="justify-content:space-between;align-items:flex-start"><h3><bdi>'+esc(c.name)+'</bdi></h3><span class="st s-'+({plan:"new",study:"applied",booked:"interview",done:"offer"}[c.status]||"new")+'">'+esc(CST[c.status]||"")+'</span></div>'+
+      '<div class="meta"><span>'+esc(c.by||"")+'</span>'+(k.end?'<span'+(k.late?' style="color:var(--bad)"':'')+'>'+(c.exam?"الاختبار: ":"الموعد المستهدف: ")+esc(fmtD(k.end))+'</span>':'')+'</div>'+
+      (c.status!=="done"?'<div class="row" style="justify-content:space-between"><span class="note">ذاكرت '+k.done+' من '+k.est+' ساعة</span><span class="note">'+k.p+'٪</span></div><div class="bar"><i class="'+(k.p>=70?"ok":k.p>=30?"mid":"low")+'" style="width:'+k.p+'%"></i></div>'+
+        (k.end&&k.left?'<div class="note">'+(k.late?'تجاوزت الموعد. عدّل الموعد أو زِد ساعاتك.':'تحتاج نحو <b>'+k.perWeek+'</b> ساعة أسبوعيًا خلال '+k.weeks+' أسبوع.')+'</div>':!k.end?'<div class="note">حدّد موعدًا مستهدفًا ليحسب التطبيق خطتك الأسبوعية.</div>':''):
+        '<div class="note" style="color:var(--ok)">مبروك! أضفها إلى سيرتك الذاتية وملفك في LinkedIn.</div>')+
+      '<div class="row">'+(c.status!=="done"?'<button class="btn pri" data-ce="log" type="button">+ ساعات مذاكرة</button><button class="btn" data-ce="plan" type="button">وزّعها على خطة المراجعة</button>':'')+
+      (c.exam&&c.status!=="done"?'<button class="btn" data-ce="cal" type="button">أضف الاختبار للتقويم</button>':'')+(c.url?'<a class="btn ghost" href="'+esc(c.url)+'" target="_blank" rel="noopener">الصفحة الرسمية</a>':'')+'<button class="btn ghost" data-ce="edit" type="button">تعديل</button></div></article>'}).join(""):
+      '<div class="empty">لم تختر شهادة بعد. ابدأ من القائمة أدناه.</div>')+
+    '<div class="day">شهادات مقترحة لمجاليك</div>'+
+    CERTS.filter(c=>!have.has(c.k)).map(c=>'<div class="card"><div class="row" style="justify-content:space-between;align-items:flex-start"><b><bdi>'+esc(c.n)+'</bdi></b><span class="tag '+(c.f==="sales"?"f-sales":c.f==="it"?"f-it":"f-other")+'">'+esc(c.lvl)+'</span></div><div class="note">'+esc(c.by)+' · '+esc(c.why)+'</div>'+
+      '<div class="row"><button class="btn" data-addc="'+esc(c.k)+'" type="button">أضفها إلى خطتي</button><a class="btn ghost" href="'+esc(c.url)+'" target="_blank" rel="noopener">الصفحة الرسمية</a></div></div>').join("")+
+    '<div class="row"><button class="btn" id="ceCustom" type="button">+ شهادة أخرى</button></div>';
+  h.onclick=e=>{const a=e.target.closest("[data-addc]");if(a){const c=CERTS.find(x=>x.k===a.dataset.addc);certForm({k:c.k,name:c.n,by:c.by,url:c.url,est:c.h,status:"plan"},true);return}
+    const b=e.target.closest("[data-ce]");if(!b)return;const c=mine.find(x=>x.id===b.closest(".ce").dataset.id);if(!c)return;
+    if(b.dataset.ce==="edit")certForm(c);if(b.dataset.ce==="log")certLog(c);if(b.dataset.ce==="cal")icsFile("اختبار "+c.name,c.exam,"موعد اختبار الشهادة — من تطبيق مساري");if(b.dataset.ce==="plan")certPlan(c)};
+  $("#ceCustom",h).onclick=()=>certForm({status:"plan",est:30},true);
+}
+function certForm(c,isNew){
+  const m=modal(head(isNew?"إضافة شهادة":"تعديل الشهادة")+
+    '<label>اسم الشهادة<input id="cfN" value="'+esc(c.name)+'"></label><label>الجهة المانحة<input id="cfB" value="'+esc(c.by)+'"></label>'+
+    '<div class="grid2"><label>الحالة<select id="cfS">'+Object.entries(CST).map(([k,n])=>'<option value="'+k+'"'+(c.status===k?" selected":"")+'>'+n+'</option>').join("")+'</select></label><label>ساعات المذاكرة المتوقعة<input id="cfE" inputmode="numeric" value="'+esc(c.est||"")+'"></label></div>'+
+    '<div class="grid2"><label>الموعد المستهدف<input id="cfT" type="date" value="'+esc(c.target||addDays(today(),60))+'"></label><label>موعد الاختبار (إن حجزت)<input id="cfX" type="date" value="'+esc(c.exam||"")+'"></label></div>'+
+    '<label>ملاحظات (مصادر المذاكرة، رقم الحجز…)<textarea id="cfNo" rows="2">'+esc(c.notes)+'</textarea></label>'+
+    '<div class="row" style="justify-content:space-between"><button class="btn pri" id="cfOk" type="button">حفظ</button>'+(isNew?'':'<button class="btn danger" id="cfDel" type="button">حذف</button>')+'</div>');
+  const el=m.el;
+  $("#cfOk",el).onclick=()=>{const d=Object.assign({},c,{name:val(el,"#cfN"),by:val(el,"#cfB"),status:val(el,"#cfS"),est:+val(el,"#cfE")||0,target:val(el,"#cfT"),exam:val(el,"#cfX"),notes:val(el,"#cfNo"),log:c.log||[],updatedAt:nowISO()});delete d.id;
+    if(!d.name){toast("اكتب اسم الشهادة");return}if(d.exam&&d.status==="plan")d.status="booked";
+    if(d.status==="done"&&c.status!=="done")act("حصلت على شهادة "+d.name+" 🎉","note");else if(isNew)act("أضفت شهادة "+d.name+" إلى خطتي","study");
+    L.write("certs",isNew?L.genId():c.id,d);m.close();render()};
+  const del=$("#cfDel",el);if(del)del.onclick=()=>confirmBtn(del,()=>{L.remove("certs",c.id);m.close();render()});
+}
+function certLog(c){
+  const m=modal(head("تسجيل مذاكرة · "+c.name)+'<div class="grid2"><label>عدد الساعات<select id="clH">'+[0.5,1,1.5,2,3,4].map(x=>'<option'+(x===1?" selected":"")+'>'+x+'</option>').join("")+'</select></label><label>التاريخ<input id="clD" type="date" value="'+today()+'"></label></div>'+
+    '<label>ماذا ذاكرت؟<input id="clN" placeholder="مثال: ممارسات ITIL — إدارة الحوادث"></label><div class="row"><button class="btn pri" id="clOk" type="button">حفظ</button></div>'+
+    ((c.log||[]).length?'<div class="day">آخر الجلسات</div>'+(c.log||[]).slice(-6).reverse().map(x=>'<div class="note">'+esc(fmtD(x.d))+' · '+esc(x.h)+' ساعة'+(x.n?' · '+esc(x.n):'')+'</div>').join(""):""));
+  $("#clOk",m.el).onclick=()=>{const h=+val(m.el,"#clH")||0,n=val(m.el,"#clN");const log=(c.log||[]).concat([{d:val(m.el,"#clD")||today(),h,n}]);
+    L.update("certs",c.id,{log,status:c.status==="plan"?"study":c.status,updatedAt:nowISO()});act("ذاكرت "+h+" ساعة لشهادة "+c.name+(n?": "+n:""),"study");m.close();render();toast("سُجّلت المذاكرة")};
+}
+function certPlan(c){
+  const k=certCalc(c);if(!k.end){toast("حدّد الموعد المستهدف أولًا");certForm(c);return}
+  const weeks=Math.min(k.weeks,26);if(!weeks){toast("الموعد قريب جدًا");return}
+  if(!confirm("سيُضاف "+weeks+" موعد مذاكرة أسبوعي إلى «خطة المراجعة» في التطوير حتى "+fmtD(k.end)+". متابعة؟"))return;
+  const fld=((CERTS.find(x=>x.k===c.k)||{}).f==="sales")?"sales":"it";
+  for(let i=0;i<weeks;i++)L.write("plan",L.genId(),{field:fld,topic:"مذاكرة "+c.name+" — الأسبوع "+(i+1)+" ("+k.perWeek+" ساعة)",notes:"من خريطة الشهادات",date:addDays(today(),i*7+1),done:false,addedAt:nowISO()});
+  toast("أُضيفت "+weeks+" جلسة إلى خطة المراجعة");
+}
+
+/* =====================================================================
+   3) المراجعة المتباعدة — Spaced repetition
+   ===================================================================== */
+const IV=[0,1,3,7,14,30,60,120];
+const srsSet=()=>setting("srs",{perDay:8,lang:"both"});
+function biItem(q){ // -> {ar:{q,o,x/a}, en:{...}}
+  const main={q:q.q,o:q.o,x:q.x,a:typeof q.a==="string"?q.a:undefined};
+  if(q.en)return {ar:main,en:Object.assign({},q.en)};
+  if(q.ar)return {en:main,ar:Object.assign({},q.ar)};
+  return /[؀-ۿ]/.test(q.q||"")?{ar:main}:{en:main};
+}
+function srsPool(){
+  const out=[],seenQ=new Set();
+  const add=(src,title,track,quiz,iv,prio)=>{
+    (quiz||[]).forEach((q,i)=>{if(!q||!q.q||!Array.isArray(q.o)||typeof q.a!=="number")return;const key=(q.q||"").slice(0,80);if(seenQ.has(key))return;seenQ.add(key);out.push({id:"q|"+src+"|"+i,t:"mcq",title,track,ans:q.a,b:biItem(q),prio})});
+    (iv||[]).forEach((q,i)=>{if(!q||!q.q||!q.a)return;const key=(q.q||"").slice(0,80);if(seenQ.has(key))return;seenQ.add(key);out.push({id:"i|"+src+"|"+i,t:"iv",title,track,b:biItem(q),prio})})};
+  col("lessons").forEach(l=>add(l.id,l.title,l.track,l.quiz,l.interview,l.done?0:(l.date===today()?1:2)));
+  const LR=window.MASARI_LEARN||{};Object.values(LR).forEach(l=>add(l.id||l.skill,l.title,l.track,l.quiz,l.interview,3));
+  return out;
+}
+function srsState(){
+  const st=S().srs||{},pool=srsPool(),t=today(),set=srsSet();
+  const due=pool.filter(c=>st[c.id]&&st[c.id].due<=t);
+  const newToday=Object.values(st).filter(x=>x.first===t).length;
+  const fresh=pool.filter(c=>!st[c.id]).sort((a,b)=>a.prio-b.prio);
+  const nNew=Math.max(0,(+set.perDay||0)-newToday);
+  const learned=Object.values(st).filter(x=>x.box>=2).length,mastered=Object.values(st).filter(x=>x.box>=5).length;
+  return {st,pool,due,fresh,nNew:Math.min(nNew,fresh.length),newToday,learned,mastered,set};
+}
+const srsDueCount=()=>{try{const s=srsState();return s.due.length+s.nNew}catch(e){return 0}};
+let session=null;
+function viewSRS(h){
+  if(session){drawCard(h);return}
+  const s=srsState(),total=s.due.length+s.nNew;
+  h.innerHTML='<div class="card"><b>المراجعة المتباعدة</b><div class="note">أسئلة دروسك تعود إليك في الوقت المناسب قبل أن تنساها: بعد يوم، ثم 3 أيام، ثم أسبوع، ثم أسبوعين، ثم شهر. إذا أخطأت في سؤال يعود غدًا. 10 دقائق يوميًا تكفي لتثبيت كل ما تدرسه.</div>'+
+    '<div class="pipe" style="grid-template-columns:repeat(3,1fr)"><div><b>'+s.due.length+'</b><small>مستحقة اليوم</small></div><div><b>'+s.nNew+'</b><small>جديدة اليوم</small></div><div><b>'+s.mastered+'</b><small>ثبتت في ذاكرتك</small></div></div>'+
+    '<div class="row"><button class="btn pri" id="srGo" type="button"'+(total?'':' disabled')+'>'+(total?'ابدأ مراجعة اليوم ('+total+' بطاقة)':'أنهيت مراجعة اليوم ✓')+'</button>'+(!total&&s.fresh.length?'<button class="btn" id="srMore" type="button">5 بطاقات جديدة إضافية</button>':'')+'</div>'+
+    '<div class="note">في بنك المراجعة '+s.pool.length+' بطاقة من دروسك ودروس المهارات · تعلّمت منها '+s.learned+'.</div></div>'+
+    '<div class="card"><b>الإعدادات</b><div class="grid2"><label>بطاقات جديدة يوميًا<select id="srPer">'+[0,5,8,12,20].map(n=>'<option'+(+s.set.perDay===n?" selected":"")+'>'+n+'</option>').join("")+'</select></label>'+
+    '<label>لغة البطاقات<select id="srLang"><option value="both"'+(s.set.lang==="both"?" selected":"")+'>العربية والإنجليزية</option><option value="ar"'+(s.set.lang==="ar"?" selected":"")+'>العربية</option><option value="en"'+(s.set.lang==="en"?" selected":"")+'>English</option></select></label></div>'+
+    '<div class="note">تُقدَّم أولًا أسئلة الدروس التي أنهيتها، ثم دروس اليوم، ثم بقية الدروس.</div></div>'+
+    trackBreak(s);
+  const go=$("#srGo",h);if(go)go.onclick=()=>startSession(s.due,s.fresh.slice(0,s.nNew));
+  const more=$("#srMore",h);if(more)more.onclick=()=>startSession([],s.fresh.slice(0,5));
+  $("#srPer",h).onchange=e=>{saveSetting("srs",Object.assign(srsSet(),{perDay:+e.target.value}));render()};
+  $("#srLang",h).onchange=e=>{saveSetting("srs",Object.assign(srsSet(),{lang:e.target.value}));render()};
+}
+function trackBreak(s){
+  const TR={it:"الحاسب والحوكمة",en:"الإنجليزية",sales:"المبيعات",general:"أساسيات التوظيف"};const by={};
+  s.pool.forEach(c=>{const k=TR[c.track]?c.track:"general";by[k]=by[k]||{n:0,l:0};by[k].n++;const x=s.st[c.id];if(x&&x.box>=2)by[k].l++});
+  const rows=Object.entries(by);if(!rows.length)return "";
+  return '<div class="card"><b>تقدّمك حسب المسار</b>'+rows.map(([k,v])=>{const p=pct(v.l,v.n);return '<div class="axrow"><div class="row" style="justify-content:space-between"><span>'+esc(TR[k])+'</span><span class="note">'+v.l+' / '+v.n+'</span></div><div class="bar"><i class="'+(p>=60?"ok":p>=25?"mid":"low")+'" style="width:'+p+'%"></i></div></div>'}).join("")+'</div>';
+}
+function startSession(due,fresh){session={q:shuffle(due).concat(fresh),i:0,ok:0,bad:0,shown:false};render()}
+function langPart(b,lang){const out=[];if((lang==="both"||lang==="ar")&&b.ar)out.push(["ar",b.ar]);if((lang==="both"||lang==="en")&&b.en)out.push(["en",b.en]);if(!out.length)out.push(b.ar?["ar",b.ar]:["en",b.en]);return out}
+function drawCard(h){
+  const s=session;const lang=srsSet().lang;
+  if(s.i>=s.q.length){const n=s.ok+s.bad;
+    h.innerHTML='<div class="card" style="text-align:center"><b style="font-size:18px">أحسنت! أنهيت '+n+' بطاقة</b><div class="note">صحيحة: '+s.ok+' · تحتاج مراجعة: '+s.bad+'</div><div class="note">الأسئلة التي أخطأت فيها تعود إليك غدًا.</div><div class="row" style="justify-content:center"><button class="btn pri" id="srEnd" type="button">رجوع</button></div></div>';
+    if(n&&!s.logged){s.logged=1;act("راجعت "+n+" بطاقة في المراجعة المتباعدة ("+s.ok+" صحيحة)","study")}
+    $("#srEnd",h).onclick=()=>{session=null;render()};return}
+  const c=s.q[s.i],parts=langPart(c.b,lang);
+  let body='<div class="row" style="justify-content:space-between"><span class="note">بطاقة '+(s.i+1)+' من '+s.q.length+'</span><button class="btn ghost" id="srStop" type="button">إيقاف</button></div><div class="bar"><i style="width:'+pct(s.i,s.q.length)+'%"></i></div>'+
+    '<div class="note">'+esc(c.title||"")+'</div>'+parts.map(([lg,p],k)=>'<div class="sr-q'+(k?" alt":"")+'" dir="'+(lg==="en"?"ltr":"rtl")+'">'+esc(p.q)+'</div>').join("");
+  if(c.t==="mcq"){
+    const opts=(parts[0][1].o||[]).map((o,i)=>{let alt=parts[1]&&parts[1][1].o&&parts[1][1].o[i];if(alt&&String(alt).trim()===String(o).trim())alt="";return '<button class="sr-opt" data-o="'+i+'" type="button"><span dir="auto">'+esc(o)+'</span>'+(alt?'<small dir="auto">'+esc(alt)+'</small>':'')+'</button>'}).join("");
+    body+='<div class="stack" style="gap:6px" id="srOpts">'+opts+'</div><div id="srFb"></div>';
+  }else{
+    body+=s.shown?'<div class="sr-a">'+parts.map(([lg,p])=>'<div dir="'+(lg==="en"?"ltr":"rtl")+'">'+esc(p.a||"")+'</div>').join("")+'</div><div class="note">قارن إجابتك بالنموذج بصدق.</div><div class="row"><button class="btn pri" data-g="1" type="button">تذكرتها جيدًا</button><button class="btn" data-g="0" type="button">لم أتذكرها</button></div>':
+      '<div class="note">فكّر في إجابتك أو قلها بصوت مسموع، ثم اعرض النموذج.</div><div class="row"><button class="btn pri" id="srShow" type="button">اعرض الإجابة النموذجية</button></div>';
+  }
+  h.innerHTML='<div class="card">'+body+'</div>';
+  $("#srStop",h).onclick=()=>{s.i=s.q.length;render()};
+  const show=$("#srShow",h);if(show)show.onclick=()=>{s.shown=true;render()};
+  $$("[data-g]",h).forEach(b=>b.onclick=()=>{gradeCard(c,b.dataset.g==="1");s.shown=false;s.i++;render()});
+  const op=$("#srOpts",h);if(op)op.onclick=e=>{const b=e.target.closest("[data-o]");if(!b||op.dataset.done)return;op.dataset.done=1;const pick=+b.dataset.o,ok=pick===c.ans;
+    $$("[data-o]",op).forEach(x=>{const i=+x.dataset.o;if(i===c.ans)x.classList.add("ok");else if(i===pick)x.classList.add("bad")});
+    const xs=parts.map(([lg,p])=>p.x?'<div dir="'+(lg==="en"?"ltr":"rtl")+'">'+esc(p.x)+'</div>':"").join("");
+    $("#srFb",h).innerHTML='<div class="sr-a"><b style="color:var(--'+(ok?"ok":"bad")+')">'+(ok?"إجابة صحيحة":"ليست الإجابة الصحيحة")+'</b>'+xs+'</div><div class="row"><button class="btn pri" id="srNext" type="button">التالي</button></div>';
+    gradeCard(c,ok);$("#srNext",h).onclick=()=>{s.i++;render()}};
+}
+function gradeCard(c,ok){
+  const cur=(S().srs||{})[c.id];const st=cur||{box:0,seen:0,lapses:0,first:today()};
+  const box=ok?Math.min((st.box||0)+1,IV.length-1):1;
+  L.write("srs",c.id,{box,due:addDays(today(),ok?IV[box]:1),seen:(st.seen||0)+1,lapses:(st.lapses||0)+(ok?0:1),last:today(),first:st.first||today(),t:c.t});
+  if(ok)session.ok++;else session.bad++;
+}
+
+/* =====================================================================
+   4) قصص المقابلة STAR
+   ===================================================================== */
+const COMPS=[
+ {k:"problem",n:"حل المشكلات",q:[["حدّثني عن مشكلة تقنية صعبة حللتها.","Tell me about a difficult technical problem you solved."],["صف موقفًا وجدت فيه سبب مشكلة متكررة ومنعت تكرارها.","Describe a time you found the root cause of a recurring problem."]]},
+ {k:"team",n:"العمل الجماعي",q:[["صف موقفًا عملت فيه ضمن فريق لتحقيق هدف مشترك.","Describe a time you worked in a team to reach a common goal."],["حدّثني عن مرة ساعدت فيها زميلًا لينجز عمله.","Tell me about a time you helped a colleague succeed."]]},
+ {k:"initiative",n:"المبادرة والقيادة",q:[["حدّثني عن مرة بادرت فيها بتحسين دون أن يُطلب منك.","Tell me about a time you took the initiative to improve something."],["صف موقفًا قدت فيه أشخاصًا أو مشروعًا.","Describe a time you led people or a project."]]},
+ {k:"pressure",n:"العمل تحت الضغط",q:[["صف موقفًا كان فيه وقت التسليم ضيقًا جدًا، وكيف تعاملت معه.","Describe a time you worked under a very tight deadline."],["حدّثني عن يوم تراكمت فيه المهام. كيف رتّبت الأولويات؟","Tell me about a day when tasks piled up. How did you prioritize?"]]},
+ {k:"conflict",n:"إدارة الخلاف",q:[["حدّثني عن خلاف مع زميل أو مدير وكيف حللته.","Tell me about a disagreement with a colleague or manager and how you resolved it."],["صف موقفًا لم توافق فيه على قرار. ماذا فعلت؟","Describe a time you disagreed with a decision. What did you do?"]]},
+ {k:"customer",n:"خدمة العميل أو المستخدم",q:[["صف موقفًا تعاملت فيه مع عميل أو مستخدم غاضب.","Describe a time you dealt with an angry customer or user."],["حدّثني عن مرة تجاوزت فيها توقعات عميل.","Tell me about a time you exceeded a customer's expectations."]]},
+ {k:"persuade",n:"الإقناع والمبيعات",q:[["حدّثني عن مرة أقنعت فيها عميلًا أو مديرًا بفكرة.","Tell me about a time you persuaded a client or manager."],["صف صفقة أو اتفاقًا صعبًا نجحت في إتمامه.","Describe a difficult deal or agreement you closed."]]},
+ {k:"failure",n:"الخطأ والتعلّم منه",q:[["حدّثني عن خطأ ارتكبته في العمل وماذا تعلّمت منه.","Tell me about a mistake you made at work and what you learned."],["صف هدفًا لم تحققه. ماذا فعلت بعد ذلك؟","Describe a goal you did not reach. What did you do next?"]]},
+ {k:"learning",n:"التعلّم السريع",q:[["صف مرة اضطررت فيها لتعلّم تقنية أو مهارة جديدة بسرعة.","Describe a time you had to learn a new technology or skill quickly."],["حدّثني عن مشروع بنيته بنفسك من الصفر.","Tell me about a project you built yourself from scratch."]]},
+ {k:"decision",n:"التحليل واتخاذ القرار",q:[["حدّثني عن قرار مهم اتخذته بناءً على بيانات أو تحليل.","Tell me about an important decision you made based on data."],["صف موقفًا اضطررت فيه لاتخاذ قرار دون معلومات كاملة.","Describe a time you had to decide without complete information."]]}
+];
+const stories=()=>col("star").sort((a,b)=>(b.updatedAt||"").localeCompare(a.updatedAt||""));
+let starPractice=null;
+function viewSTAR(h){
+  if(starPractice){drawPractice(h);return}
+  const ss=stories(),cov={};ss.forEach(s=>(s.comps||[]).forEach(k=>cov[k]=(cov[k]||0)+1));
+  const covered=COMPS.filter(c=>cov[c.k]).length;
+  h.innerHTML='<div class="card"><b>بنك قصص المقابلة (STAR)</b><div class="note">أغلب أسئلة المقابلات السلوكية تُجاب من 8 إلى 10 قصص حقيقية من خبرتك. اكتب كل قصة مرة واحدة: <b>الموقف</b> (Situation)، و<b>المهمة</b> (Task)، و<b>ما فعلته أنت</b> (Action)، و<b>النتيجة</b> بالأرقام إن أمكن (Result). ثم تدرّب عليها بصوت مسموع.</div>'+
+    '<div class="row" style="justify-content:space-between"><span class="note">غطّيت '+covered+' من '+COMPS.length+' كفاءات</span><span class="note">'+ss.length+' قصة</span></div><div class="bar"><i class="'+(covered>=8?"ok":covered>=4?"mid":"low")+'" style="width:'+pct(covered,COMPS.length)+'%"></i></div>'+
+    '<div class="comp-grid">'+COMPS.map(c=>'<span class="comp'+(cov[c.k]?" on":"")+'">'+(cov[c.k]?"✓ ":"")+esc(c.n)+'</span>').join("")+'</div>'+
+    '<div class="row"><button class="btn pri" id="stAdd" type="button">+ قصة</button><button class="btn" id="stPr" type="button"'+(ss.length?"":" disabled")+'>تدرّب الآن (دقيقتان)</button>'+(ss.length?'<button class="btn ghost" id="stPrint" type="button">اطبع قصصي للمراجعة</button>':'')+'</div></div>'+
+    (ss.length?ss.map(s=>'<article class="card st-c" data-id="'+esc(s.id)+'"><div class="row" style="justify-content:space-between;align-items:flex-start"><h3>'+esc(s.title)+'</h3><span class="note">'+(s.practiced?"تدرّبت "+s.practiced+" مرة":"لم تتدرب عليها بعد")+'</span></div>'+
+      '<div class="pf-tech">'+(s.comps||[]).map(k=>{const c=COMPS.find(x=>x.k===k);return c?'<span>'+esc(c.n)+'</span>':""}).join("")+'</div>'+
+      ["s","t","a","r"].map(k=>s[k]?'<div class="star-l"><b>'+({s:"الموقف",t:"المهمة",a:"ما فعلته",r:"النتيجة"})[k]+'</b><span>'+esc(s[k])+'</span></div>':"").join("")+
+      (s.en&&s.en.a?'<details><summary class="note">النسخة الإنجليزية</summary><div dir="ltr" class="note" style="white-space:pre-wrap">'+esc(["S: "+s.en.s,"T: "+s.en.t,"A: "+s.en.a,"R: "+s.en.r].join("\n"))+'</div></details>':'')+
+      '<div class="row"><button class="btn" data-st="en" type="button">'+(s.en&&s.en.a?"حدّث الإنجليزية":"ترجم وحسّن مع Claude")+'</button><button class="btn ghost" data-st="edit" type="button">تعديل</button></div></article>').join(""):
+      '<div class="empty">ابدأ بقصة عن مشكلة حللتها أو مشروع بنيته بنفسك. هذه أسهل قصة وأكثرها طلبًا.</div>');
+  $("#stAdd",h).onclick=()=>storyForm();
+  const pr=$("#stPr",h);if(pr)pr.onclick=()=>{starPractice={};render()};
+  const p2=$("#stPrint",h);if(p2)p2.onclick=printStories;
+  h.onclick=e=>{const b=e.target.closest("[data-st]");if(!b)return;const s=ss.find(x=>x.id===b.closest(".st-c").dataset.id);if(!s)return;if(b.dataset.st==="edit")storyForm(s);if(b.dataset.st==="en")storyEN(s)};
+}
+function storyForm(s){
+  s=s||{};const isNew=!s.id;const sel=new Set(s.comps||[]);
+  const m=modal(head(isNew?"قصة جديدة":"تعديل القصة")+
+    '<label>عنوان قصير<input id="sfT" value="'+esc(s.title)+'" placeholder="مثال: إصلاح انقطاع الشبكة في الفرع"></label>'+
+    '<div><span class="note">الكفاءات التي تثبتها هذه القصة</span><div class="comp-grid" id="sfC">'+COMPS.map(c=>'<button type="button" class="comp'+(sel.has(c.k)?" on":"")+'" data-k="'+c.k+'">'+esc(c.n)+'</button>').join("")+'</div></div>'+
+    '<label>الموقف (Situation) — أين ومتى وما الخلفية؟<textarea id="sfS" rows="2" placeholder="في شركة … كان النظام … يتوقف كل أسبوع">'+esc(s.s)+'</textarea></label>'+
+    '<label>المهمة (Task) — ما المطلوب منك تحديدًا؟<textarea id="sfTk" rows="2" placeholder="كُلّفت بإيجاد السبب وإعادة الخدمة قبل …">'+esc(s.t)+'</textarea></label>'+
+    '<label>ما فعلته (Action) — خطواتك أنت، بصيغة «أنا»<textarea id="sfA" rows="4" placeholder="1) حلّلت السجلات… 2) اكتشفت… 3) اقترحت…">'+esc(s.a)+'</textarea></label>'+
+    '<label>النتيجة (Result) — بالأرقام إن أمكن، وماذا تعلّمت<textarea id="sfR" rows="2" placeholder="توقف الانقطاع، ووفّرنا … ساعة شهريًا">'+esc(s.r)+'</textarea></label>'+
+    '<div class="row" style="justify-content:space-between"><button class="btn pri" id="sfOk" type="button">حفظ</button>'+(isNew?'':'<button class="btn danger" id="sfDel" type="button">حذف</button>')+'</div>');
+  const el=m.el;
+  $("#sfC",el).onclick=e=>{const b=e.target.closest("[data-k]");if(!b)return;b.classList.toggle("on");sel[b.classList.contains("on")?"add":"delete"](b.dataset.k)};
+  $("#sfOk",el).onclick=()=>{const d=Object.assign({},s,{title:val(el,"#sfT"),comps:[...sel],s:val(el,"#sfS"),t:val(el,"#sfTk"),a:val(el,"#sfA"),r:val(el,"#sfR"),updatedAt:nowISO()});delete d.id;
+    if(!d.title||!d.a){toast("اكتب العنوان وما فعلته على الأقل");return}if(!d.comps.length){toast("اختر كفاءة واحدة على الأقل");return}
+    L.write("star",isNew?L.genId():s.id,d);if(isNew)act("كتبت قصة مقابلة: "+d.title,"study");m.close();render()};
+  const del=$("#sfDel",el);if(del)del.onclick=()=>confirmBtn(del,()=>{L.remove("star",s.id);m.close();render()});
+}
+async function storyEN(s){
+  const r=await askClaudeJSON("هذه قصة حقيقية من خبرتي لأستخدمها في مقابلات العمل بأسلوب STAR. حسّن صياغتها بالإنجليزية المهنية (مستوى B2) لتُقال في دقيقتين تقريبًا، دون إضافة حقائق أو أرقام غير موجودة، واجعل الفعل بصيغة I.\n"+
+    "Situation: "+(s.s||"")+"\nTask: "+(s.t||"")+"\nAction: "+(s.a||"")+"\nResult: "+(s.r||"")+'\nأعد JSON: {"s":"…","t":"…","a":"…","r":"…","tip_ar":"نصيحة واحدة بالعربية لتقوية القصة"}',"ترجمة قصة STAR");
+  if(!r||!r.a)return;L.update("star",s.id,{en:{s:r.s||"",t:r.t||"",a:r.a||"",r:r.r||""},updatedAt:nowISO()});render();
+  if(r.tip_ar)modal(head("نصيحة لتقوية القصة")+'<div class="ap-how">'+esc(r.tip_ar)+'</div>');else toast("حُفظت النسخة الإنجليزية");
+}
+function printStories(){
+  const ss=stories();
+  printHTML('<div class="pr-doc" dir="rtl"><h1>قصص المقابلة · STAR</h1>'+ss.map(s=>'<div class="pf-pr-item"><h2>'+esc(s.title)+'</h2><p class="note">'+esc((s.comps||[]).map(k=>(COMPS.find(c=>c.k===k)||{}).n).filter(Boolean).join("، "))+'</p>'+
+    ["s","t","a","r"].map(k=>s[k]?'<p><b>'+({s:"الموقف",t:"المهمة",a:"ما فعلته",r:"النتيجة"})[k]+':</b> '+esc(s[k])+'</p>':"").join("")+
+    (s.en&&s.en.a?'<div dir="ltr"><p><b>S:</b> '+esc(s.en.s)+'</p><p><b>T:</b> '+esc(s.en.t)+'</p><p><b>A:</b> '+esc(s.en.a)+'</p><p><b>R:</b> '+esc(s.en.r)+'</p></div>':'')+'</div>').join("")+'</div>');
+}
+let rec=null,timer=null;
+function stopMedia(){try{if(rec&&rec.state!=="inactive")rec.stop()}catch(e){}if(rec&&rec.stream)rec.stream.getTracks().forEach(t=>t.stop());rec=null;clearInterval(timer);timer=null}
+function drawPractice(h){
+  const p=starPractice,ss=stories();
+  if(!p.q){const cov=new Set(ss.flatMap(s=>s.comps||[]));const pool=COMPS.filter(c=>!p.comp?cov.has(c.k):c.k===p.comp);const c=(pool.length?pool:COMPS)[Math.floor(Math.random()*(pool.length||COMPS.length))];
+    p.comp=p.comp||null;p.c=c;p.q=c.q[Math.floor(Math.random()*c.q.length)];p.left=120;p.audio=null}
+  const match=ss.filter(s=>(s.comps||[]).includes(p.c.k));
+  h.innerHTML='<div class="card"><div class="row" style="justify-content:space-between"><b>تدريب بصوت مسموع</b><button class="btn ghost" id="spX" type="button">رجوع</button></div>'+
+    '<label>الكفاءة<select id="spC"><option value="">من قصصي (عشوائي)</option>'+COMPS.map(c=>'<option value="'+c.k+'"'+(p.comp===c.k?" selected":"")+'>'+esc(c.n)+'</option>').join("")+'</select></label>'+
+    '<div class="sr-q">'+esc(p.q[0])+'</div><div class="sr-q alt" dir="ltr">'+esc(p.q[1])+'</div>'+
+    '<div class="sp-timer" id="spT">'+fmtSec(p.left)+'</div>'+
+    '<div class="row" style="justify-content:center"><button class="btn pri" id="spGo" type="button">'+(timer?"إيقاف":"ابدأ الإجابة")+'</button>'+(window.MediaRecorder?'<label class="btn" style="flex-direction:row"><input type="checkbox" id="spRec"'+(p.recOn!==false?" checked":"")+' style="width:auto"> سجّل صوتي</label>':'')+'<button class="btn" id="spNew" type="button">سؤال آخر</button></div>'+
+    '<div id="spAud">'+(p.audio?'<audio controls src="'+p.audio+'" style="width:100%"></audio><div class="note">استمع لإجابتك: هل ذكرت الموقف والنتيجة بوضوح؟ هل تكلمت بصيغة «أنا»؟</div>':'')+'</div></div>'+
+    '<div class="card"><b>'+(match.length?"قصصك لهذه الكفاءة":"لا قصة لهذه الكفاءة بعد")+'</b>'+(match.length?match.map(s=>'<details><summary><b>'+esc(s.title)+'</b></summary>'+["s","t","a","r"].map(k=>s[k]?'<div class="star-l"><b>'+({s:"الموقف",t:"المهمة",a:"ما فعلته",r:"النتيجة"})[k]+'</b><span>'+esc(s[k])+'</span></div>':"").join("")+'<div class="row"><button class="btn" data-done="'+esc(s.id)+'" type="button">استخدمت هذه القصة ✓</button></div></details>').join(""):'<div class="note">اكتب قصة لهذه الكفاءة من «+ قصة».</div>')+
+    '<label>أو اكتب إجابتك هنا ليقيّمها Claude<textarea id="spAns" rows="3" dir="auto">'+esc(p.ans||"")+'</textarea></label><div class="row"><button class="btn" id="spAI" type="button">قيّم إجابتي مع Claude</button></div></div>';
+  $("#spX",h).onclick=()=>{stopMedia();starPractice=null;render()};
+  $("#spC",h).onchange=e=>{stopMedia();starPractice={comp:e.target.value||null};render()};
+  $("#spNew",h).onclick=()=>{stopMedia();starPractice={comp:p.comp};render()};
+  const rc=$("#spRec",h);if(rc)rc.onchange=()=>{p.recOn=rc.checked};
+  $("#spAns",h).oninput=e=>{p.ans=e.target.value};
+  $("#spGo",h).onclick=async()=>{
+    if(timer){finishTake(h);return}
+    p.left=120;p.audio=null;
+    if(window.MediaRecorder&&p.recOn!==false){try{const stream=await navigator.mediaDevices.getUserMedia({audio:true});const chunks=[];rec=new MediaRecorder(stream);rec.stream=stream;
+      rec.ondataavailable=e=>{if(e.data&&e.data.size)chunks.push(e.data)};rec.onstop=()=>{const b=new Blob(chunks,{type:rec&&rec.mimeType||"audio/mp4"});p.audio=URL.createObjectURL(b);stream.getTracks().forEach(t=>t.stop());if(starPractice===p)render()};rec.start()}catch(e){toast("لم يُسمح بالميكروفون. التدريب يعمل بدون تسجيل.")}}
+    timer=setInterval(()=>{p.left--;const t=$("#spT");if(t)t.textContent=fmtSec(Math.max(0,p.left));if(p.left<=0)finishTake(h)},1000);
+    const b=$("#spGo",h);if(b)b.textContent="إيقاف";
+  };
+  h.onclick=e=>{const b=e.target.closest("[data-done]");if(!b)return;const s=ss.find(x=>x.id===b.dataset.done);if(!s)return;L.update("star",s.id,{practiced:(s.practiced||0)+1,lastPracticed:today()});act("تدرّبت على قصة المقابلة: "+s.title,"study");toast("أحسنت! سُجّل التدريب");starPractice={comp:p.comp};render()};
+  $("#spAI",h).onclick=async()=>{const a=($("#spAns",h).value||"").trim();if(!a){toast("اكتب إجابتك أولًا");return}
+    const t=await askClaude("سؤال مقابلة سلوكي: «"+p.q[0]+"» ("+p.q[1]+").\nهذه إجابتي:\n"+a+"\n\nقيّم إجابتي بالعربية حسب أسلوب STAR: هل الموقف والمهمة واضحان؟ هل ركّزت على ما فعلته أنا؟ هل النتيجة واضحة وبالأرقام؟ أعطني درجة من 10، وثلاث ملاحظات محددة للتحسين، ثم نسخة محسّنة من إجابتي بالإنجليزية تُقال في دقيقتين، دون اختراع حقائق جديدة.");
+    if(t)modal(head("تقييم إجابتك")+'<div class="ai">'+esc(t)+'</div>')};
+}
+function finishTake(h){clearInterval(timer);timer=null;try{if(rec&&rec.state!=="inactive")rec.stop()}catch(e){}rec=null;const b=$("#spGo");if(b)b.textContent="ابدأ الإجابة";if(!starPractice.audio)render()}
+const fmtSec=s=>Math.floor(s/60)+":"+String(s%60).padStart(2,"0");
+
+/* =====================================================================
+   5) مهارات السوق — Market skills analysis from collected jobs
+   ===================================================================== */
+const SK=[
+ ["itil","ITIL وإدارة الخدمات","it",/\bITIL\b|ITSM|service management|إدارة الخدمات/i],
+ ["cobit","COBIT","it",/\bCOBIT\b/i],
+ ["gov","حوكمة تقنية المعلومات","it",/IT governance|\bGRC\b|حوكمة/i],
+ ["iso27001","ISO 27001 / ISMS","it",/27001|\bISMS\b/i],
+ ["risk","إدارة المخاطر","it",/\brisk|مخاطر/i],
+ ["audit","تدقيق تقنية المعلومات","it",/\baudit|تدقيق|\bCISA\b/i],
+ ["compliance","الامتثال والسياسات","it",/complian|امتثال|polic(y|ies)|سياسات/i],
+ ["security","الأمن السيبراني","it",/cyber|information security|\bSOC\b|SIEM|أمن المعلومات|الأمن السيبراني/i],
+ ["network","الشبكات","it",/network|شبك|\bLAN\b|\bWAN\b|TCP\/IP|routing|switching/i],
+ ["ccna","Cisco / CCNA","it",/\bCCNA\b|\bCCNP\b|\bCisco\b/i],
+ ["firewall","الجدران النارية","it",/firewall|Fortinet|FortiGate|Palo Alto|جدار/i],
+ ["windows","Windows Server وActive Directory","it",/Windows Server|Active Directory|Group Policy|\bGPO\b|\bDNS\b|\bDHCP\b/i],
+ ["m365","Microsoft 365","it",/Microsoft 365|Office 365|\bO365\b|Exchange|SharePoint|Intune|\bTeams\b/i],
+ ["linux","Linux","it",/\bLinux\b|Ubuntu|Red ?Hat|\bRHEL\b/i],
+ ["virtual","المحاكاة الافتراضية","it",/VMware|Hyper-V|virtuali[sz]|افتراضي/i],
+ ["cloud","الحوسبة السحابية","it",/\bcloud\b|\bAzure\b|\bAWS\b|سحاب/i],
+ ["sql","SQL وقواعد البيانات","it",/\bSQL\b|database|قواعد البيانات|قاعدة بيانات|\bOracle\b|MySQL/i],
+ ["helpdesk","الدعم الفني","it",/help ?desk|service desk|technical support|IT support|desktop support|troubleshoot|الدعم الفني/i],
+ ["hardware","صيانة الأجهزة والطابعات","it",/hardware|printers?|الأجهزة|طابع/i],
+ ["erp","أنظمة ERP","it",/\bERP\b|\bSAP\b|Dynamics|Oracle EBS/i],
+ ["python","البرمجة والأتمتة","it",/Python|PowerShell|scripting|programming|برمج/i],
+ ["excel","Excel","general",/\bExcel\b|إكسل|اكسل/i],
+ ["powerbi","تحليل البيانات وPower BI","general",/Power ?BI|Tableau|dashboard|data analy|تحليل البيانات/i],
+ ["pm","إدارة المشاريع","general",/project manag|\bPMP\b|\bAgile\b|Scrum|إدارة المشاريع/i],
+ ["english","الإنجليزية","general",/English|الإنجليزية|الانجليزية|bilingual/i],
+ ["comm","التواصل والعروض التقديمية","general",/communication|presentation|مهارات التواصل|عروض تقديمية/i],
+ ["driving","رخصة قيادة","general",/driving licen[cs]e|رخصة قيادة|رخصة سياقة/i],
+ ["b2b","مبيعات الشركات B2B","sales",/\bB2B\b|corporate sales|enterprise sales|مبيعات الشركات/i],
+ ["keyacc","إدارة الحسابات الرئيسية","sales",/key account|account manag|إدارة الحسابات|كبار العملاء/i],
+ ["crm","أنظمة CRM","sales",/\bCRM\b|Salesforce|HubSpot|Zoho/i],
+ ["negotiation","التفاوض","sales",/negotiat|تفاوض/i],
+ ["targets","تحقيق الأهداف البيعية","sales",/sales target|\btargets?\b|\bquota|\bKPIs?\b|المستهدف|الأهداف البيعية/i],
+ ["bizdev","تطوير الأعمال وجلب العملاء","sales",/business development|lead generation|prospect|pipeline|تطوير الأعمال/i],
+ ["tender","المناقصات والعروض الفنية","sales",/tender|\bRFP\b|proposal|مناقص/i],
+ ["team","قيادة فريق المبيعات","sales",/team lead|manage a team|sales team|فريق المبيعات|قيادة فريق/i]
+];
+const mkSet=()=>setting("market",{have:{},not:{}});
+function myCorpus(){const p=prof();return [p.text,p.name].concat(col("portfolio").map(x=>x.tech+" "+x.summary)).concat(col("certs").filter(c=>c.status==="done").map(c=>c.name)).join(" \n ")}
+function haveSkill(k,rx,set,corp){if(set.not[k])return false;if(set.have[k])return true;return rx.test(corp)}
+let mkField="all";
+function viewMarket(h){
+  const jobs=col("jobs").filter(j=>mkField==="all"||j.field===mkField),set=mkSet(),corp=myCorpus();
+  const rows=SK.map(([k,n,f,rx])=>{const c=jobs.filter(j=>rx.test([j.title,j.description,j.notes].join(" "))).length;return {k,n,f,c,p:pct(c,jobs.length),have:haveSkill(k,rx,set,corp)}}).filter(r=>r.c>0).sort((a,b)=>b.c-a.c);
+  const gaps=rows.filter(r=>!r.have);
+  h.innerHTML='<div class="card"><b>ماذا يطلب سوق العمل؟</b><div class="note">يقرأ التطبيق متطلبات كل الوظائف التي وصلتك ('+jobs.length+' وظيفة)، ويعرض أكثر المهارات طلبًا، ويقارنها بمهاراتك المذكورة في نبذتك المهنية ومشاريعك وشهاداتك. تزداد الدقة كلما زادت الوظائف.</div>'+
+    '<div class="chips" id="mkF">'+[["all","كل المجالات"],["it","تقنية المعلومات"],["sales","المبيعات"]].map(([k,n])=>'<button class="chip" data-f="'+k+'" aria-pressed="'+(mkField===k)+'">'+n+'</button>').join("")+'</div></div>'+
+    (jobs.length<5?'<div class="ap-how">النتائج مبدئية لأن عدد الوظائف قليل. ستتحسن تلقائيًا مع وصول وظائف جديدة كل يوم.</div>':'')+
+    (gaps.length?'<div class="card"><b>أهم فجواتك الآن</b><div class="note">مهارات مطلوبة كثيرًا ولم تظهر في ملفك. ابدأ بالأولى.</div>'+gaps.slice(0,3).map((r,i)=>'<div class="row" style="justify-content:space-between"><span><b>'+(i+1)+'.</b> '+esc(r.n)+' <span class="note">· في '+r.c+' وظيفة</span></span><button class="btn" data-mk="plan" data-k="'+r.k+'" type="button">أضف للخطة</button></div>').join("")+'</div>':'')+
+    '<div class="card"><b>المهارات المطلوبة</b>'+(rows.length?rows.map(r=>'<div class="mk-row"><div class="row" style="justify-content:space-between"><span>'+esc(r.n)+'</span><span class="note">'+r.c+' وظيفة · '+r.p+'٪</span></div><div class="bar"><i class="'+(r.have?"ok":"low")+'" style="width:'+Math.max(r.p,3)+'%"></i></div>'+
+      '<div class="row" style="justify-content:space-between"><span class="note" style="color:var(--'+(r.have?"ok":"bad")+')">'+(r.have?"✓ لديك":"فجوة")+'</span><span class="row">'+(r.have?'<button class="btn ghost" data-mk="not" data-k="'+r.k+'" type="button">ليست لدي</button>':'<button class="btn ghost" data-mk="have" data-k="'+r.k+'" type="button">لديّ هذه المهارة</button><button class="btn" data-mk="plan" data-k="'+r.k+'" type="button">أضف للخطة</button>')+'</span></div></div>').join(""):'<div class="note">لا توجد وظائف كافية للتحليل بعد.</div>')+'</div>'+
+    '<div class="note">تُحدَّد «لديك» تلقائيًا من نص نبذتك المهنية في «مستنداتي»، وتقنيات مشاريعك، وشهاداتك المكتملة. صحّحها بالأزرار إن لزم.</div>';
+  $("#mkF",h).onclick=e=>{const c=e.target.closest("[data-f]");if(!c)return;mkField=c.dataset.f;render()};
+  h.onclick=e=>{const b=e.target.closest("[data-mk]");if(!b)return;const k=b.dataset.k,s=mkSet(),sk=SK.find(x=>x[0]===k);
+    if(b.dataset.mk==="have"){s.have[k]=1;delete s.not[k];saveSetting("market",s);render()}
+    if(b.dataset.mk==="not"){s.not[k]=1;delete s.have[k];saveSetting("market",s);render()}
+    if(b.dataset.mk==="plan"&&sk){L.write("plan",L.genId(),{field:sk[2]==="sales"?"sales":"it",topic:"تعلّم: "+sk[1],notes:"مهارة مطلوبة في سوق العمل (من تحليل الوظائف)",date:addDays(today(),1),done:false,addedAt:nowISO()});toast("أُضيفت إلى خطة المراجعة في «التطوير»")}};
+}
+
+/* =====================================================================
+   6) المختبر — SQL sandbox, subnetting drills, workplace scenarios
+   ===================================================================== */
+const LAB_DB=`
+CREATE TABLE departments(id INTEGER PRIMARY KEY,name TEXT,location TEXT);
+INSERT INTO departments VALUES(1,'تقنية المعلومات','مسقط'),(2,'المبيعات','مسقط'),(3,'الموارد البشرية','مسقط'),(4,'المالية','صحار'),(5,'العمليات','صلالة');
+CREATE TABLE employees(id INTEGER PRIMARY KEY,name TEXT,dept_id INTEGER,job_title TEXT,salary REAL,hire_date TEXT,city TEXT);
+INSERT INTO employees VALUES
+(1,'أحمد البلوشي',1,'مدير تقنية المعلومات',2400,'2016-03-01','مسقط'),(2,'فاطمة الحارثية',1,'مهندسة شبكات',1500,'2019-09-15','مسقط'),
+(3,'سالم الهنائي',1,'أخصائي دعم فني',850,'2022-01-10','صحار'),(4,'مريم الكندية',1,'محللة أمن معلومات',1350,'2021-05-20','مسقط'),
+(5,'خالد الرواحي',2,'مدير المبيعات',2200,'2015-11-01','مسقط'),(6,'نوال المعمرية',2,'مسؤولة حسابات رئيسية',1250,'2020-02-17','مسقط'),
+(7,'يوسف الشكيلي',2,'مندوب مبيعات',780,'2023-06-04','صحار'),(8,'عائشة الريامية',2,'مندوبة مبيعات',800,'2022-10-12','صلالة'),
+(9,'حمد العامري',3,'أخصائي موارد بشرية',950,'2018-04-08','مسقط'),(10,'ليلى السعدية',4,'محاسبة',1000,'2017-08-21','صحار'),
+(11,'سعيد الغافري',4,'مدير مالي',2100,'2014-01-05','صحار'),(12,'هدى الزدجالية',5,'منسقة عمليات',900,'2021-12-01','صلالة'),
+(13,'بدر السيابي',5,'مشرف مستودع',1100,'2019-03-11','صلالة'),(14,'رحمة البوسعيدية',1,'مطورة أنظمة',1450,'2024-02-01','مسقط');
+CREATE TABLE tickets(id INTEGER PRIMARY KEY,emp_id INTEGER,category TEXT,priority TEXT,status TEXT,opened TEXT,closed TEXT);
+INSERT INTO tickets VALUES
+(1,7,'بريد','متوسطة','مغلقة','2025-01-05','2025-01-06'),(2,10,'طابعة','منخفضة','مغلقة','2025-01-08','2025-01-12'),(3,5,'شبكة','عالية','مغلقة','2025-01-15','2025-01-15'),
+(4,12,'حساب','متوسطة','مغلقة','2025-02-02','2025-02-03'),(5,8,'شبكة','عالية','مغلقة','2025-02-10','2025-02-11'),(6,9,'برنامج','منخفضة','مغلقة','2025-02-18','2025-02-25'),
+(7,11,'بريد','عالية','مغلقة','2025-03-01','2025-03-01'),(8,13,'طابعة','متوسطة','مغلقة','2025-03-09','2025-03-13'),(9,6,'حساب','منخفضة','مغلقة','2025-03-20','2025-03-21'),
+(10,7,'شبكة','متوسطة','مغلقة','2025-04-02','2025-04-04'),(11,10,'طابعة','منخفضة','مغلقة','2025-04-14','2025-04-20'),(12,3,'برنامج','متوسطة','مغلقة','2025-05-06','2025-05-08'),
+(13,12,'شبكة','عالية','مغلقة','2025-05-19','2025-05-20'),(14,9,'بريد','متوسطة','مغلقة','2025-06-01','2025-06-02'),(15,8,'طابعة','منخفضة','مفتوحة','2025-06-10',NULL),
+(16,5,'شبكة','عالية','مفتوحة','2025-06-12',NULL),(17,11,'حساب','متوسطة','مفتوحة','2025-06-13',NULL),(18,13,'برنامج','عالية','مفتوحة','2025-06-14',NULL),
+(19,6,'بريد','منخفضة','مفتوحة','2025-06-15',NULL),(20,10,'شبكة','متوسطة','مغلقة','2025-06-02','2025-06-05');
+CREATE TABLE assets(id INTEGER PRIMARY KEY,type TEXT,brand TEXT,emp_id INTEGER,purchase_date TEXT,cost REAL);
+INSERT INTO assets VALUES
+(1,'حاسوب محمول','Dell',1,'2023-01-10',520),(2,'حاسوب محمول','HP',2,'2022-06-01',480),(3,'حاسوب مكتبي','Dell',3,'2021-09-12',350),(4,'حاسوب محمول','Lenovo',4,'2023-03-03',450),
+(5,'حاسوب محمول','Dell',5,'2020-11-20',500),(6,'هاتف ذكي','Samsung',5,'2024-01-15',300),(7,'حاسوب محمول','HP',6,'2022-02-14',470),(8,'هاتف ذكي','Apple',6,'2024-05-01',420),
+(9,'حاسوب مكتبي','HP',10,'2019-07-07',330),(10,'حاسوب محمول','Lenovo',11,'2023-08-19',540),(11,'طابعة','HP',NULL,'2020-03-01',210),(12,'حاسوب محمول','Dell',14,'2024-02-01',560);
+CREATE TABLE sales(id INTEGER PRIMARY KEY,emp_id INTEGER,client TEXT,sector TEXT,amount REAL,sale_date TEXT,region TEXT);
+INSERT INTO sales VALUES
+(1,5,'بنك الساحل','بنوك',12000,'2024-11-10','مسقط'),(2,6,'مستشفى النور','صحة',8500,'2024-12-02','مسقط'),(3,7,'مصنع صحار للبلاستيك','صناعة',4200,'2025-01-14','صحار'),
+(4,8,'فندق ظفار','ضيافة',3100,'2025-01-28','صلالة'),(5,6,'شركة الواحة للاتصالات','اتصالات',15000,'2025-02-11','مسقط'),(6,5,'وزارة الخدمات','حكومي',22000,'2025-02-25','مسقط'),
+(7,7,'ميناء الشمال','لوجستيات',6800,'2025-03-09','صحار'),(8,8,'مدارس الجنوب','تعليم',2900,'2025-03-21','صلالة'),(9,6,'بنك الساحل','بنوك',9400,'2025-04-03','مسقط'),
+(10,7,'مصنع صحار للبلاستيك','صناعة',3700,'2025-04-17','صحار'),(11,5,'هيئة النقل','حكومي',18500,'2025-05-06','مسقط'),(12,8,'فندق ظفار','ضيافة',2600,'2025-05-19','صلالة'),
+(13,6,'مستشفى النور','صحة',7200,'2025-06-01','مسقط'),(14,7,'ميناء الشمال','لوجستيات',5100,'2025-06-08','صحار'),(15,5,'شركة الواحة للاتصالات','اتصالات',11000,'2025-06-12','مسقط'),
+(16,8,'مدارس الجنوب','تعليم',3300,'2025-06-15','صلالة'),(17,6,'شركة الأفق للتأمين','تأمين',6400,'2025-06-20','مسقط'),(18,7,'شركة الباطنة للأغذية','أغذية',2800,'2025-06-22','صحار');`;
+const SQLX=[
+ {t:"اعرض كل بيانات جدول الأقسام departments.",h:"SELECT * FROM اسم_الجدول;",s:"SELECT * FROM departments;"},
+ {t:"اعرض اسم كل موظف (name) وراتبه (salary) فقط.",h:"اكتب أسماء الأعمدة بعد SELECT مفصولة بفاصلة.",s:"SELECT name, salary FROM employees;"},
+ {t:"اعرض أسماء الموظفين الذين يعملون في مدينة صحار.",h:"استخدم WHERE city = 'صحار'",s:"SELECT name FROM employees WHERE city='صحار';"},
+ {t:"اعرض اسم وراتب الموظفين الذين رواتبهم أكثر من 1200، مرتبين من الأعلى راتبًا.",h:"WHERE salary > 1200 ثم ORDER BY salary DESC",s:"SELECT name, salary FROM employees WHERE salary>1200 ORDER BY salary DESC;",ord:1},
+ {t:"كم عدد التذاكر المفتوحة (status = 'مفتوحة')؟",h:"COUNT(*) مع WHERE",s:"SELECT COUNT(*) FROM tickets WHERE status='مفتوحة';"},
+ {t:"اعرض كل فئة تذاكر (category) وعدد تذاكرها.",h:"GROUP BY category",s:"SELECT category, COUNT(*) FROM tickets GROUP BY category;"},
+ {t:"اعرض اسم كل موظف واسم القسم الذي يعمل فيه.",h:"JOIN departments ON employees.dept_id = departments.id",s:"SELECT e.name, d.name FROM employees e JOIN departments d ON e.dept_id=d.id;"},
+ {t:"اعرض اسم كل قسم ومتوسط رواتب موظفيه.",h:"JOIN ثم AVG(salary) مع GROUP BY اسم القسم",s:"SELECT d.name, AVG(e.salary) FROM employees e JOIN departments d ON e.dept_id=d.id GROUP BY d.name;"},
+ {t:"اعرض فئات التذاكر التي لها أكثر من 4 تذاكر، مع عددها.",h:"بعد GROUP BY استخدم HAVING COUNT(*) > 4",s:"SELECT category, COUNT(*) FROM tickets GROUP BY category HAVING COUNT(*)>4;"},
+ {t:"اعرض رقم التذكرة واسم صاحبها لكل تذكرة مفتوحة أولويتها عالية.",h:"JOIN employees ثم شرطان في WHERE مع AND",s:"SELECT t.id, e.name FROM tickets t JOIN employees e ON t.emp_id=e.id WHERE t.status='مفتوحة' AND t.priority='عالية';"},
+ {t:"اعرض اسم كل مندوب مبيعات وإجمالي مبيعاته، من الأعلى إلى الأقل.",h:"SUM(amount) مع GROUP BY والترتيب DESC",s:"SELECT e.name, SUM(s.amount) FROM sales s JOIN employees e ON s.emp_id=e.id GROUP BY e.name ORDER BY SUM(s.amount) DESC;",ord:1},
+ {t:"اعرض أسماء الموظفين الذين ليس لديهم أي جهاز مسجل في جدول الأصول assets.",h:"LEFT JOIN assets ثم WHERE assets.id IS NULL، أو NOT IN",s:"SELECT name FROM employees WHERE id NOT IN (SELECT emp_id FROM assets WHERE emp_id IS NOT NULL);"},
+ {t:"اعرض إجمالي المبيعات لكل قطاع (sector) في سنة 2025 فقط.",h:"WHERE sale_date LIKE '2025%' ثم GROUP BY sector",s:"SELECT sector, SUM(amount) FROM sales WHERE sale_date LIKE '2025%' GROUP BY sector;"},
+ {t:"اعرض متوسط مدة إغلاق التذاكر بالأيام لكل فئة (للتذاكر المغلقة فقط).",h:"julianday(closed) - julianday(opened) ثم AVG",s:"SELECT category, AVG(julianday(closed)-julianday(opened)) FROM tickets WHERE closed IS NOT NULL GROUP BY category;"},
+ {t:"اعرض اسم الموظف الأعلى راتبًا في كل قسم مع راتبه.",h:"استعلام فرعي: salary = (SELECT MAX(salary) FROM employees WHERE dept_id = e.dept_id)",s:"SELECT e.name, e.salary FROM employees e WHERE e.salary=(SELECT MAX(salary) FROM employees WHERE dept_id=e.dept_id);"}
+];
+const SCEN=[
+ {k:"itil",n:"تصنيف البلاغات حسب ITIL",t:"صنّف كل بلاغ: حادث (Incident) أم مشكلة (Problem) أم طلب خدمة (Service Request) أم تغيير (Change)؟ ولماذا؟\nأ) موظف لا يستطيع فتح بريده منذ الصباح.\nب) الطابعة في الطابق الثاني تتعطل كل أسبوع للسبب نفسه.\nج) موظف جديد يحتاج حساب بريد وجهازًا.\nد) تحديث نظام الرواتب إلى إصدار جديد يوم الجمعة.",
+  a:"أ) حادث: انقطاع غير مخطط لخدمة، والهدف إعادة الخدمة بسرعة.\nب) مشكلة: تكرار الحادث نفسه يعني وجود سبب جذري، فيُفتح سجل مشكلة لتحليله ومنع تكراره، مع حل بديل مؤقت.\nج) طلب خدمة: طلب اعتيادي مخطط له، يُنفَّذ بإجراء قياسي.\nد) تغيير: تعديل على نظام قائم، يحتاج طلب تغيير يقيّم المخاطر وخطة الرجوع، ويُعتمد قبل التنفيذ (ممارسة تمكين التغيير)."},
+ {k:"risk",n:"سجل مخاطر لنظام الرواتب",t:"نظام الرواتب يعمل على خادم واحد داخل الشركة، ولا توجد نسخة احتياطية خارج المبنى. اكتب مخاطرتين: الوصف، والاحتمالية والأثر (من 1 إلى 5)، وخيار المعالجة، ومالك المخاطرة.",
+  a:"1) تعطل الخادم أو تلف القرص وفقدان بيانات الرواتب.\n• الاحتمالية 3، الأثر 5، الدرجة 15 (عالية).\n• المعالجة: تخفيف، بنسخ احتياطي يومي إلى موقع آخر أو السحابة، واختبار الاستعادة دوريًا، وتوثيق خطة تعافٍ.\n• المالك: مدير تقنية المعلومات.\n2) وصول غير مصرح به إلى بيانات الرواتب.\n• الاحتمالية 2، الأثر 5، الدرجة 10.\n• المعالجة: تخفيف، بصلاحيات أقل امتياز، والتحقق متعدد العوامل، ومراجعة الصلاحيات كل ربع سنة، وسجلات تدقيق.\n• المالك: مالك البيانات (مدير الموارد البشرية أو المالية) بالتنسيق مع أمن المعلومات.\nبعد المعالجة تُقيَّم المخاطر المتبقية وتُقارن بشهية المخاطر."},
+ {k:"raci",n:"مصفوفة RACI لمشروع",t:"مشروع نقل البريد إلى Microsoft 365. الأطراف: الإدارة العليا، ومدير التقنية، ومهندس الأنظمة، ومكتب الخدمة، والموارد البشرية. وزّع R وA وC وI على أربعة أنشطة: اعتماد المشروع والميزانية، وتنفيذ النقل، وإبلاغ الموظفين وتدريبهم، ودعم المستخدمين بعد النقل.",
+  a:"قاعدة مهمة: جهة واحدة فقط A (المحاسَب) لكل نشاط.\n• اعتماد المشروع والميزانية: A الإدارة العليا، R مدير التقنية، I البقية.\n• تنفيذ النقل: A مدير التقنية، R مهندس الأنظمة، C مكتب الخدمة، I الموارد البشرية.\n• إبلاغ الموظفين وتدريبهم: A مدير التقنية، R مكتب الخدمة والموارد البشرية، C مهندس الأنظمة.\n• الدعم بعد النقل: A مدير التقنية، R مكتب الخدمة، C مهندس الأنظمة.\nR ينفّذ، وA يعتمد ويُحاسَب، وC يُستشار قبل القرار، وI يُبلَّغ بعده."},
+ {k:"bia",n:"RTO وRPO لنظام نقاط البيع",t:"سلسلة محلات تبيع عبر نظام نقاط بيع مركزي. اقترح قيمة RTO وقيمة RPO مع التبرير، واذكر إجراءين يحققانهما.",
+  a:"• RTO (أقصى مدة توقف مقبولة): قصيرة، مثل ساعة إلى 4 ساعات، لأن توقف البيع خسارة مباشرة وإزعاج للعملاء.\n• RPO (أقصى فقد بيانات مقبول): دقائق، مثل 15 دقيقة، لأن فقد المعاملات يسبب فروقات مالية ومخزنية.\n• إجراءات مقترحة: وضع عمل دون اتصال في الفروع مع مزامنة لاحقة، ونسخ متماثل لقاعدة البيانات إلى موقع آخر، ونسخ احتياطي متكرر، وإجراء يدوي بديل، واختبار خطة التعافي دوريًا.\nالقيم النهائية تُحدَّد مع الإدارة من نتائج تحليل أثر الأعمال (BIA)، وكلما قصرت زادت التكلفة."},
+ {k:"angry",n:"الرد على عميل غاضب",t:"عميل شركة تأخر توريد طلبه أسبوعين، ويتصل غاضبًا ويهدد بإلغاء العقد. كيف تدير المكالمة؟ اكتب ما ستقوله باختصار.",
+  a:"1) استمع حتى ينتهي دون مقاطعة، ثم لخّص شكواه ليشعر أنك فهمته.\n2) اعتذر بوضوح دون تبرير طويل: «أعتذر، التأخير غير مقبول، وأتفهم أثره على عملكم.»\n3) اذكر السبب باختصار وبصدق.\n4) قدّم حلًا محددًا بتاريخ: «سيصلكم الطلب يوم الأحد، وسأتابع الشحنة بنفسي.»\n5) قدّم تعويضًا مناسبًا إن أمكن، كخصم أو شحن مجاني على الطلب القادم، بعد موافقة الإدارة.\n6) أكّد كل ما اتفقتما عليه برسالة مكتوبة، واتصل به بعد التسليم.\nالهدف حفظ العلاقة، لا كسب النقاش."},
+ {k:"kpi",n:"مؤشرات أداء لمكتب الخدمة",t:"مديرك طلب أربعة مؤشرات أداء (KPI) لقياس جودة مكتب الخدمة. اقترحها، مع طريقة القياس وهدف مبدئي لكل منها.",
+  a:"• نسبة الحل من أول اتصال (FCR): البلاغات المحلولة دون تحويل ÷ الإجمالي. الهدف المبدئي 70٪ مثلًا.\n• الالتزام باتفاقية مستوى الخدمة (SLA): البلاغات المحلولة ضمن الوقت المتفق عليه لكل أولوية. الهدف 90٪ أو أكثر.\n• متوسط وقت الحل (MTTR) لكل أولوية: يُقاس بالساعات، ويُتابع اتجاهه شهريًا.\n• رضا المستخدمين (CSAT): استبيان قصير بعد إغلاق البلاغ. الهدف 4 من 5 أو أكثر.\n• مؤشر إضافي: نسبة البلاغات المعاد فتحها، وكلما قلّت كان أفضل.\nالأهداف تُضبط بعد قياس الوضع الحالي لمدة شهر."},
+ {k:"90",n:"خطة أول 90 يومًا في الوظيفة",t:"عُيّنت أخصائي حاسب آلي في جهة حكومية. اكتب خطتك لأول 30 و60 و90 يومًا. هذا سؤال شائع في المقابلات.",
+  a:"• أول 30 يومًا (أتعلّم): أفهم الأنظمة والشبكة والسياسات والإجراءات، وأتعرّف على الفريق والمستخدمين الرئيسيين، وأراجع البلاغات المتكررة، وأوثّق ما أتعلمه.\n• حتى 60 يومًا (أساهم): أتولى بلاغات ومهام بنفسي، وأحل مشكلتين متكررتين، وأكتب أدلة مختصرة للمستخدمين.\n• حتى 90 يومًا (أحسّن): أقدّم مقترح تحسين موثقًا بالأرقام، مثل تقليل زمن حل نوع معين من البلاغات، وأتفق مع مديري على أهداف الأشهر التالية.\nفي المقابلة اربط الخطة بما قرأته عن الجهة."},
+ {k:"sales",n:"خطة مبيعات B2B لربع سنة",t:"هدفك 50,000 ريال عُماني في 3 أشهر لحلول شبكات للشركات في مسقط. متوسط الصفقة 5,000 ريال، ونسبة الإغلاق من العروض 25٪. احسب ما تحتاجه من عروض ولقاءات، واكتب خطتك.",
+  a:"• الصفقات المطلوبة: 50,000 ÷ 5,000 = 10 صفقات.\n• العروض المطلوبة: 10 ÷ 25٪ = 40 عرضًا، أي نحو 3 إلى 4 عروض أسبوعيًا.\n• إذا كان لقاء من كل لقاءين يتحول إلى عرض، تحتاج نحو 80 لقاءً، أي 6 إلى 7 لقاءات أسبوعيًا.\n• الخطة: حدّد القطاعات المستهدفة (بنوك، صحة، تعليم، شركات صناعية)، وابنِ قائمة من 150 شركة، وابدأ بعملائك الحاليين وطلب الإحالات، وسجّل كل شيء في CRM، وراجع أرقامك أسبوعيًا مع مديرك.\nفي المقابلة: الأرقام المحسوبة تثبت أنك تفكر كمدير مبيعات."}
+];
+let labView="sql",sqlDB=null,sqlLoading=null,sqlI=null,sub=null;
+const labSet=()=>setting("lab",{sql:{},sub:{ok:0,n:0},scen:{}});
+function loadSQL(){if(sqlDB)return Promise.resolve(sqlDB);if(sqlLoading)return sqlLoading;
+  sqlLoading=new Promise((res,rej)=>{const s=document.createElement("script");s.src="lab/sql-wasm.js";s.onload=async()=>{try{const SQL=await window.initSqlJs({locateFile:f=>"lab/"+f});sqlDB=new SQL.Database();sqlDB.exec(LAB_DB);res(sqlDB)}catch(e){sqlLoading=null;rej(e)}};s.onerror=()=>{sqlLoading=null;rej(new Error("load"))};document.head.appendChild(s)});
+  return sqlLoading}
+function runQ(q){const r=sqlDB.exec(q);return r.length?r[r.length-1]:{columns:[],values:[]}}
+const normV=v=>typeof v==="number"?String(Math.round(v*10)/10):v==null?"∅":String(v).trim();
+function sameResult(a,b,ord){if(a.columns.length!==b.columns.length||a.values.length!==b.values.length)return false;
+  const A=a.values.map(r=>JSON.stringify(r.map(normV))),B=b.values.map(r=>JSON.stringify(r.map(normV)));if(!ord){A.sort();B.sort()}return A.every((x,i)=>x===B[i])}
+function tableHTML(r){if(!r.columns.length)return '<div class="note">تم التنفيذ. لا توجد نتائج لعرضها.</div>';
+  return '<div class="lab-tbl" data-noswipe><table><thead><tr>'+r.columns.map(c=>'<th>'+esc(c)+'</th>').join("")+'</tr></thead><tbody>'+r.values.slice(0,60).map(row=>'<tr>'+row.map(v=>'<td>'+esc(typeof v==="number"?Math.round(v*100)/100:v==null?"NULL":v)+'</td>').join("")+'</tr>').join("")+'</tbody></table></div>'+(r.values.length>60?'<div class="note">عُرض أول 60 صفًا من '+r.values.length+'.</div>':'<div class="note">'+r.values.length+' صف</div>')}
+function viewLab(h){
+  h.innerHTML='<div class="card"><b>المختبر العملي</b><div class="note">المقابلات التقنية تسأل «كيف تفعل؟» لا «ما التعريف؟». تدرّب هنا عمليًا: استعلامات SQL على قاعدة بيانات شركة تجريبية، وحسابات الشبكات الفرعية، وسيناريوهات من بيئة العمل.</div>'+
+    '<div class="chips" id="labSub">'+[["sql","SQL"],["subnet","الشبكات الفرعية"],["scen","سيناريوهات عملية"]].map(([k,n])=>'<button class="chip" data-v="'+k+'" aria-pressed="'+(labView===k)+'">'+n+'</button>').join("")+'</div></div><div id="labBody" class="stack"></div>';
+  $("#labSub",h).onclick=e=>{const c=e.target.closest("[data-v]");if(!c)return;labView=c.dataset.v;render()};
+  const b=$("#labBody",h);if(labView==="sql")labSQL(b);else if(labView==="subnet")labSubnet(b);else labScen(b);
+}
+function labSQL(b){
+  const set=labSet(),done=Object.keys(set.sql||{}).length;
+  if(sqlI==null){sqlI=SQLX.findIndex((x,i)=>!(set.sql||{})[i]);if(sqlI<0)sqlI=SQLX.length}
+  if(sqlI>=SQLX.length&&sqlI!==-1){}
+  b.innerHTML='<div class="card"><div class="row" style="justify-content:space-between"><b>تمارين SQL</b><span class="note">أنجزت '+done+' من '+SQLX.length+'</span></div><div class="bar"><i class="ok" style="width:'+pct(done,SQLX.length)+'%"></i></div>'+
+    '<div class="sql-nav">'+SQLX.map((x,i)=>'<button type="button" data-i="'+i+'" class="'+((set.sql||{})[i]?"on ":"")+(i===sqlI?"cur":"")+'">'+(i+1)+'</button>').join("")+'<button type="button" data-i="free" class="'+(sqlI===-1?"cur":"")+'">حر</button></div>'+
+    '<details><summary class="note">الجداول المتاحة</summary><div class="note" dir="ltr" style="white-space:pre-wrap">departments(id, name, location)\nemployees(id, name, dept_id, job_title, salary, hire_date, city)\ntickets(id, emp_id, category, priority, status, opened, closed)\nassets(id, type, brand, emp_id, purchase_date, cost)\nsales(id, emp_id, client, sector, amount, sale_date, region)</div><div class="note">القيم النصية بالعربية، مثل: status = \'مفتوحة\' أو \'مغلقة\'، priority = \'عالية\' أو \'متوسطة\' أو \'منخفضة\'.</div></details></div>'+
+    '<div class="card" id="sqlCard"><div class="note">جارٍ تحميل قاعدة البيانات…</div></div>';
+  $(".sql-nav",b).onclick=e=>{const x=e.target.closest("[data-i]");if(!x)return;sqlI=x.dataset.i==="free"?-1:+x.dataset.i;render()};
+  loadSQL().then(()=>drawSQL($("#sqlCard",b))).catch(()=>{const c=$("#sqlCard",b);if(c)c.innerHTML='<div class="err">تعذّر تحميل محرك SQL. افتح التطبيق وأنت متصل بالإنترنت مرة واحدة، ثم يعمل دون اتصال.</div>'});
+}
+function drawSQL(c){
+  if(!c)return;const set=labSet();
+  if(sqlI>=SQLX.length){c.innerHTML='<b style="color:var(--ok)">أنهيت كل التمارين! 🎉</b><div class="note">جرّب «حر» لكتابة استعلاماتك الخاصة، أو أعد أي تمرين.</div>';return}
+  const free=sqlI===-1,x=free?null:SQLX[sqlI],key="sqlDraft"+(free?"F":sqlI);
+  c.innerHTML=(free?'<b>استعلام حر</b><div class="note">اكتب أي استعلام على الجداول أعلاه.</div>':'<b>التمرين '+(sqlI+1)+'</b><div>'+esc(x.t)+'</div>')+
+    '<textarea id="sqlIn" rows="4" dir="ltr" spellcheck="false" autocapitalize="off" autocomplete="off" class="mono" placeholder="SELECT …">'+esc(sessionStorage.getItem(key)||"")+'</textarea>'+
+    '<div class="row"><button class="btn pri" id="sqlRun" type="button">'+(free?"نفّذ":"نفّذ وتحقق")+'</button>'+(free?'':'<button class="btn" id="sqlHint" type="button">تلميح</button><button class="btn ghost" id="sqlSol" type="button">الحل</button>')+'</div><div id="sqlOut" class="stack" style="gap:6px"></div>';
+  const inp=$("#sqlIn",c),out=$("#sqlOut",c);inp.oninput=()=>{try{sessionStorage.setItem(key,inp.value)}catch(e){}};
+  $("#sqlRun",c).onclick=()=>{const q=inp.value.trim();if(!q)return;let r;try{r=runQ(q)}catch(e){out.innerHTML='<div class="err" dir="ltr">'+esc(e.message)+'</div><div class="note">راجع كتابة أسماء الجداول والأعمدة وعلامات الاقتباس.</div>';return}
+    if(/^\s*(insert|update|delete|drop|alter|create)/i.test(q)){sqlDB.close();sqlDB=null;sqlLoading=null;loadSQL()}
+    if(free){out.innerHTML=tableHTML(r);return}
+    let exp;try{exp=runQ(x.s)}catch(e){exp={columns:[],values:[]}}
+    const ok=sameResult(r,exp,x.ord);
+    out.innerHTML='<div class="sr-a"><b style="color:var(--'+(ok?"ok":"bad")+')">'+(ok?"إجابة صحيحة ✓":"النتيجة لا تطابق المطلوب")+'</b>'+(ok?'':'<div class="note">النتيجة المتوقعة: '+exp.values.length+' صف و'+exp.columns.length+' عمود'+(x.ord?'، بترتيب محدد':'')+'. نتيجتك: '+r.values.length+' صف و'+r.columns.length+' عمود.</div>')+'</div>'+tableHTML(r)+(ok?'<div class="row"><button class="btn pri" id="sqlNext" type="button">التمرين التالي</button></div>':'');
+    if(ok){const s=labSet();s.sql=Object.assign({},s.sql,{[sqlI]:today()});saveSetting("lab",s);if(Object.keys(s.sql).length===SQLX.length)act("أنهيت كل تمارين SQL في المختبر","study");
+      $("#sqlNext",c).onclick=()=>{sqlI=SQLX.findIndex((y,i)=>i>sqlI&&!s.sql[i]);if(sqlI<0)sqlI=SQLX.findIndex((y,i)=>!s.sql[i]);if(sqlI<0)sqlI=SQLX.length;render()}}
+  };
+  if(!free){$("#sqlHint",c).onclick=()=>{out.innerHTML='<div class="ap-how" dir="auto">'+esc(x.h)+'</div>'};
+    $("#sqlSol",c).onclick=()=>{out.innerHTML='<div class="ai mono" dir="ltr">'+esc(x.s)+'</div><div class="note">انسخه، ثم جرّب كتابته بنفسك دون النظر.</div>'}}
+}
+const ipS=n=>[n>>>24,(n>>>16)&255,(n>>>8)&255,n&255].join(".");
+function newSub(){const r=n=>Math.floor(Math.random()*n);const base=[()=>(10<<24)|(r(256)<<16)|(r(256)<<8)|r(256),()=>(172<<24)|((16+r(16))<<16)|(r(256)<<8)|r(256),()=>(192<<24)|(168<<16)|(r(256)<<8)|r(256)];
+  const ip=base[r(3)]()>>>0,p=[20,22,23,24,25,26,27,28,29,30][r(10)],mask=(0xFFFFFFFF<<(32-p))>>>0,net=(ip&mask)>>>0,bc=(net|(~mask>>>0))>>>0;
+  const kinds=[["net","عنوان الشبكة (Network address)",ipS(net)],["bc","عنوان البث (Broadcast address)",ipS(bc)],["hosts","عدد العناوين القابلة للاستخدام (Usable hosts)",String(Math.pow(2,32-p)-2)],["first","أول عنوان قابل للاستخدام",ipS(net+1)],["last","آخر عنوان قابل للاستخدام",ipS(bc-1)],["mask","قناع الشبكة (Subnet mask)",ipS(mask)]];
+  const k=kinds[r(kinds.length)];const oct=Math.floor((p-1)/8),mo=(mask>>>(24-oct*8))&255,block=256-mo;
+  return {ip:ipS(ip),p,k,net:ipS(net),bc:ipS(bc),mask:ipS(mask),hosts:Math.pow(2,32-p)-2,oct,block}}
+function labSubnet(b){
+  const set=labSet();if(!sub)sub=newSub();const s=sub;
+  b.innerHTML='<div class="card"><div class="row" style="justify-content:space-between"><b>حسابات الشبكات الفرعية</b><span class="note">صحيحة '+(set.sub.ok||0)+' من '+(set.sub.n||0)+'</span></div>'+
+    '<div class="sub-q" dir="ltr">'+esc(s.ip)+' / '+s.p+'</div><div>المطلوب: <b>'+esc(s.k[1])+'</b></div>'+
+    '<input id="sbIn" dir="ltr" inputmode="decimal" autocomplete="off" placeholder="'+(s.k[0]==="hosts"?"مثال: 62":"مثال: 192.168.1.0")+'">'+
+    '<div class="row"><button class="btn pri" id="sbOk" type="button">تحقق</button><button class="btn" id="sbNew" type="button">سؤال جديد</button><button class="btn ghost" id="sbHow" type="button">طريقة الحل</button></div><div id="sbOut"></div></div>'+
+    '<div class="card"><b>القاعدة السريعة</b><div class="note">1) حوّل البادئة إلى قناع: /'+s.p+' تعني '+s.p+' بتًا من اليسار قيمتها 1.<br>2) حجم الكتلة في الثُمانية المتغيرة = 256 − قيمة القناع فيها.<br>3) عنوان الشبكة = أكبر مضاعف لحجم الكتلة لا يتجاوز العنوان.<br>4) البث = عنوان الشبكة التالية − 1.<br>5) العناوين القابلة للاستخدام = 2^(32 − البادئة) − 2.</div></div>';
+  const how=()=>'<div class="ai" dir="rtl">القناع: <span dir="ltr">'+esc(s.mask)+'</span>\nالثُمانية المتغيرة: رقم '+(s.oct+1)+'، وحجم الكتلة فيها = '+s.block+'\nعنوان الشبكة: <span dir="ltr">'+esc(s.net)+'</span>\nعنوان البث: <span dir="ltr">'+esc(s.bc)+'</span>\nالعناوين القابلة للاستخدام: 2^'+(32-s.p)+' − 2 = '+s.hosts+'\nالمدى: <span dir="ltr">'+esc(ipS(ipN(s.net)+1))+' – '+esc(ipS(ipN(s.bc)-1))+'</span></div>';
+  $("#sbOk",b).onclick=()=>{const v=$("#sbIn",b).value.trim().replace(/\s/g,"");if(!v)return;const ok=v===s.k[2];const st=labSet();st.sub={ok:(st.sub.ok||0)+(ok?1:0),n:(st.sub.n||0)+1};saveSetting("lab",st);
+    $("#sbOut",b).innerHTML='<div class="sr-a"><b style="color:var(--'+(ok?"ok":"bad")+')">'+(ok?"صحيح ✓":"غير صحيح. الإجابة: ")+(ok?"":'<span dir="ltr">'+esc(s.k[2])+'</span>')+'</b></div>'+(ok?"":how());$("#sbOk",b).disabled=true};
+  $("#sbIn",b).onkeydown=e=>{if(e.key==="Enter")$("#sbOk",b).click()};
+  $("#sbNew",b).onclick=()=>{sub=newSub();render()};$("#sbHow",b).onclick=()=>{$("#sbOut",b).innerHTML=how()};
+}
+const ipN=s=>s.split(".").reduce((a,x)=>((a<<8)>>>0)+(+x),0)>>>0;
+function labScen(b){
+  const set=labSet();
+  b.innerHTML=SCEN.map(x=>{const d=(set.scen||{})[x.k];return '<details class="card scen" data-k="'+x.k+'"><summary><b>'+(d?"✓ ":"")+esc(x.n)+'</b></summary><div class="note" style="white-space:pre-wrap;color:var(--ink)">'+esc(x.t)+'</div>'+
+    '<label>إجابتك<textarea rows="5" data-ans dir="auto">'+esc((d&&d.ans)||"")+'</textarea></label>'+
+    '<div class="row"><button class="btn pri" data-sc="cmp" type="button">قارن بالإجابة النموذجية</button><button class="btn" data-sc="ai" type="button">قيّمني مع Claude</button></div><div data-out></div></details>'}).join("");
+  b.onclick=async e=>{const btn=e.target.closest("[data-sc]");if(!btn)return;const card=btn.closest(".scen"),x=SCEN.find(y=>y.k===card.dataset.k),ans=card.querySelector("[data-ans]").value.trim();
+    if(!ans){toast("اكتب إجابتك أولًا، ثم قارن");return}
+    const st=labSet();st.scen=Object.assign({},st.scen,{[x.k]:{ans,at:today()}});saveSetting("lab",st);
+    if(btn.dataset.sc==="cmp"){card.querySelector("[data-out]").innerHTML='<div class="day">الإجابة النموذجية</div><div class="ai">'+esc(x.a)+'</div><div class="note">قارن: ما النقاط التي ذكرتها؟ وما الذي فاتك؟</div>';act("حللت سيناريو عمليًا: "+x.n,"study")}
+    else{const t=await askClaude("سيناريو عملي من بيئة العمل («"+x.n+"»):\n"+x.t+"\n\nإجابتي:\n"+ans+"\n\nقيّم إجابتي بالعربية كأنك مسؤول مقابلة في سلطنة عُمان: درجة من 10، وما أصبت فيه، وما ينقصني بنقاط محددة، ثم إجابة نموذجية مختصرة.");
+      if(t)card.querySelector("[data-out]").innerHTML='<div class="day">تقييم Claude</div><div class="ai">'+esc(t)+'</div>'}};
+}
+
+/* =====================================================================
+   7) علاقاتي المهنية — Professional network
+   ===================================================================== */
+const REL=["زميل سابق","مدير سابق","زميل دراسة","صديق في المجال","مسؤول توظيف","خبير أو مرشد","عميل أو شريك"];
+const TPL=[
+ {k:"hello",n:"تحية ومتابعة",ar:"مرحبًا {name}، أتمنى أن تكون بخير. مرّ وقت منذ آخر حديث بيننا، فأحببت أن أطمئن عليك وأعرف آخر أخبارك في {org}.",en:"Hi {name}, I hope you're doing well. It's been a while since we last spoke, so I wanted to check in and hear how things are going at {org}."},
+ {k:"advice",n:"طلب نصيحة",ar:"مرحبًا {name}، أقدّر خبرتك في المجال كثيرًا. أعمل حاليًا على تطوير مساري في {field}، وأود أن أسمع نصيحتك في 10 دقائق إن سمح وقتك هذا الأسبوع.",en:"Hi {name}, I really value your experience. I'm currently developing my career in {field}, and I'd appreciate 10 minutes of your advice this week if you have time."},
+ {k:"opps",n:"السؤال عن فرص",ar:"مرحبًا {name}، أتمنى أنك بخير. أبحث حاليًا عن فرصة في {field}، فإذا سمعت عن شاغر مناسب في {org} أو غيرها سأكون ممتنًا لو أخبرتني. أرفقت لك سيرتي الذاتية للاطلاع.",en:"Hi {name}, I hope you're well. I'm currently looking for an opportunity in {field}. If you hear of a suitable opening at {org} or elsewhere, I'd be grateful if you let me know. I can share my CV."},
+ {k:"ref",n:"طلب توصية أو إحالة",ar:"مرحبًا {name}، رأيت إعلانًا لوظيفة في {org} وأراها مناسبة لخبرتي. هل تسمح بإحالة طلبي أو توجيهي إلى الشخص المناسب؟ سأرسل لك السيرة ورابط الإعلان.",en:"Hi {name}, I saw an opening at {org} that matches my experience. Would you be comfortable referring me or pointing me to the right person? I'll send my CV and the job link."},
+ {k:"thanks",n:"شكر",ar:"شكرًا جزيلًا {name} على وقتك ونصيحتك. استفدت منها كثيرًا، وسأخبرك بما يستجد معي.",en:"Thank you so much, {name}, for your time and advice. It was very helpful, and I'll keep you posted."},
+ {k:"congrats",n:"تهنئة",ar:"مبروك {name} على منصبك الجديد في {org}! أتمنى لك كل التوفيق.",en:"Congratulations on your new role at {org}, {name}! Wishing you every success."}
+];
+const people=()=>col("network").map(p=>Object.assign(p,{next:p.lastAt?addDays(p.lastAt,+p.every||30):today()})).sort((a,b)=>a.next.localeCompare(b.next));
+const netDue=()=>people().filter(p=>p.next<=today()).length;
+function weekStart(){const d=new Date(today()+"T12:00:00");d.setDate(d.getDate()-((d.getDay()+1)%7));return d.toISOString().slice(0,10)} // week starts Saturday
+function viewNet(h){
+  const ps=people(),t=today(),ws=weekStart();
+  const wk=ps.reduce((n,p)=>n+(p.log||[]).filter(x=>x.d>=ws).length,0),goal=+setting("netgoal",{n:3}).n||3;
+  h.innerHTML='<div class="card"><b>علاقاتي المهنية</b><div class="note">كثير من الوظائف في عُمان تُشغل بالتوصية قبل أن تُعلن. أضف زملاءك السابقين ومعارفك في المجال، وحدّد كل كم يومًا تتواصل مع كل شخص، والتطبيق يذكّرك ويجهّز لك الرسالة.</div>'+
+    '<div class="row" style="justify-content:space-between"><span class="note">تواصلت هذا الأسبوع مع '+wk+' من '+goal+'</span><select id="ngGoal" style="width:auto">'+[2,3,5,7].map(n=>'<option value="'+n+'"'+(n===goal?" selected":"")+'>هدفي '+n+' أسبوعيًا</option>').join("")+'</select></div><div class="bar"><i class="'+(wk>=goal?"ok":"mid")+'" style="width:'+pct(wk,goal)+'%"></i></div>'+
+    '<div class="row"><button class="btn pri" id="nwAdd" type="button">+ شخص</button></div></div>'+
+    (ps.length?ps.map(p=>{const d=diffDays(p.next,t);const lbl=d<0?"متأخر "+(-d)+" يوم":d===0?"تواصل اليوم":"بعد "+d+" يوم";
+      return '<article class="card nw" data-id="'+esc(p.id)+'"><div class="ct" style="border:0;padding:0"><div class="ct-av">'+esc((p.name||"؟").trim().charAt(0))+'</div><div class="t"><b>'+esc(p.name)+'</b><span class="note">'+esc([p.role,p.org,p.rel].filter(Boolean).join(" · "))+'</span>'+
+        '<span class="note" style="color:var(--'+(d<=0?"warn":"muted")+')">'+esc(lbl)+(p.lastAt?' · آخر تواصل '+esc(fmtD(p.lastAt)):' · لم تتواصل بعد')+'</span></div></div>'+(p.notes?'<div class="note">'+esc(p.notes)+'</div>':'')+
+        '<div class="row"><button class="btn pri" data-nw="msg" type="button">تواصل</button><button class="btn" data-nw="done" type="button">سجّلت التواصل</button>'+(p.linkedin?'<a class="btn ghost" href="'+esc(p.linkedin)+'" target="_blank" rel="noopener">LinkedIn</a>':'')+'<button class="btn ghost" data-nw="edit" type="button">تعديل</button></div></article>'}).join(""):
+      '<div class="empty">ابدأ بخمسة أشخاص: زميلان سابقان، ومدير سابق، وشخص يعمل في جهة تتمنى العمل فيها، وزميل دراسة من الجامعة.</div>');
+  $("#nwAdd",h).onclick=()=>personForm();
+  $("#ngGoal",h).onchange=e=>{saveSetting("netgoal",{n:+e.target.value});render()};
+  h.onclick=e=>{const b=e.target.closest("[data-nw]");if(!b)return;const p=ps.find(x=>x.id===b.closest(".nw").dataset.id);if(!p)return;
+    if(b.dataset.nw==="edit")personForm(p);if(b.dataset.nw==="msg")msgForm(p);if(b.dataset.nw==="done")logContact(p,"")};
+}
+function personForm(p){
+  p=p||{every:30};const isNew=!p.id;
+  const m=modal(head(isNew?"إضافة شخص":"تعديل")+
+    '<div class="grid2"><label>الاسم<input id="pnN" value="'+esc(p.name)+'"></label><label>العلاقة<select id="pnR">'+REL.map(r=>'<option'+(p.rel===r?" selected":"")+'>'+r+'</option>').join("")+'</select></label></div>'+
+    '<div class="grid2"><label>الجهة<input id="pnO" value="'+esc(p.org)+'"></label><label>المنصب<input id="pnRo" value="'+esc(p.role)+'"></label></div>'+
+    '<div class="grid2"><label>الهاتف / واتساب<input id="pnP" type="tel" dir="ltr" value="'+esc(p.phone)+'" placeholder="+968"></label><label>البريد<input id="pnE" type="email" dir="ltr" value="'+esc(p.email)+'"></label></div>'+
+    '<label>رابط LinkedIn<input id="pnL" dir="ltr" value="'+esc(p.linkedin)+'" placeholder="https://www.linkedin.com/in/…"></label>'+
+    '<label>تواصل معه كل<select id="pnEv">'+[[14,"أسبوعين"],[30,"شهر"],[60,"شهرين"],[90,"3 أشهر"]].map(([d,n])=>'<option value="'+d+'"'+(+p.every===d?" selected":"")+'>'+n+'</option>').join("")+'</select></label>'+
+    '<label>ملاحظات (اهتماماته، آخر ما تحدثتما عنه)<textarea id="pnNo" rows="2">'+esc(p.notes)+'</textarea></label>'+
+    '<div class="row" style="justify-content:space-between"><button class="btn pri" id="pnOk" type="button">حفظ</button>'+(isNew?'':'<button class="btn danger" id="pnDel" type="button">حذف</button>')+'</div>');
+  const el=m.el;
+  $("#pnOk",el).onclick=()=>{const d=Object.assign({},p,{name:val(el,"#pnN"),rel:val(el,"#pnR"),org:val(el,"#pnO"),role:val(el,"#pnRo"),phone:val(el,"#pnP"),email:val(el,"#pnE"),linkedin:val(el,"#pnL"),every:+val(el,"#pnEv")||30,notes:val(el,"#pnNo"),log:p.log||[],lastAt:p.lastAt||""});delete d.id;delete d.next;
+    if(!d.name){toast("اكتب الاسم");return}L.write("network",isNew?L.genId():p.id,d);m.close();render()};
+  const del=$("#pnDel",el);if(del)del.onclick=()=>confirmBtn(del,()=>{L.remove("network",p.id);m.close();render()});
+}
+function fillTpl(s,p){const field=(p.rel==="عميل أو شريك"?"المبيعات":"تقنية المعلومات والمبيعات");return s.replace(/\{name\}/g,(p.name||"").split(" ")[0]).replace(/\{org\}/g,p.org||"جهتكم").replace(/\{field\}/g,field)}
+function msgForm(p){
+  let tk="hello",lg="ar";
+  const m=modal(head("رسالة إلى "+(p.name||""))+'<div class="chips" id="mfT">'+TPL.map(t=>'<button class="chip" data-k="'+t.k+'" aria-pressed="'+(t.k===tk)+'">'+t.n+'</button>').join("")+'</div>'+
+    '<div class="chips" id="mfL"><button class="chip" data-l="ar" aria-pressed="true">عربي</button><button class="chip" data-l="en" aria-pressed="false">English</button></div>'+
+    '<textarea id="mfB" rows="6" dir="auto"></textarea><div class="note">عدّل الرسالة لتبدو بأسلوبك. الرسالة القصيرة الشخصية أفضل من الطويلة.</div>'+
+    '<div class="row">'+(p.phone?'<button class="btn pri" data-s="wa" type="button">واتساب</button>':'')+(p.email?'<button class="btn" data-s="mail" type="button">إيميل</button>':'')+'<button class="btn" data-s="copy" type="button">نسخ</button></div>');
+  const el=m.el,box=$("#mfB",el);
+  const fill=()=>{const t=TPL.find(x=>x.k===tk);box.value=fillTpl(t[lg],p);box.dir=lg==="en"?"ltr":"rtl";$$("#mfT .chip",el).forEach(c=>c.setAttribute("aria-pressed",c.dataset.k===tk));$$("#mfL .chip",el).forEach(c=>c.setAttribute("aria-pressed",c.dataset.l===lg))};fill();
+  $("#mfT",el).onclick=e=>{const c=e.target.closest("[data-k]");if(c){tk=c.dataset.k;fill()}};
+  $("#mfL",el).onclick=e=>{const c=e.target.closest("[data-l]");if(c){lg=c.dataset.l;fill()}};
+  el.onclick=e=>{const b=e.target.closest("[data-s]");if(!b)return;const t=box.value.trim(),tn=(TPL.find(x=>x.k===tk)||{}).n;
+    if(b.dataset.s==="wa")window.open("https://wa.me/"+String(p.phone).replace(/[^\d]/g,"").replace(/^00/,"").replace(/^(\d{8})$/,"968$1")+"?text="+encodeURIComponent(t),"_blank");
+    if(b.dataset.s==="mail")location.href="mailto:"+encodeURIComponent(p.email)+"?body="+encodeURIComponent(t);
+    if(b.dataset.s==="copy")copy(t);
+    m.close();setTimeout(()=>{if(confirm("هل أرسلت الرسالة؟ سأسجّل التواصل وأذكّرك بالموعد القادم."))logContact(p,tn)},400)};
+}
+function logContact(p,how){
+  const log=(p.log||[]).concat([{d:today(),n:how||"تواصل"}]).slice(-30);
+  L.update("network",p.id,{lastAt:today(),log});act("تواصلت مع "+p.name+(p.org?" ("+p.org+")":"")+(how?" — "+how:""),"note");render();toast("سُجّل. سأذكّرك بعد "+(+p.every||30)+" يومًا")
+}
+
+/* =====================================================================
+   الربط: القسم، التبويبات الفرعية، بطاقة «اليوم»
+   ===================================================================== */
+const VIEWS=[["srs","المراجعة اليومية",viewSRS],["portfolio","معرض أعمالي",viewPortfolio],["certs","الشهادات",viewCerts],["star","قصص المقابلة",viewSTAR],["market","مهارات السوق",viewMarket],["lab","المختبر",viewLab],["net","علاقاتي",viewNet]];
+let view="srs";try{const v=localStorage.getItem("growView");if(v&&VIEWS.some(x=>x[0]===v))view=v}catch(e){}
+function stats(){const cs=col("certs");return {due:srsDueCount(),proj:col("portfolio").length,cert:cs.filter(c=>c.status!=="done").length,certDone:cs.filter(c=>c.status==="done").length,net:netDue()}}
+function render(){
+  const sec=$("#tab-grow");if(!sec||sec.hidden)return;
+  const st=stats();
+  $("#grPipe").innerHTML='<button type="button" data-go="srs"><b>'+st.due+'</b><small>بطاقة للمراجعة</small></button><button type="button" data-go="certs"><b>'+st.cert+'</b><small>شهادة أعمل عليها</small></button><button type="button" data-go="portfolio"><b>'+st.proj+'</b><small>مشروع في معرضي</small></button><button type="button" data-go="net"><b>'+st.net+'</b><small>تواصل مستحق</small></button>';
+  $("#grSub").innerHTML=VIEWS.map(([k,n])=>'<button class="chip" data-v="'+k+'" aria-pressed="'+(view===k)+'">'+n+'</button>').join("");
+  const host=$("#grHost");host.onclick=null;
+  try{(VIEWS.find(x=>x[0]===view)||VIEWS[0])[2](host)}catch(e){console.error(e);host.innerHTML='<div class="err">حدث خطأ في عرض هذا القسم.</div>'}
+}
+function go(v){view=v;try{localStorage.setItem("growView",v)}catch(e){}session=null;starPractice=null;stopMedia();render();const s=$("#grSub [aria-pressed=\"true\"]");if(s&&s.scrollIntoView)s.scrollIntoView({block:"nearest",inline:"center"})}
+document.addEventListener("click",e=>{
+  const c=e.target.closest("#grSub .chip,#grPipe [data-go]");if(c){go(c.dataset.v||c.dataset.go);return}
+  const t=e.target.closest('nav.tabs button[data-tab="grow"]');if(t)setTimeout(render,0);
+  const hb=e.target.closest("[data-grow]");if(hb){const b=document.querySelector('nav.tabs button[data-tab="grow"]');if(b){b.click();go(hb.dataset.grow)}}
+});
+/* بطاقة صغيرة داخل «اليوم» في صفحة الوظائف */
+function hubLine(){
+  const hub=$("#todayHub .hub");if(!hub||hub.querySelector("#grHub"))return;
+  let d=0,n=0;try{d=srsDueCount();n=netDue()}catch(e){}
+  if(!d&&!n)return;
+  const el=document.createElement("div");el.id="grHub";el.className="row gr-hub";
+  el.innerHTML=(d?'<button class="btn" data-grow="srs" type="button">مراجعة اليوم: '+d+' بطاقة</button>':'')+(n?'<button class="btn" data-grow="net" type="button">تواصل مستحق: '+n+'</button>':'');
+  const tip=hub.querySelector(".row:last-child");hub.insertBefore(el,tip||null);
+}
+const hubHost=$("#todayHub");if(hubHost)new MutationObserver(()=>hubLine()).observe(hubHost,{childList:true,subtree:false});
+L.loaded.then(()=>{setTimeout(()=>{hubLine();render()},300)});
+window.MasariGrow={render,go};
 })();
 
 </script>
