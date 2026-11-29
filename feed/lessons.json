@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-02T21:45:00+04:00",
+ "updatedAt": "2026-11-29T02:53:18Z",
  "lessons": [
   {
    "id": "it-001",
@@ -2160,6 +2160,230 @@
      "url": "https://learn.microsoft.com/microsoft-365/admin/"
     }
    ]
+  },
+  {
+   "id": "en-20261129",
+   "date": "2026-11-29",
+   "track": "en",
+   "level": "B1-B2",
+   "topic": "Status updates",
+   "title": "المبني للمجهول في تحديثات الحالة وتقارير الأعطال",
+   "summary": "كيف تكتب تحديثًا مهنيًا عن عطل أو طلب عميل باستخدام is being / has been / will be.",
+   "simple": "عندما يتعطل البريد في الشركة، لا يهم الموظفين «من» أصلح المشكلة بل «ما الذي حدث للمشكلة». لذلك نستخدم المبني للمجهول: The issue has been fixed. وكأنك تتحدث عن حالة الطلب لا عن الشخص.",
+   "body": "١) لماذا المبني للمجهول؟ في التحديثات المهنية نركّز على الشيء (النظام، الطلب، الطلبية) لا على الفاعل. القاعدة: be بالزمن المناسب + التصريف الثالث للفعل (V3).\n\n٢) الأزمنة الأكثر استخدامًا:\n• يحدث الآن: The issue is being investigated.\n• اكتمل: The server has been restarted.\n• في الماضي بوقت محدد: The order was shipped yesterday.\n• مستقبل: You will be notified once the service is restored.\n• مع الأفعال المساعدة: The quotation can be sent today.\n\n٣) قالب تحديث عطل:\n• Subject: [Update] Email service disruption\n• We are aware that some users cannot access email.\n• The issue is being investigated by the IT team.\n• A workaround has been shared: please use Outlook on the web.\n• The next update will be sent at 11:00.\n• Update: The service has been fully restored. The root cause is being reviewed.\n\n٤) في المبيعات:\n• Your order has been confirmed and will be delivered on Tuesday.\n• The revised proposal has been attached.\n• The discount was approved by our manager.\n\n٥) متى تستخدم المبني للمعلوم؟ عندما تريد إظهار المسؤولية: We have fixed the issue. / I will call you tomorrow.\n\n٦) أخطاء شائعة:\n• ✗ The problem has been solve ← ✓ The problem has been solved\n• ✗ The server is restart now ← ✓ The server is being restarted now\n• ✗ We will informed you ← ✓ We will inform you / You will be informed\n• ✗ The email was send ← ✓ The email was sent\n• ✗ It is happened again ← ✓ It has happened again (happen لا تأتي مبنية للمجهول)",
+   "quiz": [
+    {
+     "q": "Choose the correct update: The server ___ right now.",
+     "o": [
+      "is restart",
+      "is being restarted",
+      "has restart",
+      "restarting been"
+     ],
+     "a": 1,
+     "x": "يحدث الآن: is being + V3.",
+     "ar": {
+      "q": "اختر التحديث الصحيح: The server ___ right now.",
+      "o": [
+       "is restart",
+       "is being restarted",
+       "has restart",
+       "restarting been"
+      ],
+      "x": "لحدث يجري الآن نستخدم is being + التصريف الثالث."
+     }
+    },
+    {
+     "q": "Which sentence is correct?",
+     "o": [
+      "The problem has been solve.",
+      "The problem has solved.",
+      "The problem has been solved.",
+      "The problem been solved."
+     ],
+     "a": 2,
+     "x": "has been + V3 (solved).",
+     "ar": {
+      "q": "أي جملة صحيحة؟",
+      "o": [
+       "The problem has been solve.",
+       "The problem has solved.",
+       "The problem has been solved.",
+       "The problem been solved."
+      ],
+      "x": "الصيغة الصحيحة has been + التصريف الثالث solved."
+     }
+    },
+    {
+     "q": "The best way to promise an update:",
+     "o": [
+      "You will be notified once the service is restored.",
+      "You will notified when restore.",
+      "We will informed you.",
+      "You notify later."
+     ],
+     "a": 0,
+     "x": "will be + V3، وجملة كاملة واضحة.",
+     "ar": {
+      "q": "أفضل طريقة للوعد بتحديث:",
+      "o": [
+       "You will be notified once the service is restored.",
+       "You will notified when restore.",
+       "We will informed you.",
+       "You notify later."
+      ],
+      "x": "المستقبل المبني للمجهول will be + التصريف الثالث في جملة كاملة."
+     }
+    }
+   ],
+   "interview": [
+    {
+     "q": "Tell me about a time you communicated during a system outage.",
+     "a": "When our email service went down, I sent a short update every 30 minutes: what was affected, that the issue was being investigated, a workaround, and the time of the next update. When the service had been restored, I shared the root cause and the steps taken to prevent it.",
+     "ar": {
+      "q": "حدّثنا عن موقف تواصلت فيه أثناء توقف نظام.",
+      "a": "عندما توقف البريد أرسلت تحديثًا قصيرًا كل 30 دقيقة: ما المتأثر، وأن المشكلة قيد التحقيق، وحلًّا مؤقتًا، وموعد التحديث التالي. وبعد استعادة الخدمة شاركت السبب الجذري وخطوات منع تكراره."
+     }
+    },
+    {
+     "q": "How do you update a client about a delayed order?",
+     "a": "I contact them before they ask: 'Your order has been delayed by two days because of a shipping issue. It will be delivered on Thursday, and you will be updated if anything changes.' Then I offer something helpful, such as a partial delivery.",
+     "ar": {
+      "q": "كيف تُبلغ عميلًا بتأخر طلبيته؟",
+      "a": "أتواصل معه قبل أن يسأل وأوضح سبب التأخير والموعد الجديد، وأعده بإبلاغه بأي تغيير، ثم أعرض حلًّا مفيدًا مثل تسليم جزئي."
+     }
+    },
+    {
+     "q": "Why is clear written communication important in IT support?",
+     "a": "Users are not technical, so clear updates reduce repeated calls and build trust. I focus on impact, current status, next steps and timing, in short sentences without jargon.",
+     "ar": {
+      "q": "لماذا يهم التواصل الكتابي الواضح في الدعم الفني؟",
+      "a": "المستخدمون غير تقنيين، والتحديث الواضح يقلل الاتصالات المتكررة ويبني الثقة. أركّز على الأثر والحالة الحالية والخطوات التالية والتوقيت بجمل قصيرة بلا مصطلحات معقدة."
+     }
+    }
+   ],
+   "sources": [
+    {
+     "title": "British Council LearnEnglish — Passives (B1–B2)",
+     "url": "https://learnenglish.britishcouncil.org/grammar/b1-b2-grammar/passives"
+    },
+    {
+     "title": "British Council LearnEnglish — Active and passive voice",
+     "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/active-passive-voice"
+    }
+   ]
+  },
+  {
+   "id": "it-20261129",
+   "date": "2026-11-29",
+   "track": "it",
+   "level": "متوسط",
+   "topic": "استمرارية الأعمال",
+   "title": "استمرارية الأعمال والتعافي من الكوارث: BIA وRTO وRPO",
+   "summary": "كيف تحدد الأنظمة الحرجة، وكم تتحمل الشركة توقفها، وكم بيانات يمكن أن تفقد، وكيف تختبر خطة التعافي.",
+   "simple": "تخيّل أن نظام الفواتير في شركة توزيع بمسقط توقف بسبب انقطاع الكهرباء في غرفة الخوادم. استمرارية الأعمال تجيب عن سؤالين قبل وقوع المشكلة: كم ساعة نتحمل التوقف (RTO)؟ وكم من آخر البيانات نقبل أن نفقده (RPO)؟ ثم نجهّز النسخ الاحتياطية والموقع البديل بناءً على الجواب.",
+   "body": "١) الفرق بين المفهومين:\n• إدارة استمرارية الأعمال (BCM): استمرار الأنشطة الحرجة للمؤسسة كلها أثناء الأزمة وبعدها.\n• التعافي من الكوارث (DR): الجزء التقني الذي يعيد الأنظمة والبيانات.\nالمعيار الدولي لنظام إدارة استمرارية الأعمال هو ISO 22301.\n\n٢) تحليل أثر الأعمال (BIA):\n• حدّد الأنشطة الحرجة (الرواتب، المبيعات، البريد...) والأنظمة التي تعتمد عليها.\n• قدّر أثر التوقف ماليًا وتشغيليًا وقانونيًا وعلى السمعة مع مرور الوقت.\n• حدّد أقصى مدة توقف يمكن تحمّلها، ومنها تُشتق أهداف التعافي.\n\n٣) المؤشران الأهم:\n• RTO (هدف زمن التعافي): أقصى وقت لإعادة النظام للعمل بعد التوقف. مثال: 4 ساعات.\n• RPO (هدف نقطة التعافي): أقصى قدر من البيانات يمكن فقده مقاسًا بالزمن. RPO = ساعة واحدة يعني نسخًا احتياطيًا أو تكرارًا كل ساعة على الأقل.\n• كلما صغُر RTO وRPO زادت التكلفة، لذلك تُحدَّد حسب أهمية النظام لا بالتساوي.\n\n٤) خيارات المواقع البديلة:\n• Hot site: نسخة جاهزة تعمل تقريبًا فورًا (الأغلى).\n• Warm site: بنية جاهزة جزئيًا تحتاج ساعات.\n• Cold site: مكان وكهرباء فقط، ويحتاج أيامًا.\n• التعافي على السحابة (DRaaS) خيار شائع اليوم.\n\n٥) النسخ الاحتياطي: ممارسة 3-2-1 الشائعة: ثلاث نسخ، على وسيطين مختلفين، ونسخة خارج الموقع، ويفضّل أن تكون إحداها غير قابلة للتعديل لمواجهة الفدية. ولا قيمة لنسخة لم يُختبر استرجاعها.\n\n٦) الاختبار: تمرين مكتبي (Tabletop) لمناقشة السيناريو، ثم محاكاة، ثم تحويل فعلي (Failover). وثّق النتائج وحدّث الخطة.\n\n٧) الأدوار والتواصل: حدّد فريق إدارة الأزمة، ومن يعلن تفعيل الخطة، وقائمة اتصال محدثة بالموردين والعملاء، ورسائل جاهزة لإبلاغ الموظفين، لأن التواصل الضعيف يطيل التوقف حتى لو كانت التقنية جاهزة.\n\n٨) الربط بالحوكمة: في ISO/IEC 27001:2022 يغطي الضابط 5.30 جاهزية تقنية المعلومات والاتصالات لاستمرارية الأعمال، والضابط 8.13 النسخ الاحتياطي للمعلومات.",
+   "quiz": [
+    {
+     "q": "إذا كان RPO لنظام المبيعات ساعة واحدة، فهذا يعني:",
+     "o": [
+      "يجب أن يعود النظام خلال ساعة",
+      "لا نقبل فقد بيانات أكثر من آخر ساعة",
+      "يُختبر النظام كل ساعة",
+      "التوقف المسموح يوم كامل"
+     ],
+     "a": 1,
+     "x": "RPO يقيس كمية البيانات المقبول فقدها بالزمن، أما زمن العودة فهو RTO.",
+     "en": {
+      "q": "If the RPO of the sales system is one hour, it means:",
+      "o": [
+       "The system must be back within one hour",
+       "We accept losing no more than the last hour of data",
+       "The system is tested every hour",
+       "A full day of downtime is allowed"
+      ],
+      "x": "RPO measures acceptable data loss in time; the time to restore is the RTO."
+     }
+    },
+    {
+     "q": "الخطوة التي تحدد الأنشطة الحرجة وأثر توقفها:",
+     "o": [
+      "تحليل أثر الأعمال (BIA)",
+      "اختبار الاختراق",
+      "إدارة التغيير",
+      "جرد التراخيص"
+     ],
+     "a": 0,
+     "x": "BIA هو الأساس الذي تُشتق منه أهداف RTO وRPO.",
+     "en": {
+      "q": "The step that identifies critical activities and the impact of their disruption:",
+      "o": [
+       "Business impact analysis (BIA)",
+       "Penetration testing",
+       "Change management",
+       "Licence inventory"
+      ],
+      "x": "The BIA is the basis from which RTO and RPO are derived."
+     }
+    },
+    {
+     "q": "أي موقع بديل يوفر أسرع تعافٍ بأعلى تكلفة؟",
+     "o": [
+      "Cold site",
+      "Warm site",
+      "Hot site",
+      "لا يوجد فرق"
+     ],
+     "a": 2,
+     "x": "Hot site جاهز للعمل تقريبًا فورًا لكنه الأغلى.",
+     "en": {
+      "q": "Which alternate site gives the fastest recovery at the highest cost?",
+      "o": [
+       "Cold site",
+       "Warm site",
+       "Hot site",
+       "There is no difference"
+      ],
+      "x": "A hot site is ready almost immediately but costs the most."
+     }
+    }
+   ],
+   "interview": [
+    {
+     "q": "ما الفرق بين RTO وRPO؟",
+     "a": "RTO هو أقصى وقت مقبول لإعادة النظام للعمل، وRPO هو أقصى قدر من البيانات يمكن فقده مقاسًا بالزمن. مثلًا: RTO أربع ساعات وRPO ساعة لنظام الفوترة، وهذا يحدد نوع النسخ الاحتياطي والموقع البديل.",
+     "en": {
+      "q": "What is the difference between RTO and RPO?",
+      "a": "RTO is the maximum acceptable time to bring a system back; RPO is the maximum acceptable data loss measured in time. For example, a 4-hour RTO and 1-hour RPO for billing, which decides the backup method and alternate site."
+     }
+    },
+    {
+     "q": "كيف تتأكد أن خطة التعافي تعمل فعلًا؟",
+     "a": "أختبرها دوريًا: تمرين مكتبي ثم محاكاة ثم تحويل فعلي لنظام مختار، وأختبر استرجاع النسخ الاحتياطية، وأقيس الزمن الفعلي مقابل RTO، وأوثّق الملاحظات وأحدّث الخطة.",
+     "en": {
+      "q": "How do you make sure a disaster recovery plan really works?",
+      "a": "I test it regularly: a tabletop exercise, then a simulation, then a real failover of a selected system. I test backup restores, compare actual time with the RTO, document findings and update the plan."
+     }
+    },
+    {
+     "q": "كيف تحمي النسخ الاحتياطية من هجمات الفدية؟",
+     "a": "أطبّق قاعدة 3-2-1 مع نسخة معزولة أو غير قابلة للتعديل، وأفصل صلاحيات حسابات النسخ عن حسابات المدراء العاديين مع MFA، وأختبر الاسترجاع بانتظام.",
+     "en": {
+      "q": "How do you protect backups from ransomware?",
+      "a": "I apply the 3-2-1 rule with an isolated or immutable copy, separate backup account privileges from normal admin accounts with MFA, and test restores regularly."
+     }
+    }
+   ],
+   "sources": [
+    {
+     "title": "ISO — ISO 22301 Business continuity",
+     "url": "https://www.iso.org/publication/PUB100442.html"
+    },
+    {
+     "title": "ISO — ISO/IEC 27001 Information security management",
+     "url": "https://www.iso.org/standard/27001"
+    }
+   ]
   }
  ],
  "resources": [
@@ -2217,6 +2441,11 @@
    "date": "2026-11-02",
    "text": "اليوم بداية جديدة لتطبيقك. لا تحاول إنجاز كل شيء مرة واحدة؛ خطوة صغيرة يوميًا تكفي لتصنع فرقًا كبيرًا خلال شهر.",
    "action": "أنهِ درس «الفرق بين حوكمة تقنية المعلومات وإدارتها» واختبر نفسك فيه"
+  },
+  {
+   "date": "2026-11-29",
+   "text": "التأجيل يكبر حين تكون المهمة غامضة. حوّل «أبحث عن وظيفة» إلى خطوة محددة لها وقت: إعلان واحد، وتقديم واحد، قبل الظهر.",
+   "action": "قدّم اليوم على وظيفة واحدة من قائمة الوظائف الجديدة، وسجّل تاريخ المتابعة بعد 5 أيام"
   }
  ]
 }
