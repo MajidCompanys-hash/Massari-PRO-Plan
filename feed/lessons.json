@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-29T02:53:18Z",
+ "updatedAt": "2026-11-30T02:57:07Z",
  "lessons": [
   {
    "id": "it-001",
@@ -2384,6 +2384,234 @@
      "url": "https://www.iso.org/standard/27001"
     }
    ]
+  },
+  {
+   "id": "en-20261130",
+   "date": "2026-11-30",
+   "track": "en",
+   "level": "B1-B2",
+   "topic": "Polite requests",
+   "title": "الطلب المهذب والاعتذار عن الرفض بالإنجليزية: Could you / Would you mind",
+   "summary": "كيف تطلب من زميل أو عميل بأدب، وكيف ترد بالموافقة أو ترفض بلطف مع بديل.",
+   "simple": "في العربية نقول «لو سمحت» لنلطّف الطلب، وفي الإنجليزية يقوم الفعل المساعد بهذه المهمة: Could you…? ألطف من Send me…. وتخيّل أنك تطلب من قسم المالية في شركتك بمسقط اعتماد عرض سعر قبل الظهر: الطلب المهذب يجعل الموافقة أسرع.",
+   "body": "١) درجات التهذيب (من الأبسط للأكثر رسمية):\n• Can you send me the report? (بين الزملاء)\n• Could you send me the report, please?\n• Would you mind sending me the report? (بعد mind يأتي الفعل بـ ing)\n• I was wondering if you could send me the report. (رسمي جدًا ومناسب للمدير أو العميل)\n\n٢) الرد على Would you mind…?\nانتبه: السؤال معناه «هل يزعجك؟»، فالموافقة تكون بالنفي:\n• No, not at all. / Of course not. = لا مانع، سأفعل.\n\n٣) الموافقة:\n• Sure, I'll send it by 2 pm.\n• No problem. I'll take care of it today.\n\n٤) الرفض المهذب مع بديل (مهم في المبيعات والدعم):\n• I'm afraid I can't do that today, but I can send it first thing tomorrow.\n• Unfortunately, that discount isn't possible, but we can offer free installation.\n• I'd love to help, but I'm fully booked until Thursday. Would Friday morning work?\n\n٥) طلب الإذن:\n• Could I ask you a quick question?\n• Do you mind if I share my screen? (بعد Do you mind if يأتي فعل عادي)\n\n٦) عروض المساعدة:\n• Would you like me to set up the meeting?\n• Shall I send you the updated quotation?\n\n٧) أخطاء شائعة:\n• ✗ Would you mind to send ← ✓ Would you mind sending\n• ✗ Could you sent me ← ✓ Could you send me (بعد could فعل مجرد)\n• ✗ Send me the file now. (أمر جاف) ← ✓ Could you send me the file when you have a moment?\n• ✗ Yes, I mind. للموافقة ← ✓ No, not at all.\n• ✗ I want the report ← ✓ I'd like the report / Could I have the report?",
+   "quiz": [
+    {
+     "q": "Choose the correct request:",
+     "o": [
+      "Would you mind to check the invoice?",
+      "Would you mind checking the invoice?",
+      "Would you mind check the invoice?",
+      "Would you mind checked the invoice?"
+     ],
+     "a": 1,
+     "x": "After 'Would you mind' we use the -ing form.",
+     "ar": {
+      "q": "اختر الطلب الصحيح:",
+      "o": [
+       "Would you mind to check the invoice?",
+       "Would you mind checking the invoice?",
+       "Would you mind check the invoice?",
+       "Would you mind checked the invoice?"
+      ],
+      "x": "بعد Would you mind يأتي الفعل بصيغة ing."
+     }
+    },
+    {
+     "q": "A colleague asks: 'Would you mind covering my shift on Sunday?' You agree. You say:",
+     "o": [
+      "Yes, I mind.",
+      "No, not at all.",
+      "Yes, I would mind.",
+      "No, I can't."
+     ],
+     "a": 1,
+     "x": "'Would you mind' asks if it bothers you, so 'No, not at all' means you agree.",
+     "ar": {
+      "q": "سألك زميل: 'Would you mind covering my shift on Sunday?' وأنت موافق. تقول:",
+      "o": [
+       "Yes, I mind.",
+       "No, not at all.",
+       "Yes, I would mind.",
+       "No, I can't."
+      ],
+      "x": "السؤال يعني «هل يزعجك؟» لذلك No, not at all تعني الموافقة."
+     }
+    },
+    {
+     "q": "The best polite refusal to a client asking for a bigger discount:",
+     "o": [
+      "No. Impossible.",
+      "I'm afraid that discount isn't possible, but we can offer free delivery.",
+      "You can't have it.",
+      "I don't want to give discount."
+     ],
+     "a": 1,
+     "x": "Soften the 'no' with 'I'm afraid' and offer an alternative.",
+     "ar": {
+      "q": "أفضل رفض مهذب لعميل يطلب خصمًا أكبر:",
+      "o": [
+       "No. Impossible.",
+       "I'm afraid that discount isn't possible, but we can offer free delivery.",
+       "You can't have it.",
+       "I don't want to give discount."
+      ],
+      "x": "لطّف الرفض بـ I'm afraid واعرض بديلًا."
+     }
+    }
+   ],
+   "interview": [
+    {
+     "q": "How do you say no to a customer without losing them?",
+     "a": "I thank them, explain briefly why I can't do it, and offer a realistic alternative: 'I'm afraid we can't lower the price further, but we can include a one-year support plan.' The customer still feels I'm working for them.",
+     "ar": {
+      "q": "كيف ترفض طلب عميل دون أن تخسره؟",
+      "a": "أشكره وأشرح السبب باختصار ثم أعرض بديلًا واقعيًا، مثل تضمين خطة دعم لمدة سنة بدل خفض السعر، فيشعر أنني أعمل لمصلحته."
+     }
+    },
+    {
+     "q": "How do you ask a busy colleague from another department for help?",
+     "a": "I make the request clear and polite and give a deadline with a reason: 'Could you approve the quotation by 2 pm? The client needs it today.' Then I thank them and follow up once if needed.",
+     "ar": {
+      "q": "كيف تطلب مساعدة من زميل مشغول في قسم آخر؟",
+      "a": "أجعل الطلب واضحًا ومهذبًا مع موعد وسبب، مثل طلب اعتماد العرض قبل الثانية لأن العميل يحتاجه اليوم، ثم أشكره وأتابع مرة واحدة عند الحاجة."
+     }
+    },
+    {
+     "q": "Tell me about a time you had to push back on a request.",
+     "a": "A manager asked for a new laptop setup in one hour during an outage. I explained politely that the outage affected 50 users, so I would finish the setup by the end of the day, and he agreed because I gave a clear time.",
+     "ar": {
+      "q": "حدّثنا عن موقف اعتذرت فيه عن طلب.",
+      "a": "طلب مدير تجهيز حاسوب جديد خلال ساعة أثناء عطل يؤثر على 50 مستخدمًا، فاعتذرت بأدب ووعدته بإنجازه نهاية اليوم، فوافق لأنني حددت موعدًا واضحًا."
+     }
+    }
+   ],
+   "sources": [
+    {
+     "title": "British Council LearnEnglish — Requests, offers and invitations",
+     "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/requests-offers-invitations"
+    },
+    {
+     "title": "British Council LearnEnglish — Modal verbs",
+     "url": "https://learnenglish.britishcouncil.org/grammar/english-grammar-reference/modal-verbs"
+    }
+   ]
+  },
+  {
+   "id": "it-20261130",
+   "date": "2026-11-30",
+   "track": "it",
+   "level": "مبتدئ-متوسط",
+   "topic": "الشبكات",
+   "title": "أساسيات الشبكات: OSI وTCP/IP وعناوين IP وأوامر التشخيص",
+   "summary": "الشبكات مطلوبة في وظائف التقنية الأخيرة بالملف (مثل IT Sales Executive وإعلانات دعم الشبكات) ولا يغطيها درس بعد: الطبقات، العناوين الخاصة، المنافذ المشهورة، DHCP، وأوامر حل الأعطال.",
+   "simple": "الشبكة مثل نظام البريد في مسقط: لكل جهاز عنوان (IP) مثل عنوان البيت، والراوتر هو مكتب البريد الذي يوصل الرسائل بين الأحياء، والسويتش يوزّعها داخل المبنى الواحد. وعندما يشتكي موظف «لا يوجد إنترنت» تفحص الطريق خطوة خطوة: هل الكابل متصل؟ هل أخذ الجهاز عنوانًا؟ هل يصل للراوتر؟ هل يعمل DNS؟",
+   "body": "١) نموذج OSI (7 طبقات) من الأسفل للأعلى:\n• 1 Physical: الكابلات والإشارات.\n• 2 Data Link: عناوين MAC والسويتش وVLAN.\n• 3 Network: عناوين IP والراوتر.\n• 4 Transport: TCP (موثوق مع تأكيد استلام) وUDP (سريع بلا تأكيد).\n• 5 Session، 6 Presentation، 7 Application (HTTP وDNS والبريد).\nنموذج TCP/IP العملي يدمجها في 4 طبقات: Link وInternet وTransport وApplication.\n\n٢) عناوين IPv4:\n• العنوان 32 بت مثل 192.168.1.20/24؛ الـ /24 تعني أن أول 24 بت للشبكة، فتتسع الشبكة لـ 256 عنوانًا منها 254 للأجهزة (يُستثنى عنوان الشبكة وعنوان البث).\n• العناوين الخاصة حسب RFC 1918: 10.0.0.0/8 و172.16.0.0/12 و192.168.0.0/16، وتُستخدم داخل الشركات ولا تُوجَّه على الإنترنت.\n• Default gateway: عنوان الراوتر الذي يخرج منه الجهاز لخارج شبكته.\n\n٣) DHCP يوزّع العناوين تلقائيًا بأربع رسائل (DORA): Discover ثم Offer ثم Request ثم Acknowledge. إذا ظهر للجهاز عنوان يبدأ بـ 169.254 فغالبًا لم يصل إلى خادم DHCP.\n\n٤) DNS يحوّل الاسم (مثل www.example.com) إلى عنوان IP. كثير من شكاوى «الإنترنت لا يعمل» سببها DNS.\n\n٥) منافذ مشهورة (حسب سجل IANA):\n• 22 SSH • 53 DNS • 80 HTTP • 443 HTTPS • 3389 RDP (سطح المكتب البعيد).\n\n٦) أوامر التشخيص في Windows:\n• ipconfig /all: عنوان الجهاز والبوابة وDNS.\n• ping: هل يصل الجهاز إلى عنوان معين؟\n• tracert: المسار الذي تسلكه الحزم وأين تتوقف.\n• nslookup: اختبار تحويل الاسم عبر DNS.\n\n٧) منهج حل العطل: ابدأ من الطبقة الأدنى: الكابل/الواي فاي ← عنوان IP ← ping للبوابة ← ping لعنوان خارجي ← nslookup لاسم موقع. هكذا تحدد الطبقة المعطلة بدل التخمين.",
+   "quiz": [
+    {
+     "q": "أي جهاز يعمل أساسًا في الطبقة الثالثة (Network) ويربط بين شبكات مختلفة؟",
+     "o": [
+      "السويتش",
+      "الراوتر",
+      "الكابل",
+      "نقطة التوزيع البسيطة (Hub)"
+     ],
+     "a": 1,
+     "x": "الراوتر يوجّه الحزم بين الشبكات باستخدام عناوين IP، أما السويتش فيعمل بعناوين MAC في الطبقة الثانية.",
+     "en": {
+      "q": "Which device works mainly at Layer 3 (Network) and connects different networks?",
+      "o": [
+       "Switch",
+       "Router",
+       "Cable",
+       "Hub"
+      ],
+      "x": "A router forwards packets between networks using IP addresses; a switch uses MAC addresses at Layer 2."
+     }
+    },
+    {
+     "q": "جهاز موظف حصل على العنوان 169.254.10.5. ما السبب الأرجح؟",
+     "o": [
+      "DNS لا يعمل",
+      "لم يصل الجهاز إلى خادم DHCP",
+      "المنفذ 443 مغلق",
+      "العنوان خاص وصحيح"
+     ],
+     "a": 1,
+     "x": "عنوان 169.254.x.x يُعيّنه الجهاز لنفسه عندما لا يحصل على عنوان من DHCP.",
+     "en": {
+      "q": "An employee's PC got the address 169.254.10.5. What is the most likely cause?",
+      "o": [
+       "DNS is down",
+       "The PC could not reach the DHCP server",
+       "Port 443 is blocked",
+       "It is a valid private address"
+      ],
+      "x": "A 169.254.x.x address is self-assigned when the device gets no address from DHCP."
+     }
+    },
+    {
+     "q": "أي منفذ يستخدمه HTTPS افتراضيًا؟",
+     "o": [
+      "22",
+      "53",
+      "443",
+      "3389"
+     ],
+     "a": 2,
+     "x": "HTTPS يستخدم المنفذ 443، وHTTP المنفذ 80.",
+     "en": {
+      "q": "Which port does HTTPS use by default?",
+      "o": [
+       "22",
+       "53",
+       "443",
+       "3389"
+      ],
+      "x": "HTTPS uses port 443; HTTP uses port 80."
+     }
+    }
+   ],
+   "interview": [
+    {
+     "q": "مستخدم يقول «لا يوجد إنترنت». كيف تتعامل معه؟",
+     "a": "أبدأ من الأسفل: أتحقق من الكابل أو الواي فاي، ثم ipconfig لمعرفة العنوان والبوابة، ثم ping للبوابة ثم لعنوان خارجي، ثم nslookup لاسم موقع. إن نجح ping للعنوان وفشل الاسم فالمشكلة في DNS.",
+     "en": {
+      "q": "A user says 'there is no internet'. How do you handle it?",
+      "a": "I work bottom-up: check the cable or Wi‑Fi, run ipconfig to see the IP and gateway, ping the gateway and then an external IP, then nslookup a site name. If the IP ping works but the name fails, it is a DNS problem."
+     }
+    },
+    {
+     "q": "ما الفرق بين TCP وUDP؟",
+     "a": "TCP يُنشئ اتصالًا ويضمن وصول البيانات بالترتيب مع إعادة الإرسال، ويُستخدم للويب والبريد. UDP أسرع بلا تأكيد استلام، ويناسب المكالمات والبث واستعلامات DNS.",
+     "en": {
+      "q": "What is the difference between TCP and UDP?",
+      "a": "TCP sets up a connection and guarantees ordered delivery with retransmission, used for web and email. UDP is faster with no delivery acknowledgement, suited to voice, streaming and DNS queries."
+     }
+    },
+    {
+     "q": "لماذا تستخدم الشركات VLAN؟",
+     "a": "لفصل الشبكة منطقيًا على نفس السويتشات، مثل شبكة للموظفين وأخرى للضيوف وثالثة للكاميرات، فيقل البث غير الضروري ويزيد الأمان لأن المرور بينها يمر عبر راوتر أو جدار حماية بقواعد محددة.",
+     "en": {
+      "q": "Why do companies use VLANs?",
+      "a": "To separate the network logically on the same switches, for example staff, guests and cameras. This reduces broadcast traffic and improves security, because traffic between them must pass a router or firewall with defined rules."
+     }
+    }
+   ],
+   "sources": [
+    {
+     "title": "Cisco Learning Network — OSI Model Reference Chart",
+     "url": "https://learningnetwork.cisco.com/s/article/osi-model-reference-chart"
+    },
+    {
+     "title": "RFC 1918 — Address Allocation for Private Internets",
+     "url": "https://www.rfc-editor.org/rfc/rfc1918.html"
+    },
+    {
+     "title": "IANA — Service Name and Transport Protocol Port Number Registry",
+     "url": "https://www.iana.org/assignments/service-names-port-numbers/service-names-port-numbers.xhtml"
+    }
+   ]
   }
  ],
  "resources": [
@@ -2446,6 +2674,11 @@
    "date": "2026-11-29",
    "text": "التأجيل يكبر حين تكون المهمة غامضة. حوّل «أبحث عن وظيفة» إلى خطوة محددة لها وقت: إعلان واحد، وتقديم واحد، قبل الظهر.",
    "action": "قدّم اليوم على وظيفة واحدة من قائمة الوظائف الجديدة، وسجّل تاريخ المتابعة بعد 5 أيام"
+  },
+  {
+   "date": "2026-11-30",
+   "text": "لا تنتظر أن تكون جاهزًا 100% لتقدّم؛ الشركات تتوقع أن تتعلم بعض المتطلبات بعد التعيين. إذا طابقت 60–70% من الشروط فقدّم الآن.",
+   "action": "اختر إعلانًا واحدًا تتردد فيه، واكتب ثلاث نقاط من خبرتك تطابق شروطه، ثم أرسل طلبك قبل نهاية اليوم"
   }
  ]
 }
