@@ -1,7 +1,52 @@
 {
- "updatedAt": "2026-11-30T02:57:07Z",
+ "updatedAt": "2026-12-02T06:19:24Z",
  "note": "تُحدَّث تلقائيًا من مهام Claude المجدولة",
  "jobs": [
+  {
+   "id": "tm-61477",
+   "title": "أخصائي مبيعات الأمن السيبراني",
+   "company": "شركات البروج العالمية (Towers International Group)",
+   "location": "سلطنة عُمان",
+   "field": "sales",
+   "source": "jobs.tamol.om",
+   "postedAt": "2026-12-02",
+   "deadline": "",
+   "url": "https://jobs.tamol.om/j/61477",
+   "applyEmail": "nikki@tig-oman.com",
+   "howToApply": "أرسل السيرة الذاتية إلى البريد المذكور بعنوان «طلب وظيفة: أخصائي مبيعات الأمن السيبراني»",
+   "description": "للعُمانيين: خبرة 5 سنوات على الأقل في مبيعات منتجات تقنية المعلومات أو حلول الأمن السيبراني.\nمهارات تفاوض وعلاقات عملاء قوية وسجل في إغلاق صفقات B2B.",
+   "foundAt": "2026-12-02"
+  },
+  {
+   "id": "in-aazdfshjz6f7",
+   "title": "Business Development Executive – IT Sales",
+   "company": "Circle Smart Computer Systems LLC",
+   "location": "مسقط",
+   "field": "sales",
+   "source": "Indeed",
+   "postedAt": "2026-11-29",
+   "deadline": "",
+   "url": "https://to.indeed.com/aazdfshjz6f7",
+   "applyEmail": "",
+   "howToApply": "قدّم من صفحة الإعلان",
+   "description": "بيع حلول البنية التحتية والخوادم والتخزين وERP والأمن والسحابة وعقود الصيانة AMC، مع زيارات العملاء والعروض التقديمية.\nتحقيق أهداف المبيعات؛ الراتب 400–500 ر.ع شهريًا، العمل حضوري.",
+   "foundAt": "2026-12-02"
+  },
+  {
+   "id": "in-aamzg6gjqbnf",
+   "title": "Group, Conference, and Events Sales Manager",
+   "company": "Hilton",
+   "location": "مسقط",
+   "field": "sales",
+   "source": "Indeed",
+   "postedAt": "2026-11-29",
+   "deadline": "",
+   "url": "https://to.indeed.com/aamzg6gjqbnf",
+   "applyEmail": "",
+   "howToApply": "قدّم من صفحة الإعلان",
+   "description": "قيادة مبيعات المجموعات والمؤتمرات والفعاليات لعدة فنادق: العروض والتفاوض على العقود وإدارة الحسابات الرئيسية والحكومية.\nخبرة 2–5 سنوات في مبيعات الفنادق/MICE، وإتقان Microsoft Office وأنظمة مثل Delphi.",
+   "foundAt": "2026-12-02"
+  },
   {
    "id": "ol-8220852",
    "title": "أخصائي مبيعات وتسويق (B2B)",

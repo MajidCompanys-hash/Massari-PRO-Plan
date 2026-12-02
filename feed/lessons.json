@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-30T02:57:07Z",
+ "updatedAt": "2026-12-02T06:19:24Z",
  "lessons": [
   {
    "id": "it-001",
@@ -2612,6 +2612,230 @@
      "url": "https://www.iana.org/assignments/service-names-port-numbers/service-names-port-numbers.xhtml"
     }
    ]
+  },
+  {
+   "id": "en-20261202",
+   "date": "2026-12-02",
+   "track": "en",
+   "level": "B1-B2",
+   "topic": "Phrasal verbs for IT",
+   "title": "أفعال مركّبة (Phrasal verbs) في الدعم الفني والمبيعات: log in, set up, back up, follow up",
+   "summary": "أفعال يستخدمها الموظف يوميًا في التذاكر والرسائل، والفرق بين الفعل المنفصل log in والاسم login.",
+   "simple": "الفعل المركّب في الإنجليزية فعل + حرف صغير يغيّر المعنى، مثل «set» (يضع) و«set up» (يجهّز). تخيّل أنك في قسم تقنية المعلومات بشركة في صحار وتكتب لموظف جديد: «I'll set up your laptop and you can log in tomorrow» — جملة قصيرة وطبيعية بدل شرح طويل.",
+   "body": "١) أفعال الدعم الفني:\n• log in / log out: I can't log in to the portal.\n• set up: We set up the new printer on the second floor.\n• back up: Please back up your files before the update.\n• shut down / restart: Shut down your PC before you leave.\n• sign up (for): Sign up for the training on the HR portal.\n• turn on / turn off: Turn on MFA for your email account.\n• look into: I'll look into the issue and get back to you.\n\n٢) أفعال المبيعات والمتابعة:\n• follow up (on): I'm following up on the quotation I sent last week.\n• get back to: I'll get back to you by Thursday.\n• come up with: We came up with a better offer.\n• point out: The client pointed out an error in the invoice.\n• go over: Let's go over the contract terms together.\n\n٣) الفعل أم الاسم؟ (قاعدة مهمة في الكتابة):\n• الفعل كلمتان: log in, set up, back up, follow up.\n• الاسم أو الصفة غالبًا كلمة واحدة أو بشرطة: your login details, the setup, a daily backup, a follow-up email.\n\n٤) مكان الضمير:\nمع الأفعال المنفصلة يأتي الضمير في الوسط:\n• ✓ Please back it up. ✗ Please back up it.\n• ✓ I'll set it up today. ✗ I'll set up it today.\n\n٥) أخطاء شائعة:\n• ✗ I can't login. ← ✓ I can't log in.\n• ✗ Please backup your files. ← ✓ Please back up your files.\n• ✗ I will follow up the order. ← ✓ I will follow up on the order.\n• ✗ Close the computer. ← ✓ Shut down / Turn off the computer.\n• ✗ Open the laptop (بمعنى شغّله) ← ✓ Turn on the laptop.\n\n٦) مثال تذكرة دعم:\n«Hi Salim, I've looked into your ticket. Please log out, restart your PC and log in again. If it still doesn't work, I'll set up a new profile for you this afternoon.»",
+   "quiz": [
+    {
+     "q": "Choose the correct sentence:",
+     "o": [
+      "I can't login to the system.",
+      "I can't log in to the system.",
+      "I can't log-on in the system.",
+      "I can't logging in the system."
+     ],
+     "a": 1,
+     "x": "The verb is two words: log in. 'Login' is a noun (your login details).",
+     "ar": {
+      "q": "اختر الجملة الصحيحة:",
+      "o": [
+       "I can't login to the system.",
+       "I can't log in to the system.",
+       "I can't log-on in the system.",
+       "I can't logging in the system."
+      ],
+      "x": "الفعل كلمتان log in، أما login فاسم مثل your login details."
+     }
+    },
+    {
+     "q": "Choose the correct word order:",
+     "o": [
+      "Please back up it.",
+      "Please back it up.",
+      "Please it back up.",
+      "Please up back it."
+     ],
+     "a": 1,
+     "x": "With separable phrasal verbs, an object pronoun goes in the middle: back it up.",
+     "ar": {
+      "q": "اختر ترتيب الكلمات الصحيح:",
+      "o": [
+       "Please back up it.",
+       "Please back it up.",
+       "Please it back up.",
+       "Please up back it."
+      ],
+      "x": "مع الأفعال المركّبة المنفصلة يأتي الضمير في الوسط: back it up."
+     }
+    },
+    {
+     "q": "Complete: \"I'm writing to ___ the quotation I sent last week.\"",
+     "o": [
+      "follow up on",
+      "follow on up",
+      "follow-up",
+      "followed up"
+     ],
+     "a": 0,
+     "x": "The verb 'follow up on' is used for checking on something you sent or started.",
+     "ar": {
+      "q": "أكمل: \"I'm writing to ___ the quotation I sent last week.\"",
+      "o": [
+       "follow up on",
+       "follow on up",
+       "follow-up",
+       "followed up"
+      ],
+      "x": "نستخدم الفعل follow up on لمتابعة شيء أرسلته أو بدأته."
+     }
+    }
+   ],
+   "interview": [
+    {
+     "q": "Tell me how you handle a user who cannot log in.",
+     "a": "First I check whether the account is locked or the password has expired. If needed, I reset it, ask the user to log in again, and make sure MFA is set up. Then I close the ticket with a short note.",
+     "ar": {
+      "q": "كيف تتعامل مع مستخدم لا يستطيع تسجيل الدخول؟",
+      "a": "أتحقق أولًا هل الحساب مقفل أو انتهت كلمة المرور. أعيد تعيينها عند الحاجة وأطلب منه تسجيل الدخول مجددًا، وأتأكد من تفعيل MFA، ثم أغلق التذكرة بملاحظة قصيرة."
+     }
+    },
+    {
+     "q": "How do you follow up with a client after sending a proposal?",
+     "a": "I send a short follow-up email two or three days later, offer to go over any questions on a call, and give a clear date when I will get back to them.",
+     "ar": {
+      "q": "كيف تتابع العميل بعد إرسال العرض؟",
+      "a": "أرسل رسالة متابعة قصيرة بعد يومين أو ثلاثة، وأعرض مراجعة أي استفسار في مكالمة، وأحدد موعدًا واضحًا للرد عليه."
+     }
+    },
+    {
+     "q": "Describe a system you set up from scratch.",
+     "a": "I set up the file-sharing and backup system for a small office: I created user groups, set up daily backups to the cloud and tested the restore every month.",
+     "ar": {
+      "q": "صف نظامًا جهّزته من الصفر.",
+      "a": "جهّزت نظام مشاركة الملفات والنسخ الاحتياطي لمكتب صغير: أنشأت مجموعات المستخدمين، وفعّلت نسخًا احتياطيًا يوميًا إلى السحابة، واختبرت الاستعادة كل شهر."
+     }
+    }
+   ],
+   "sources": [
+    {
+     "title": "British Council LearnEnglish — Phrasal verbs (B1–B2 grammar)",
+     "url": "https://learnenglish.britishcouncil.org/grammar/b1-b2-grammar/phrasal-verbs"
+    },
+    {
+     "title": "Cambridge Dictionary — log in",
+     "url": "https://dictionary.cambridge.org/dictionary/english/log-in"
+    }
+   ]
+  },
+  {
+   "id": "it-20261202",
+   "date": "2026-12-02",
+   "track": "it",
+   "level": "أساسي-متوسط",
+   "topic": "الأمن السيبراني",
+   "title": "أساسيات الأمن السيبراني: ثالوث CIA ووظائف NIST CSF 2.0 الست",
+   "summary": "الأمن السيبراني مطلوب في 3 من الوظائف الأخيرة (مبيعات حلول الأمن وتقنية المعلومات): المفاهيم الأساسية وإطار NIST للحديث عنها بثقة مع العميل وفي المقابلة.",
+   "simple": "تخيّل أن بيانات الشركة خزنة في فرع بنك بمسقط: يجب ألا يفتحها إلا المخوَّلون (السرية)، وألا يغيّر أحد ما بداخلها خلسة (السلامة)، وأن تُفتح للموظف حين يحتاجها وقت الدوام (التوفر). الأمن السيبراني هو كل الإجراءات التي تحمي هذه الثلاثة، وإطار NIST يرتّبها في ست خطوات من التخطيط حتى التعافي بعد الهجوم.",
+   "body": "١) ثالوث CIA — أساس أي حديث عن الأمن:\n• Confidentiality (السرية): لا يطّلع على البيانات إلا المخوَّل. أدواتها: الصلاحيات، التشفير، المصادقة متعددة العوامل MFA.\n• Integrity (السلامة): البيانات لا تُعدَّل دون إذن. أدواتها: التوقيع الرقمي، دوال hash، سجلات التدقيق.\n• Availability (التوفر): النظام يعمل حين يُحتاج. أدواتها: النسخ الاحتياطي، التكرار، الحماية من هجمات DDoS.\n\n٢) مصطلحات أساسية:\n• Threat (تهديد): ما قد يسبب ضررًا، مثل مهاجم أو برنامج فدية.\n• Vulnerability (ثغرة): ضعف يمكن استغلاله، مثل نظام غير محدَّث.\n• Risk (خطر): احتمال استغلال الثغرة مضروبًا في أثره على العمل.\n• Phishing (التصيّد): رسالة مزيفة لسرقة كلمة المرور، وهو من أكثر أبواب الاختراق شيوعًا.\n• Ransomware (الفدية): يشفّر الملفات ويطلب مالًا.\n\n٣) إطار NIST Cybersecurity Framework 2.0 (صدر في فبراير 2024) ويقسم العمل إلى ست وظائف:\n• Govern (الحوكمة): الاستراتيجية والأدوار والسياسات — أُضيفت في الإصدار 2.0.\n• Identify (التعرّف): حصر الأصول والمخاطر.\n• Protect (الحماية): الصلاحيات والتدريب والتحديثات والتشفير.\n• Detect (الاكتشاف): مراقبة الأحداث واكتشاف الهجمات.\n• Respond (الاستجابة): احتواء الحادث والتواصل بشأنه.\n• Recover (التعافي): إعادة الخدمة والتعلّم من الحادث.\n\n٤) الدفاع متعدد الطبقات (Defense in depth): لا تعتمد على أداة واحدة؛ اجمع جدار الحماية وحماية الأجهزة الطرفية (EDR) وMFA والنسخ الاحتياطي وتوعية الموظفين.\n\n٥) لمندوب مبيعات حلول الأمن: اربط كل منتج بوظيفة من NIST وبعنصر من CIA. مثال: «حل النسخ الاحتياطي يخدم Recover ويحمي التوفر إذا تعرضتم لبرنامج فدية». هكذا تتحدث بلغة مدير تقنية المعلومات لا بلغة الكتالوج.\n\n٦) ممارسات يومية يسأل عنها أصحاب العمل: تفعيل MFA، تحديث الأنظمة دوريًا، مبدأ أقل الصلاحيات (Least privilege)، نسخ احتياطي مختبَر، وتدريب الموظفين على كشف التصيّد.",
+   "quiz": [
+    {
+     "q": "موظف غيّر أرقام فاتورة في النظام دون إذن. أي عنصر من ثالوث CIA تضرّر؟",
+     "o": [
+      "السرية",
+      "السلامة",
+      "التوفر",
+      "المصادقة"
+     ],
+     "a": 1,
+     "x": "السلامة (Integrity) تعني عدم تعديل البيانات دون إذن.",
+     "en": {
+      "q": "An employee changed invoice figures in the system without authorization. Which element of the CIA triad was affected?",
+      "o": [
+       "Confidentiality",
+       "Integrity",
+       "Availability",
+       "Authentication"
+      ],
+      "x": "Integrity means data is not modified without authorization."
+     }
+    },
+    {
+     "q": "أي وظيفة أُضيفت في الإصدار 2.0 من إطار NIST CSF؟",
+     "o": [
+      "Detect",
+      "Recover",
+      "Govern",
+      "Protect"
+     ],
+     "a": 2,
+     "x": "أضاف الإصدار 2.0 (2024) وظيفة Govern لتصبح الوظائف ستًا.",
+     "en": {
+      "q": "Which function was added in version 2.0 of the NIST CSF?",
+      "o": [
+       "Detect",
+       "Recover",
+       "Govern",
+       "Protect"
+      ],
+      "x": "Version 2.0 (2024) added the Govern function, making six functions."
+     }
+    },
+    {
+     "q": "نظام تشغيل لم يُحدَّث منذ سنتين يُعدّ مثالًا على:",
+     "o": [
+      "تهديد",
+      "ثغرة",
+      "حادث",
+      "ضابط حماية"
+     ],
+     "a": 1,
+     "x": "النظام غير المحدَّث نقطة ضعف (Vulnerability) قد يستغلها تهديد.",
+     "en": {
+      "q": "An operating system that has not been updated for two years is an example of:",
+      "o": [
+       "A threat",
+       "A vulnerability",
+       "An incident",
+       "A security control"
+      ],
+      "x": "An unpatched system is a weakness (vulnerability) that a threat could exploit."
+     }
+    }
+   ],
+   "interview": [
+    {
+     "q": "اشرح ثالوث CIA بمثال من بيئة عمل.",
+     "a": "السرية: رواتب الموظفين لا يراها إلا قسم الموارد البشرية. السلامة: لا يُعدَّل مبلغ فاتورة دون اعتماد وسجل تدقيق. التوفر: نظام نقاط البيع يعمل وقت الذروة بفضل النسخ الاحتياطي والتكرار.",
+     "en": {
+      "q": "Explain the CIA triad with a workplace example.",
+      "a": "Confidentiality: only HR can see staff salaries. Integrity: an invoice amount cannot change without approval and an audit log. Availability: the POS system stays up at peak time thanks to backups and redundancy."
+     }
+    },
+    {
+     "q": "كيف تقنع عميلًا بأهمية حل أمني دون مصطلحات معقدة؟",
+     "a": "أبدأ بخطر عمله الفعلي، مثل توقف المبيعات أيامًا بسبب برنامج فدية، ثم أوضح أي وظيفة من NIST يغطيها الحل وكيف يقلل الخسارة، وأختم بأرقام واقعية ومرجع من عميل مشابه.",
+     "en": {
+      "q": "How would you convince a client that a security solution matters, without jargon?",
+      "a": "I start with a real business risk, such as sales stopping for days after ransomware, then show which NIST function the solution covers and how it cuts the loss, and finish with realistic numbers and a reference from a similar client."
+     }
+    },
+    {
+     "q": "ما أول ثلاث خطوات توصي بها شركة صغيرة لتحسين أمنها؟",
+     "a": "تفعيل المصادقة متعددة العوامل للبريد والأنظمة المهمة، ونسخ احتياطي منتظم ومختبَر ومحفوظ بعيدًا عن الشبكة، وتحديث الأنظمة مع تدريب الموظفين على كشف رسائل التصيّد.",
+     "en": {
+      "q": "What are the first three steps you would recommend to a small company to improve its security?",
+      "a": "Enable multi-factor authentication for email and key systems, keep regular tested backups stored off the network, and keep systems patched while training staff to spot phishing emails."
+     }
+    }
+   ],
+   "sources": [
+    {
+     "title": "NIST — Cybersecurity Framework",
+     "url": "https://www.nist.gov/cyberframework"
+    },
+    {
+     "title": "NIST — NIST Releases Version 2.0 of Landmark Cybersecurity Framework (Feb 2024)",
+     "url": "https://www.nist.gov/news-events/news/2024/02/nist-releases-version-20-landmark-cybersecurity-framework"
+    }
+   ]
   }
  ],
  "resources": [
@@ -2679,6 +2903,11 @@
    "date": "2026-11-30",
    "text": "لا تنتظر أن تكون جاهزًا 100% لتقدّم؛ الشركات تتوقع أن تتعلم بعض المتطلبات بعد التعيين. إذا طابقت 60–70% من الشروط فقدّم الآن.",
    "action": "اختر إعلانًا واحدًا تتردد فيه، واكتب ثلاث نقاط من خبرتك تطابق شروطه، ثم أرسل طلبك قبل نهاية اليوم"
+  },
+  {
+   "date": "2026-12-02",
+   "text": "لا تنتظر الإعلان المثالي؛ الشركات التي تبيع حلول التقنية في مسقط تبحث باستمرار، والمبادرة برسالة مباشرة لمدير المبيعات قد تسبق نشر الإعلان نفسه.",
+   "action": "اختر شركة واحدة تبيع حلول تقنية المعلومات في عُمان، وابحث عن مدير المبيعات فيها على LinkedIn، وأرسل له رسالة من ثلاثة أسطر تعرّف فيها بنفسك وتطلب مكالمة قصيرة"
   }
  ]
 }
