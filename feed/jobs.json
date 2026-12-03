@@ -1,7 +1,52 @@
 {
- "updatedAt": "2026-12-02T06:19:24Z",
+ "updatedAt": "2026-12-03T02:15:10Z",
  "note": "تُحدَّث تلقائيًا من مهام Claude المجدولة",
  "jobs": [
+  {
+   "id": "in-aazrzswwxt99",
+   "title": "Senior Sales Manager",
+   "company": "Marriott International (Courtyard)",
+   "location": "نزوى، الداخلية، عُمان",
+   "field": "sales",
+   "source": "Indeed",
+   "postedAt": "2026-12-02",
+   "deadline": "",
+   "url": "https://to.indeed.com/aazrzswwxt99",
+   "applyEmail": "",
+   "howToApply": "التقديم عبر صفحة الوظيفة في Indeed (موقع Marriott للوظائف)",
+   "description": "إدارة مبيعات المجموعات والمناسبات والحسابات الكبيرة لفندق Courtyard وتحقيق أهداف الإيرادات والتفاوض على العقود.\nدبلوم وخبرة سنتين في المبيعات أو التسويق أو خدمات الضيوف، أو شهادة جامعية في إدارة الأعمال/الفندقة.",
+   "foundAt": "2026-12-03"
+  },
+  {
+   "id": "in-aarbjw2tdbb9",
+   "title": "Cyber Security & Infrastructure Specialist",
+   "company": "BPO PLUS (لصالح شركة مدفوعات رقمية منظمة)",
+   "location": "مسقط، عُمان",
+   "field": "it",
+   "source": "Indeed",
+   "postedAt": "2026-12-01",
+   "deadline": "",
+   "url": "https://to.indeed.com/aarbjw2tdbb9",
+   "applyEmail": "",
+   "howToApply": "التقديم عبر صفحة الوظيفة في Indeed",
+   "description": "بكالوريوس أمن سيبراني أو تقنية معلومات وخبرة 5+ سنوات في SOC والبنية التحتية؛ جدران الحماية وVPN وIDS/IPS وActive Directory وSIEM/EDR/DLP.\nالامتثال لمعايير PCI DSS وISO 27001 وNIST وأنظمة البنك المركزي العماني، وإدارة الثغرات واختبارات BCP/DR.",
+   "foundAt": "2026-12-03"
+  },
+  {
+   "id": "in-aathpk98n8wd",
+   "title": "Senior Account Executive – Technology Solutions",
+   "company": "InterTech LLC",
+   "location": "مسقط، عُمان",
+   "field": "sales",
+   "source": "Indeed",
+   "postedAt": "2026-12-01",
+   "deadline": "",
+   "url": "https://to.indeed.com/aathpk98n8wd",
+   "applyEmail": "",
+   "howToApply": "التقديم عبر صفحة الوظيفة في Indeed مع الإجابة عن أسئلة الخبرة والراتب المتوقع",
+   "description": "مبيعات حلول تقنية للمؤسسات والحكومة (شبكات، أمن سيبراني، سحابة، تحول رقمي) وإدارة الحسابات الرئيسية والمناقصات.\nخبرة 8+ سنوات في مبيعات تقنية المعلومات في عُمان، شهادة في IT أو الهندسة، وعلاقات مع كبار المصنّعين.",
+   "foundAt": "2026-12-03"
+  },
   {
    "id": "tm-61477",
    "title": "أخصائي مبيعات الأمن السيبراني",
