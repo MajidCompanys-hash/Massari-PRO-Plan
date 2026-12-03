@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-02T06:19:24Z",
+ "updatedAt": "2026-12-03T02:56:54Z",
  "lessons": [
   {
    "id": "it-001",
@@ -2836,6 +2836,230 @@
      "url": "https://www.nist.gov/news-events/news/2024/02/nist-releases-version-20-landmark-cybersecurity-framework"
     }
    ]
+  },
+  {
+   "id": "en-20261203",
+   "date": "2026-12-03",
+   "track": "en",
+   "level": "B1-B2",
+   "topic": "Time and deadlines",
+   "title": "حروف الجر مع الوقت والمواعيد النهائية: at / on / in و by / until",
+   "summary": "كيف تحدد موعد اجتماع أو تسليم بالإنجليزية بدقة دون أخطاء شائعة مع العملاء والإدارة.",
+   "simple": "in للفترات الكبيرة (شهر، سنة)، وon للأيام والتواريخ، وat للساعة المحددة. أما by فتعني «في موعد أقصاه» مثل تسليم تقرير قبل نهاية الدوام، وuntil تعني «يستمر حتى» مثل بقاء النظام متوقفًا حتى الساعة الخامسة.",
+   "body": "١) at / on / in مع الوقت:\n• at + ساعة أو لحظة محددة: at 9:30, at noon, at the end of the day.\n• on + يوم أو تاريخ: on Sunday, on 15 December, on my first day.\n• in + شهر أو سنة أو جزء من اليوم: in December, in 2027, in the morning.\nمثال: The meeting is on Monday at 10 a.m. in the main office.\n\n٢) by و until — أكثر خطأ شائع في رسائل العمل:\n• by = في موعد أقصاه (حدث يقع مرة واحدة قبل الموعد أو عنده):\nPlease send the quotation by Thursday.\n• until = حالة أو نشاط يستمر إلى ذلك الوقت ثم يتوقف:\nThe server will be down until 5 p.m.\nI will be in Sohar until Wednesday.\n\n٣) عبارات مفيدة للمواعيد:\n• The deadline is Thursday, 10 December. (لا تقل: the deadline is in Thursday)\n• Can we move the call to next Tuesday? (بدون on قبل next / this / last)\n• I'll get back to you within two working days. (within = خلال مدة لا تتجاوز)\n• The offer is valid until the end of the month.\n\n٤) أخطاء شائعة وتصحيحها:\n✗ I will send it until Sunday. ✓ I will send it by Sunday.\n✗ See you in Monday. ✓ See you on Monday.\n✗ The meeting is at next week. ✓ The meeting is next week.\n✗ We work from 8 until 3 on Friday. — صحيح فقط إذا كان العمل الجمعة؛ انتبه لأيام الدوام في عُمان (الأحد إلى الخميس).\n\n٥) نصيحة للمبيعات والدعم الفني: اذكر اليوم والتاريخ معًا لتجنب الالتباس: «by Sunday, 13 December». وإذا تعاملت مع عميل خارج عُمان فأضف المنطقة الزمنية: «at 10 a.m. Muscat time (GST)».",
+   "quiz": [
+    {
+     "q": "Choose the correct sentence:",
+     "o": [
+      "Please submit the report until Thursday.",
+      "Please submit the report by Thursday.",
+      "Please submit the report at Thursday.",
+      "Please submit the report in Thursday."
+     ],
+     "a": 1,
+     "x": "Submitting is a one-time action with a deadline, so we use 'by'.",
+     "ar": {
+      "q": "اختر الجملة الصحيحة:",
+      "o": [
+       "Please submit the report until Thursday.",
+       "Please submit the report by Thursday.",
+       "Please submit the report at Thursday.",
+       "Please submit the report in Thursday."
+      ],
+      "x": "التسليم فعل يحدث مرة واحدة قبل موعد نهائي، لذا نستخدم by."
+     }
+    },
+    {
+     "q": "The system will be offline ___ 6 p.m. for maintenance.",
+     "o": [
+      "by",
+      "until",
+      "on",
+      "in"
+     ],
+     "a": 1,
+     "x": "The system stays offline continuously and then the state ends, so 'until' is correct.",
+     "ar": {
+      "q": "The system will be offline ___ 6 p.m. for maintenance.",
+      "o": [
+       "by",
+       "until",
+       "on",
+       "in"
+      ],
+      "x": "النظام يبقى متوقفًا بشكل مستمر ثم تنتهي الحالة، لذا الصحيح until."
+     }
+    },
+    {
+     "q": "Choose the correct sentence:",
+     "o": [
+      "Let's meet on next Sunday.",
+      "Let's meet in next Sunday.",
+      "Let's meet next Sunday.",
+      "Let's meet at next Sunday."
+     ],
+     "a": 2,
+     "x": "No preposition is used before next, this or last with time words.",
+     "ar": {
+      "q": "اختر الجملة الصحيحة:",
+      "o": [
+       "Let's meet on next Sunday.",
+       "Let's meet in next Sunday.",
+       "Let's meet next Sunday.",
+       "Let's meet at next Sunday."
+      ],
+      "x": "لا نضع حرف جر قبل next وthis وlast مع كلمات الوقت."
+     }
+    }
+   ],
+   "interview": [
+    {
+     "q": "Tell me about a time you had to meet a tight deadline.",
+     "a": "Last year our manager asked for a full asset inventory by the end of the month. I split the work into weekly targets, finished the first draft in two weeks, and delivered the final report two days before the deadline.",
+     "ar": {
+      "q": "حدّثني عن موقف اضطررت فيه للالتزام بموعد نهائي ضيق.",
+      "a": "طلب مديري العام الماضي جردًا كاملًا للأصول قبل نهاية الشهر. قسّمت العمل إلى أهداف أسبوعية، وأنهيت المسودة الأولى خلال أسبوعين، وسلّمت التقرير النهائي قبل الموعد بيومين."
+     }
+    },
+    {
+     "q": "When can you start if we offer you the job?",
+     "a": "I can start on 1 January. I need to stay with my current employer until the end of December to complete my notice period, but I can be available for onboarding calls before that.",
+     "ar": {
+      "q": "متى يمكنك البدء إذا عرضنا عليك الوظيفة؟",
+      "a": "أستطيع البدء في 1 يناير. أحتاج للبقاء مع جهة عملي الحالية حتى نهاية ديسمبر لإكمال فترة الإشعار، لكن يمكنني حضور مكالمات التهيئة قبل ذلك."
+     }
+    },
+    {
+     "q": "How do you confirm a meeting time with a client in another country?",
+     "a": "I write the day, date and time zone clearly, for example: 'on Tuesday, 15 December at 10 a.m. Muscat time'. Then I send a calendar invitation and a short reminder the day before.",
+     "ar": {
+      "q": "كيف تؤكد موعد اجتماع مع عميل في بلد آخر؟",
+      "a": "أكتب اليوم والتاريخ والمنطقة الزمنية بوضوح، مثل: on Tuesday, 15 December at 10 a.m. Muscat time، ثم أرسل دعوة تقويم وتذكيرًا قصيرًا قبل الموعد بيوم."
+     }
+    }
+   ],
+   "sources": [
+    {
+     "title": "British Council LearnEnglish — Prepositions of time: at, in, on",
+     "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2-grammar/prepositions-of-time-at-in-on"
+    },
+    {
+     "title": "British Council LearnEnglish — When (time and dates)",
+     "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/when-time-dates"
+    }
+   ]
+  },
+  {
+   "id": "it-20261203",
+   "date": "2026-12-03",
+   "track": "it",
+   "level": "أساسي-متوسط",
+   "topic": "الحوسبة السحابية",
+   "title": "أساسيات الحوسبة السحابية: IaaS وPaaS وSaaS ونموذج المسؤولية المشتركة",
+   "summary": "السحابة مطلوبة في 3 من الوظائف الأخيرة (مبيعات حلول تقنية المعلومات): تعريف NIST للسحابة ونماذج الخدمة والنشر ومن يتحمّل مسؤولية الأمن.",
+   "simple": "تخيّل أن شركتك في مسقط تحتاج مكانًا للعمل: إمّا أن تبني مبنى وتصونه بنفسك (الخوادم داخل الشركة)، أو تستأجر مكتبًا فارغًا وتؤثثه (IaaS)، أو مكتبًا مؤثثًا جاهزًا (PaaS)، أو تحجز قاعة اجتماعات بالساعة وكل شيء فيها جاهز (SaaS). كلما زادت الخدمة الجاهزة قلّ ما تديره بنفسك، لكن تبقى مسؤولًا دائمًا عن بياناتك ومن يدخل إليها.",
+   "body": "١) تعريف NIST (SP 800-145): الحوسبة السحابية نموذج يتيح الوصول عبر الشبكة عند الطلب إلى مجموعة مشتركة من موارد الحوسبة (شبكات، خوادم، تخزين، تطبيقات، خدمات) يمكن توفيرها وإطلاقها بسرعة وبأقل جهد إداري.\n\n٢) الخصائص الأساسية الخمس:\n• On-demand self-service: يطلب العميل الموارد بنفسه دون انتظار موظف المزوّد.\n• Broad network access: الوصول عبر الشبكة من أجهزة مختلفة.\n• Resource pooling: موارد المزوّد مشتركة بين عملاء متعددين.\n• Rapid elasticity: التوسّع والتقليص بسرعة حسب الحاجة.\n• Measured service: الاستهلاك مقاس، فتدفع حسب الاستخدام.\n\n٣) نماذج الخدمة الثلاثة:\n• IaaS: تستأجر خوادم افتراضية وتخزينًا وشبكات، وتدير أنت نظام التشغيل والتطبيقات. مثال: Azure Virtual Machines وAmazon EC2.\n• PaaS: منصة جاهزة لتشغيل تطبيقاتك وقواعد بياناتك دون إدارة نظام التشغيل. مثال: Azure App Service.\n• SaaS: تطبيق جاهز تستخدمه عبر المتصفح. مثال: Microsoft 365.\n\n٤) نماذج النشر الأربعة: Public (عامة لعدة عملاء)، Private (لمؤسسة واحدة)، Community (لمجموعة جهات تتشارك احتياجات، مثل جهات حكومية)، Hybrid (مزيج يربط نموذجين أو أكثر).\n\n٥) نموذج المسؤولية المشتركة (Shared responsibility): المزوّد مسؤول دائمًا عن أمن مراكز البيانات والأجهزة المادية. وكلما انتقلت من IaaS إلى PaaS ثم SaaS تحمّل المزوّد مسؤوليات أكثر. لكن العميل يبقى مسؤولًا دائمًا عن بياناته وحساباته وأجهزة المستخدمين والهويات وصلاحيات الدخول.\n\n٦) لمندوب مبيعات حلول التقنية: لا تبع «السحابة» ككلمة؛ بِع النتيجة: «بدل شراء خوادم جديدة بآلاف الريالات، تدفعون شهريًا حسب الاستخدام وتتوسعون في موسم الذروة خلال دقائق». واسأل العميل عن مكان تخزين البيانات ومتطلبات الامتثال لديه قبل اقتراح الحل.\n\n٧) لأخصائي تقنية المعلومات: افهم الفرق بين CapEx (شراء أصول) وOpEx (مصروف تشغيلي شهري)، وفعّل MFA على حسابات الإدارة السحابية، وراقب التكاليف حتى لا تتضخم الفاتورة.",
+   "quiz": [
+    {
+     "q": "شركة تستخدم Microsoft 365 للبريد والملفات عبر المتصفح. أي نموذج خدمة هذا؟",
+     "o": [
+      "IaaS",
+      "PaaS",
+      "SaaS",
+      "Private cloud"
+     ],
+     "a": 2,
+     "x": "Microsoft 365 تطبيق جاهز يستخدمه العميل مباشرة، أي SaaS.",
+     "en": {
+      "q": "A company uses Microsoft 365 for email and files through the browser. Which service model is this?",
+      "o": [
+       "IaaS",
+       "PaaS",
+       "SaaS",
+       "Private cloud"
+      ],
+      "x": "Microsoft 365 is a ready-made application the customer uses directly, so it is SaaS."
+     }
+    },
+    {
+     "q": "في نموذج المسؤولية المشتركة، ما الذي يبقى دائمًا مسؤولية العميل في كل نماذج الخدمة؟",
+     "o": [
+      "أمن مركز البيانات المادي",
+      "الأجهزة المادية للخوادم",
+      "البيانات والحسابات وصلاحيات الدخول",
+      "شبكة المزوّد الداخلية"
+     ],
+     "a": 2,
+     "x": "المزوّد مسؤول عن المادي، أما البيانات والهويات والحسابات فتبقى على العميل دائمًا.",
+     "en": {
+      "q": "In the shared responsibility model, what always remains the customer's responsibility in every service model?",
+      "o": [
+       "Physical datacenter security",
+       "Physical server hardware",
+       "Data, accounts and access rights",
+       "The provider's internal network"
+      ],
+      "x": "The provider handles the physical layer; data, identities and accounts always stay with the customer."
+     }
+    },
+    {
+     "q": "متجر إلكتروني يضيف خوادم تلقائيًا في موسم العيد ثم يقلّصها بعده. أي خاصية سحابية هذه؟",
+     "o": [
+      "Resource pooling",
+      "Rapid elasticity",
+      "Broad network access",
+      "Community cloud"
+     ],
+     "a": 1,
+     "x": "Rapid elasticity تعني التوسّع والتقليص السريع حسب الطلب.",
+     "en": {
+      "q": "An online store adds servers automatically during the Eid season and reduces them afterwards. Which cloud characteristic is this?",
+      "o": [
+       "Resource pooling",
+       "Rapid elasticity",
+       "Broad network access",
+       "Community cloud"
+      ],
+      "x": "Rapid elasticity means scaling out and in quickly according to demand."
+     }
+    }
+   ],
+   "interview": [
+    {
+     "q": "اشرح الفرق بين IaaS وPaaS وSaaS بمثال.",
+     "a": "في IaaS أستأجر خادمًا افتراضيًا وأدير نظامه وتطبيقاته، مثل Azure VM. في PaaS أرفع تطبيقي على منصة جاهزة دون إدارة النظام، مثل App Service. في SaaS أستخدم تطبيقًا جاهزًا مثل Microsoft 365.",
+     "en": {
+      "q": "Explain the difference between IaaS, PaaS and SaaS with an example.",
+      "a": "With IaaS I rent a virtual server and manage its OS and apps, like an Azure VM. With PaaS I deploy my app on a ready platform without managing the OS, like App Service. With SaaS I use a finished application such as Microsoft 365."
+     }
+    },
+    {
+     "q": "عميل يخاف من نقل بياناته إلى السحابة. كيف تطمئنه؟",
+     "a": "أسأله أولًا عن مخاوفه الفعلية: مكان التخزين أم الامتثال أم الاختراق. ثم أشرح نموذج المسؤولية المشتركة وما يتحمّله المزوّد، وأقترح ضوابط مثل MFA والتشفير والنسخ الاحتياطي، وقد أبدأ معه بتجربة صغيرة أو حل هجين.",
+     "en": {
+      "q": "A client is worried about moving data to the cloud. How do you reassure them?",
+      "a": "I first ask about the real concern: data location, compliance or breaches. Then I explain the shared responsibility model and what the provider covers, propose controls like MFA, encryption and backups, and may start with a small pilot or a hybrid setup."
+     }
+    },
+    {
+     "q": "ما الفرق بين CapEx وOpEx ولماذا يهم في قرار السحابة؟",
+     "a": "CapEx إنفاق رأسمالي مقدم لشراء خوادم وأصول، وOpEx مصروف تشغيلي شهري حسب الاستخدام. السحابة تحوّل كثيرًا من الإنفاق إلى OpEx، فتقل التكلفة المقدمة، لكن يجب مراقبة الاستهلاك حتى لا ترتفع الفاتورة.",
+     "en": {
+      "q": "What is the difference between CapEx and OpEx, and why does it matter in a cloud decision?",
+      "a": "CapEx is upfront capital spending on servers and assets; OpEx is a monthly operating cost based on usage. Cloud shifts much spending to OpEx, lowering upfront cost, but usage must be monitored so the bill does not grow."
+     }
+    }
+   ],
+   "sources": [
+    {
+     "title": "NIST SP 800-145 — The NIST Definition of Cloud Computing",
+     "url": "https://csrc.nist.gov/pubs/sp/800/145/final"
+    },
+    {
+     "title": "Microsoft Learn — Shared responsibility in the cloud",
+     "url": "https://learn.microsoft.com/azure/security/fundamentals/shared-responsibility"
+    }
+   ]
   }
  ],
  "resources": [
@@ -2908,6 +3132,11 @@
    "date": "2026-12-02",
    "text": "لا تنتظر الإعلان المثالي؛ الشركات التي تبيع حلول التقنية في مسقط تبحث باستمرار، والمبادرة برسالة مباشرة لمدير المبيعات قد تسبق نشر الإعلان نفسه.",
    "action": "اختر شركة واحدة تبيع حلول تقنية المعلومات في عُمان، وابحث عن مدير المبيعات فيها على LinkedIn، وأرسل له رسالة من ثلاثة أسطر تعرّف فيها بنفسك وتطلب مكالمة قصيرة"
+  },
+  {
+   "date": "2026-12-03",
+   "text": "المهمة الكبيرة تُخيف فنؤجلها؛ اضبط مؤقتًا على 15 دقيقة فقط وابدأ، فغالبًا ستكمل بعدها لأن أصعب جزء هو البداية.",
+   "action": "اضبط مؤقتًا 15 دقيقة الآن وحدّث قسم «الخبرات» في سيرتك الذاتية بإضافة إنجاز واحد فيه رقم (نسبة أو مبلغ أو عدد عملاء)"
   }
  ]
 }
