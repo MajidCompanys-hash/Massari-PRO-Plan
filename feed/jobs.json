@@ -1,7 +1,52 @@
 {
-  "updatedAt": "2026-12-03T07:12:58Z",
+  "updatedAt": "2026-12-04T02:14:27Z",
   "note": "تُحدَّث تلقائيًا من مهام Claude المجدولة",
   "jobs": [
+    {
+      "id": "in-aa6ymmkwzpsc",
+      "title": "Security Operation Analyst (SOC Analyst L1/L2)",
+      "company": "Qianxin International LLC",
+      "location": "مسقط، عُمان",
+      "field": "it",
+      "source": "Indeed",
+      "postedAt": "2026-12-01",
+      "deadline": "",
+      "url": "https://to.indeed.com/aa6ymmkwzpsc",
+      "applyEmail": "",
+      "howToApply": "التقديم عبر صفحة الوظيفة في Indeed",
+      "description": "مراقبة وتحليل التنبيهات الأمنية في مركز العمليات الأمنية (SIEM, EDR, XDR, Firewall, IDS/IPS) وتصعيد الحوادث.\nخبرة 1–2 سنة في الأمن السيبراني أو خريج متميز، معرفة TCP/IP وWindows/Linux وإنجليزية جيدة؛ عقد، الراتب 600–1000 ر.ع.",
+      "foundAt": "2026-12-04"
+    },
+    {
+      "id": "in-aastmfnkcj4s",
+      "title": "Sales & Business Development Manager (OOH / Digital LED Advertising)",
+      "company": "Emirates Talent - HMI (لصالح شركة لوحات وإعلانات خارجية)",
+      "location": "مسقط، عُمان",
+      "field": "sales",
+      "source": "Indeed",
+      "postedAt": "2026-12-01",
+      "deadline": "",
+      "url": "https://to.indeed.com/aastmfnkcj4s",
+      "applyEmail": "",
+      "howToApply": "التقديم عبر صفحة الوظيفة في Indeed مع الإجابة على أسئلة الطلب",
+      "description": "قيادة مبيعات B2B لمساحات الإعلانات الخارجية وشاشات LED الرقمية وبناء علاقات مع المعلنين والوكالات وقيادة فريق المبيعات.\nبكالوريوس إدارة/تسويق، خبرة 8–12 سنة منها 5 سنوات مدير مبيعات، ويُفضّل خبرة في الإعلانات الخارجية وCRM.",
+      "foundAt": "2026-12-04"
+    },
+    {
+      "id": "in-aagtmfn26j2j",
+      "title": "Business Development Manager (Anti-Drone / C-UAS)",
+      "company": "Innovation Trading and Services LLC (TRD)",
+      "location": "مسقط، عُمان",
+      "field": "sales",
+      "source": "Indeed",
+      "postedAt": "2026-12-01",
+      "deadline": "",
+      "url": "https://to.indeed.com/aagtmfn26j2j",
+      "applyEmail": "",
+      "howToApply": "التقديم عبر صفحة الوظيفة في Indeed مع الإجابة على أسئلة الطلب",
+      "description": "تطوير مبيعات حلول مكافحة الطائرات المسيّرة للجهات الحكومية والدفاعية والبنية الأساسية وإدارة المناقصات والشراكات المحلية.\nبكالوريوس، خبرة 5–8 سنوات في تطوير الأعمال (يُفضّل الدفاع/الأمن/التقنية) ومعرفة بالمناقصات الحكومية؛ العربية ميزة قوية.",
+      "foundAt": "2026-12-04"
+    },
     {
       "id": "tm-61558",
       "title": "Tech IT Support — 6 شواغر في تقنية المعلومات",
