@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-03T02:56:54Z",
+ "updatedAt": "2026-12-04T02:58:43Z",
  "lessons": [
   {
    "id": "it-001",
@@ -3060,6 +3060,226 @@
      "url": "https://learn.microsoft.com/azure/security/fundamentals/shared-responsibility"
     }
    ]
+  },
+  {
+   "id": "en-20261204",
+   "date": "2026-12-04",
+   "track": "en",
+   "level": "B1-B2",
+   "topic": "Conditionals at work",
+   "title": "الجمل الشرطية في التفاوض والدعم الفني: If… will / If… would / unless",
+   "summary": "كيف تعرض شروطك على العميل وتشرح نتائج الأعطال بالإنجليزية بجمل شرطية صحيحة.",
+   "simple": "الجملة الشرطية تربط شرطًا بنتيجة. إذا كان الشرط ممكنًا فعلًا نستخدم: If + مضارع، ثم will (مثل: إذا وقّعتم اليوم سنبدأ التركيب الأحد). وإذا كان افتراضًا أو اقتراحًا مهذبًا نستخدم: If + ماضٍ، ثم would (مثل: لو زدنا الكمية لخفّضنا السعر). الخطأ الأشهر عند العرب: وضع will بعد if.",
+   "body": "١) الشرط الصفري (Zero) — حقائق ثابتة وقواعد أنظمة:\nIf + present, present\n• If the password expires, the system asks you to change it.\n\n٢) الشرط الأول (First) — موقف حقيقي محتمل الآن أو قريبًا:\nIf + present, will + verb\n• If you sign the contract by Thursday, we will start the installation on Sunday.\n• If the backup fails again, I'll call the vendor.\nمهم: لا نستخدم will بعد if.\n✗ If you will send the PO, we will deliver. ✓ If you send the PO, we will deliver.\n\n٣) الشرط الثاني (Second) — افتراض أو عرض تفاوضي أكثر لطفًا:\nIf + past, would + verb\n• If you ordered 50 licences, we would offer a better price.\n• If I were you, I would upgrade the firewall first. (were مع I في الأسلوب الرسمي)\nفي التفاوض: الشرط الثاني يبدو أقل إلزامًا وأكثر مرونة من الأول.\n\n٤) unless = if … not:\n• Unless we receive payment, we can't release the order.\n= If we don't receive payment, we can't release the order.\n✗ Unless you don't pay… (نفي مزدوج خاطئ)\n\n٥) عبارات تفاوض جاهزة:\n• As long as you commit to a one-year contract, we can include free support.\n• Provided that the hardware arrives on time, we'll go live next month.\n• What if we extended the warranty instead of lowering the price?\n\n٦) في الدعم الفني:\n• If the issue happens again, please send me a screenshot.\n• If you clear the cache, the page should load correctly.\n\nنصيحة: في البريد للعميل، ضع الشرط أولًا لتوضيح ما تحتاجه منه، ثم النتيجة لتوضيح ما ستقدمه أنت.",
+   "quiz": [
+    {
+     "q": "Choose the correct sentence:",
+     "o": [
+      "If the client signs today, we give a 10% discount.",
+      "If the client will sign today, we will give a 10% discount.",
+      "If the client signs today, we will give a 10% discount.",
+      "If the client signed today, we will give a 10% discount."
+     ],
+     "a": 2,
+     "x": "First conditional: If + present simple, then will + verb. No 'will' after 'if'.",
+     "ar": {
+      "q": "اختر الجملة الصحيحة:",
+      "o": [
+       "If the client signs today, we give a 10% discount.",
+       "If the client will sign today, we will give a 10% discount.",
+       "If the client signs today, we will give a 10% discount.",
+       "If the client signed today, we will give a 10% discount."
+      ],
+      "x": "الشرط الأول: If + مضارع بسيط ثم will + فعل، ولا نضع will بعد if."
+     }
+    },
+    {
+     "q": "Complete the advice: '___, I would replace the old switches first.'",
+     "o": [
+      "If I am you",
+      "If I were you",
+      "If I will be you",
+      "If I was being you"
+     ],
+     "a": 1,
+     "x": "In formal English we use 'If I were you' to give advice (second conditional).",
+     "ar": {
+      "q": "أكمل النصيحة: '___, I would replace the old switches first.'",
+      "o": [
+       "If I am you",
+       "If I were you",
+       "If I will be you",
+       "If I was being you"
+      ],
+      "x": "في الإنجليزية الرسمية نقول If I were you لإعطاء النصيحة (الشرط الثاني)."
+     }
+    },
+    {
+     "q": "Which sentence is correct and logical?",
+     "o": [
+      "Unless you didn't restart the router, the connection won't come back.",
+      "Unless you restart the router, the connection won't come back.",
+      "Unless you don't restart the router, the connection will come back.",
+      "Unless you will restart the router, the connection comes back."
+     ],
+     "a": 1,
+     "x": "'Unless' already means 'if not', so no extra negative after it; the result is that the connection won't come back.",
+     "ar": {
+      "q": "أي جملة صحيحة ومنطقية؟",
+      "o": [
+       "Unless you didn't restart the router, the connection won't come back.",
+       "Unless you restart the router, the connection won't come back.",
+       "Unless you don't restart the router, the connection will come back.",
+       "Unless you will restart the router, the connection comes back."
+      ],
+      "x": "unless تعني if not، فلا نضيف نفيًا بعدها، والمعنى: إن لم تعد تشغيل الراوتر فلن يعود الاتصال."
+     }
+    }
+   ],
+   "interview": [
+    {
+     "q": "What would you do if a key client asked for a discount you are not allowed to give?",
+     "a": "I would thank them and ask what is driving the request. If budget is the issue, I would offer value instead, for example extended support or phased payment, and if a bigger discount were necessary, I would escalate to my manager before promising anything.",
+     "ar": {
+      "q": "ماذا ستفعل لو طلب عميل مهم خصمًا غير مسموح لك به؟",
+      "a": "أشكره وأسأله عن سبب الطلب. إن كانت المشكلة في الميزانية أعرض قيمة بديلة مثل دعم ممتد أو دفع على مراحل، وإن لزم خصم أكبر أرفعه لمديري قبل أن أعد بشيء."
+     }
+    },
+    {
+     "q": "If you joined our team, what would you focus on in your first 90 days?",
+     "a": "If I joined, I would first learn your products, systems and key clients. Then I would set clear targets with my manager, and by the third month I would aim to bring measurable results, such as new qualified leads or faster ticket resolution.",
+     "ar": {
+      "q": "لو انضممت إلى فريقنا، على ماذا ستركز في أول 90 يومًا؟",
+      "a": "لو انضممت لتعلّمت أولًا منتجاتكم وأنظمتكم وعملاءكم الرئيسيين، ثم أضع أهدافًا واضحة مع مديري، وبحلول الشهر الثالث أسعى لنتائج قابلة للقياس مثل عملاء محتملين جدد أو حل أسرع للتذاكر."
+     }
+    },
+    {
+     "q": "How do you explain to a user what will happen if they ignore a security update?",
+     "a": "I keep it simple and real: 'If you postpone this update, your laptop will stay exposed to a known vulnerability, and attackers could use it to access company data.' Then I offer a convenient time to install it.",
+     "ar": {
+      "q": "كيف تشرح لمستخدم ماذا سيحدث لو تجاهل تحديثًا أمنيًا؟",
+      "a": "أبسّط الأمر بواقعية: «إذا أجّلت هذا التحديث سيبقى جهازك معرضًا لثغرة معروفة، وقد يستغلها المهاجمون للوصول إلى بيانات الشركة»، ثم أعرض عليه وقتًا مناسبًا لتثبيته."
+     }
+    }
+   ],
+   "sources": [
+    {
+     "title": "British Council LearnEnglish — Conditionals: zero, first and second",
+     "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/conditionals-zero-first-second"
+    }
+   ]
+  },
+  {
+   "id": "it-20261204",
+   "date": "2026-12-04",
+   "track": "it",
+   "level": "أساسي-متوسط",
+   "topic": "مركز العمليات الأمنية SOC",
+   "title": "مركز العمليات الأمنية (SOC): SIEM وEDR وIDS/IPS ودورة الاستجابة للحوادث",
+   "summary": "مطلوبة في 2 من الوظائف التقنية الأخيرة (محلل SOC وأخصائي أمن وبنية تحتية): كيف يعمل SOC وأدواته وكيف يُعالج التنبيه.",
+   "simple": "تخيّل غرفة المراقبة في مركز تجاري بمسقط: كاميرات في كل مكان (السجلات)، وشاشة تجمعها وتطلق إنذارًا عند حركة مريبة (SIEM)، وحارس عند كل باب (EDR على كل جهاز)، وبوابة تفتش الداخلين (IDS/IPS). مركز العمليات الأمنية هو هذه الغرفة لشبكة الشركة، وموظفوه يقررون: هل الإنذار حقيقي؟ وماذا نفعل الآن؟",
+   "body": "١) ما هو SOC؟ فريق وعمليات وأدوات تراقب أنظمة المؤسسة على مدار الساعة لاكتشاف الحوادث الأمنية والاستجابة لها.\n\n٢) الأدوات الأساسية:\n• SIEM: يجمع السجلات (Logs) من الخوادم والجدران النارية والتطبيقات في مكان واحد، ويربطها ببعض (Correlation) ويطلق تنبيهات. أمثلة: Microsoft Sentinel وSplunk.\n• EDR: برنامج على كل جهاز وخادم يراقب سلوك العمليات ويستطيع عزل الجهاز المصاب. XDR يوسّع ذلك ليربط الأجهزة والبريد والهوية والسحابة.\n• IDS: يكتشف حركة الشبكة المريبة وينبّه فقط.\n• IPS: يقع في مسار الحركة ويستطيع إيقافها تلقائيًا. (يسميهما NIST معًا IDPS في SP 800-94).\n• Firewall: يسمح أو يمنع الاتصال حسب القواعد.\n\n٣) مستويات المحللين (شائعة في الإعلانات):\n• L1: فرز التنبيهات (Triage)، استبعاد الإنذارات الكاذبة، فتح تذكرة وتصعيد.\n• L2: تحقيق أعمق في الحادثة واحتواؤها.\n• L3: تحليل متقدم وصيد التهديدات (Threat hunting) وتحسين قواعد الكشف.\n\n٤) دورة الاستجابة للحوادث: النسخة الكلاسيكية في NIST SP 800-61 Rev.2 أربع مراحل: الاستعداد، الكشف والتحليل، الاحتواء والإزالة والتعافي، ثم ما بعد الحادثة (الدروس المستفادة). أما Rev.3 الصادرة في أبريل 2025 فربطت الاستجابة بوظائف NIST CSF 2.0 الست بدل نموذج المراحل.\n\n٥) مصطلحات تُسأل عنها:\n• False positive: تنبيه لنشاط سليم.\n• False negative: هجوم حقيقي لم يُكتشف (الأخطر).\n• Playbook: خطوات مكتوبة مسبقًا للتعامل مع نوع حادثة، مثل التصيد.\n• MTTD / MTTR: متوسط زمن الاكتشاف ومتوسط زمن الاستجابة.\n\n٦) نصيحة عملية: جرّب مجانًا Microsoft Sentinel أو Splunk في بيئة تجريبية، وتدرّب على قراءة سجل أحداث Windows (مثل محاولات الدخول الفاشلة) لأن محلل L1 يقضي يومه في ذلك.",
+   "quiz": [
+    {
+     "q": "ما الفرق الأساسي بين IDS وIPS؟",
+     "o": [
+      "IDS يعمل على الأجهزة وIPS على السحابة",
+      "IDS يكتشف وينبّه، وIPS يستطيع إيقاف الحركة المريبة",
+      "IDS أحدث من IPS",
+      "لا فرق بينهما"
+     ],
+     "a": 1,
+     "x": "IDS للكشف والتنبيه فقط، أما IPS فيقع في مسار الحركة ويمنعها.",
+     "en": {
+      "q": "What is the main difference between IDS and IPS?",
+      "o": [
+       "IDS runs on devices and IPS in the cloud",
+       "IDS detects and alerts, while IPS can block suspicious traffic",
+       "IDS is newer than IPS",
+       "There is no difference"
+      ],
+      "x": "IDS only detects and alerts; IPS sits inline and can block the traffic."
+     }
+    },
+    {
+     "q": "أداة تجمع السجلات من الخوادم والجدران النارية وتربطها لتطلق التنبيهات. ما هي؟",
+     "o": [
+      "EDR",
+      "VPN",
+      "SIEM",
+      "DLP"
+     ],
+     "a": 2,
+     "x": "SIEM يجمع السجلات مركزيًا ويربطها (Correlation) ويطلق التنبيهات.",
+     "en": {
+      "q": "Which tool collects logs from servers and firewalls and correlates them to raise alerts?",
+      "o": [
+       "EDR",
+       "VPN",
+       "SIEM",
+       "DLP"
+      ],
+      "x": "A SIEM centralises logs, correlates them and raises alerts."
+     }
+    },
+    {
+     "q": "هجوم حقيقي لم يطلق أي تنبيه. ماذا يسمى؟",
+     "o": [
+      "False positive",
+      "False negative",
+      "True positive",
+      "Playbook"
+     ],
+     "a": 1,
+     "x": "False negative هو فشل الكشف عن هجوم حقيقي، وهو الأخطر.",
+     "en": {
+      "q": "A real attack happened but no alert was raised. What is this called?",
+      "o": [
+       "False positive",
+       "False negative",
+       "True positive",
+       "Playbook"
+      ],
+      "x": "A false negative is a missed real attack, and it is the most dangerous case."
+     }
+    }
+   ],
+   "interview": [
+    {
+     "q": "وصلك تنبيه بمحاولات دخول فاشلة كثيرة على حساب مدير. ماذا تفعل كمحلل L1؟",
+     "a": "أتحقق من المصدر والوقت وعدد المحاولات وهل نجح دخول بعدها، وأقارن بسلوك المستخدم المعتاد. إن كان مريبًا أفتح تذكرة وأتبع الـPlaybook: قفل الحساب مؤقتًا أو فرض MFA، ثم أصعّد إلى L2 مع ملخص واضح.",
+     "en": {
+      "q": "You receive an alert about many failed logins on a manager's account. What do you do as an L1 analyst?",
+      "a": "I check the source, time, number of attempts and whether a successful login followed, and compare it with normal user behaviour. If suspicious, I open a ticket and follow the playbook: temporarily lock the account or enforce MFA, then escalate to L2 with a clear summary."
+     }
+    },
+    {
+     "q": "ما الفرق بين SIEM وEDR؟",
+     "a": "SIEM يجمع السجلات من مصادر كثيرة ويربطها ليرى الصورة الكاملة، بينما EDR يعمل على الجهاز نفسه ويراقب العمليات ويستطيع عزل الجهاز. يكمل أحدهما الآخر، وعادة يرسل EDR تنبيهاته إلى SIEM.",
+     "en": {
+      "q": "What is the difference between a SIEM and EDR?",
+      "a": "A SIEM collects and correlates logs from many sources to see the full picture, while EDR runs on the endpoint itself, monitors processes and can isolate the device. They complement each other, and EDR usually forwards its alerts to the SIEM."
+     }
+    },
+    {
+     "q": "كيف تقلل الإنذارات الكاذبة (False positives)؟",
+     "a": "أراجع التنبيهات المتكررة مع فريق L2 وأضبط قواعد الكشف والعتبات، وأضيف استثناءات موثقة للأنشطة السليمة المعروفة، مع الحرص ألا يخفي الضبط هجمات حقيقية.",
+     "en": {
+      "q": "How do you reduce false positives?",
+      "a": "I review recurring alerts with the L2 team, tune detection rules and thresholds, and add documented exceptions for known legitimate activity, while making sure the tuning does not hide real attacks."
+     }
+    }
+   ],
+   "sources": [
+    {
+     "title": "NIST SP 800-61 Rev. 3 — Incident Response Recommendations and Considerations for Cybersecurity Risk Management",
+     "url": "https://csrc.nist.gov/pubs/sp/800/61/r3/final"
+    },
+    {
+     "title": "NIST SP 800-94 — Guide to Intrusion Detection and Prevention Systems (IDPS)",
+     "url": "https://csrc.nist.gov/pubs/sp/800/94/final"
+    }
+   ]
   }
  ],
  "resources": [
@@ -3137,6 +3357,11 @@
    "date": "2026-12-03",
    "text": "المهمة الكبيرة تُخيف فنؤجلها؛ اضبط مؤقتًا على 15 دقيقة فقط وابدأ، فغالبًا ستكمل بعدها لأن أصعب جزء هو البداية.",
    "action": "اضبط مؤقتًا 15 دقيقة الآن وحدّث قسم «الخبرات» في سيرتك الذاتية بإضافة إنجاز واحد فيه رقم (نسبة أو مبلغ أو عدد عملاء)"
+  },
+  {
+   "date": "2026-12-04",
+   "text": "لا تجعل الرفض أو الصمت يوقفك؛ كل طلب لا يصل إلى رد هو تدريب على الطلب التالي. المبادر يتابع، والمنتظر ينسى.",
+   "action": "راجع آخر ثلاثة طلبات قدّمتها، واختر أقدمها وأرسل رسالة متابعة قصيرة من سطرين تذكّر فيها بطلبك وتؤكد اهتمامك"
   }
  ]
 }
