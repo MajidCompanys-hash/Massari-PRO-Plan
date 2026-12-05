@@ -1,7 +1,22 @@
 {
- "updatedAt": "2026-12-04T02:58:43Z",
+ "updatedAt": "2026-12-05T02:14:21Z",
  "note": "تُحدَّث تلقائيًا من مهام Claude المجدولة",
  "jobs": [
+  {
+   "id": "in-aapmhdcqndd6",
+   "title": "تنفيذي مبيعات – الزجاج المعماري (Sales Executive – Architectural Glass)",
+   "company": "توب لايت هاوس (Top Lighthouse LLC)",
+   "location": "مسقط، عُمان",
+   "field": "sales",
+   "source": "Indeed عُمان",
+   "postedAt": "2026-12-04",
+   "deadline": "",
+   "url": "https://to.indeed.com/aapmhdcqndd6",
+   "applyEmail": "info@tlh-oman.com",
+   "howToApply": "أرسل سيرتك الذاتية إلى info@tlh-oman.com مع ذكر المسمى الوظيفي في عنوان الرسالة.",
+   "description": "خبرة مثبتة في بيع الزجاج المعماري وحلول الواجهات، وبناء علاقات مع المقاولين والاستشاريين والمطورين.\nإعداد عروض الأسعار والتفاوض على العقود وتحقيق أهداف المبيعات، مع مهارات تواصل قوية.",
+   "foundAt": "2026-12-05"
+  },
   {
    "id": "ol-8221025",
    "title": "تنفيذي مبيعات وفعاليات (Sales & Events Executive)",
