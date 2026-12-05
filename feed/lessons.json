@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-04T02:58:43Z",
+ "updatedAt": "2026-12-05T02:56:22Z",
  "lessons": [
   {
    "id": "it-001",
@@ -3280,6 +3280,230 @@
      "url": "https://csrc.nist.gov/pubs/sp/800/94/final"
     }
    ]
+  },
+  {
+   "id": "en-20261205",
+   "date": "2026-12-05",
+   "track": "en",
+   "level": "B1-B2",
+   "topic": "CV English",
+   "title": "إنجليزية السيرة الذاتية: أفعال الإنجاز وصياغة النقاط بالأرقام",
+   "summary": "كيف تكتب نقاط الخبرة في سيرتك بالإنجليزية بفعل قوي وزمن صحيح ونتيجة بالأرقام.",
+   "simple": "نقطة الخبرة الجيدة في السيرة تشبه إيصال إنجاز: ماذا فعلت، وكيف، وما النتيجة. ابدأ بفعل قوي مثل Increased أو Implemented، ولا تبدأ بـ I أو Responsible for. مثال: بدل «كنت مسؤولًا عن المبيعات في صحار» اكتب: Increased B2B sales in Sohar by 20% in 2025.",
+   "body": "١) القاعدة الذهبية: فعل + مهمة + نتيجة\n• Implemented a new helpdesk system, reducing response time by 30%.\n• Managed 40 key accounts worth OMR 500,000 per year.\n\n٢) الزمن الصحيح:\n• الوظيفة السابقة: ماضٍ بسيط (Managed, Led, Reduced).\n• الوظيفة الحالية: مضارع بسيط (Manage, Lead, Support).\nلا تخلط الزمنين داخل نفس الوظيفة.\n\n٣) أفعال قوية حسب المجال:\n• IT: implemented, configured, migrated, automated, secured, troubleshot, upgraded.\n• Sales: negotiated, closed, generated, exceeded, expanded, retained.\n• Leadership: led, trained, coordinated, supervised.\n\n٤) لا تكتب I في السيرة:\n✗ I managed the network. ✓ Managed the network of 3 branches.\n\n٥) تجنّب العبارات الضعيفة:\n✗ Responsible for sales. ✓ Generated OMR 120,000 in new sales.\n✗ Helped with the migration. ✓ Migrated 200 mailboxes to Microsoft 365.\n\n٦) أخطاء شائعة عند المتحدث بالعربية:\n✗ responsible of → ✓ responsible for\n✗ experience in using Excel → ✓ experience with Excel / experienced in Excel\n✗ I have 5 years experience → ✓ 5 years' experience / 5 years of experience\n✗ fluent English → ✓ fluent in English\n✗ informations → ✓ information (غير معدودة)\n\n٧) الأرقام تقنع: اكتب النسبة أو المبلغ أو العدد أو المدة حتى لو كانت تقريبية وصادقة (around 25%). وإن لم تملك رقمًا فاذكر النطاق: for 150 users across 4 sites.\n\n٨) قسم الملخص (Profile): جملتان أو ثلاث بدون I:\nIT specialist with 5 years of experience in network support and IT governance (ITIL, ISO 27001). Seeking a role in IT risk and compliance in Muscat.\n\nنصيحة: انسخ كلمات الإعلان المهمة (مثل Active Directory أو B2B) في نقاطك إن كانت صحيحة عنك، لأن أنظمة الفرز الآلي (ATS) تبحث عنها.",
+   "quiz": [
+    {
+     "q": "Which CV bullet point is best?",
+     "o": [
+      "I was responsible for sales in Sohar.",
+      "Responsible of sales in Sohar.",
+      "Increased B2B sales in Sohar by 20% in 2025.",
+      "Helped with sales in Sohar."
+     ],
+     "a": 2,
+     "x": "It starts with a strong action verb and shows a measurable result.",
+     "ar": {
+      "q": "أي نقطة في السيرة الذاتية هي الأفضل؟",
+      "o": [
+       "I was responsible for sales in Sohar.",
+       "Responsible of sales in Sohar.",
+       "Increased B2B sales in Sohar by 20% in 2025.",
+       "Helped with sales in Sohar."
+      ],
+      "x": "تبدأ بفعل إنجاز قوي وتعرض نتيجة قابلة للقياس."
+     }
+    },
+    {
+     "q": "For your CURRENT job, which form is correct?",
+     "o": [
+      "Managed the helpdesk team.",
+      "Manage the helpdesk team.",
+      "Managing the helpdesk team was done.",
+      "I am manage the helpdesk team."
+     ],
+     "a": 1,
+     "x": "Use the present simple for your current role and the past simple for previous roles.",
+     "ar": {
+      "q": "لوظيفتك الحالية، أي صيغة صحيحة؟",
+      "o": [
+       "Managed the helpdesk team.",
+       "Manage the helpdesk team.",
+       "Managing the helpdesk team was done.",
+       "I am manage the helpdesk team."
+      ],
+      "x": "استخدم المضارع البسيط للوظيفة الحالية والماضي البسيط للوظائف السابقة."
+     }
+    },
+    {
+     "q": "Choose the correct phrase:",
+     "o": [
+      "fluent English",
+      "responsible of IT assets",
+      "5 years of experience",
+      "informations about clients"
+     ],
+     "a": 2,
+     "x": "'5 years of experience' is correct; the others should be 'fluent in English', 'responsible for' and 'information'.",
+     "ar": {
+      "q": "اختر العبارة الصحيحة:",
+      "o": [
+       "fluent English",
+       "responsible of IT assets",
+       "5 years of experience",
+       "informations about clients"
+      ],
+      "x": "«5 years of experience» صحيحة؛ والبقية صوابها: fluent in English وresponsible for وinformation."
+     }
+    }
+   ],
+   "interview": [
+    {
+     "q": "Walk me through your CV.",
+     "a": "I'm an IT specialist with experience in network support and IT governance. In my last role I implemented a helpdesk process that cut response time, and I'm now looking to grow in IT risk and compliance.",
+     "ar": {
+      "q": "حدّثني عن سيرتك الذاتية.",
+      "a": "أنا أخصائي تقنية معلومات بخبرة في دعم الشبكات وحوكمة التقنية. في وظيفتي الأخيرة طبّقت إجراءً لمكتب الدعم قلّل زمن الاستجابة، وأسعى الآن للتطور في مخاطر التقنية والامتثال."
+     }
+    },
+    {
+     "q": "What is your biggest achievement?",
+     "a": "In 2025 I increased B2B sales in my territory by about 20% by focusing on key accounts and following up every quote within 48 hours.",
+     "ar": {
+      "q": "ما أكبر إنجاز لك؟",
+      "a": "في 2025 رفعت مبيعات الشركات في منطقتي بنحو 20% بالتركيز على كبار العملاء ومتابعة كل عرض سعر خلال 48 ساعة."
+     }
+    },
+    {
+     "q": "Why is there a gap in your CV?",
+     "a": "I used that time to study for certifications and improve my English. I'm now ready to apply these skills in a full-time role.",
+     "ar": {
+      "q": "لماذا توجد فجوة زمنية في سيرتك؟",
+      "a": "استثمرت تلك الفترة في الدراسة للشهادات وتحسين لغتي الإنجليزية، وأنا الآن مستعد لتطبيق هذه المهارات في وظيفة بدوام كامل."
+     }
+    }
+   ],
+   "sources": [
+    {
+     "title": "British Council LearnEnglish — Writing a good CV",
+     "url": "https://learnenglish.britishcouncil.org/free-resources/business/business/magazine/writing-good-cv"
+    },
+    {
+     "title": "British Council LearnEnglish — Writing B2: CV",
+     "url": "https://learnenglish.britishcouncil.org/free-resources/writing/b2/cv"
+    }
+   ]
+  },
+  {
+   "id": "it-20261205",
+   "date": "2026-12-05",
+   "track": "it",
+   "level": "أساسي-متوسط",
+   "topic": "Windows Server وActive Directory",
+   "title": "Active Directory للمبتدئ: الغابة والمجال وOU، والمجموعات، وGroup Policy، وأدوار FSMO",
+   "summary": "مطلوبة في 2 من الوظائف التقنية الأخيرة (محلل SOC وأخصائي أمن وبنية تحتية): كيف تُدار الحسابات والأجهزة في شبكة الشركة.",
+   "simple": "تخيّل Active Directory كدليل الموظفين وبطاقات الدخول في وزارة بمسقط: كل موظف له بطاقة واحدة (حساب)، والبطاقات مقسمة حسب الدوائر (OU)، ولكل دائرة لوائح تُطبّق على الجميع تلقائيًا (Group Policy). وخادم المجال (Domain Controller) هو مكتب الأمن الذي يتحقق من البطاقة عند كل دخول.",
+   "body": "١) ما هو AD DS؟ خدمة من Windows Server تخزن معلومات الكائنات في الشبكة (المستخدمون والأجهزة والمجموعات) وتتيحها للمستخدمين والمسؤولين، وتتحقق من هوية من يسجل الدخول. الخادم الذي يستضيفها اسمه Domain Controller (DC).\n\n٢) البنية من الأكبر إلى الأصغر:\n• Forest (الغابة): الحد الأمني الأعلى، تضم مجالًا أو أكثر.\n• Domain (المجال): مثل company.local، له مستخدموه وسياساته.\n• OU (وحدة تنظيمية): مجلد داخل المجال لترتيب الكائنات حسب القسم أو الفرع، وتُربط به السياسات وتُفوَّض صلاحياته.\n\n٣) المجموعات:\n• Security: لمنح الصلاحيات. Distribution: للبريد فقط.\n• النطاقات: Domain Local وGlobal وUniversal. ممارسة شائعة (AGDLP): ضع الحسابات في مجموعة Global، وضعها في Domain Local، وامنح الصلاحية لمجموعة Domain Local.\n\n٤) Group Policy (GPO): إعدادات تُطبّق تلقائيًا على المستخدمين والأجهزة (كلمة المرور، قفل الشاشة، تثبيت برامج). ترتيب التطبيق LSDOU: Local ثم Site ثم Domain ثم OU، والأخير يغلب عند التعارض. أوامر مفيدة: gpupdate /force لتحديث السياسات، وgpresult /r لمعرفة المطبّق فعلًا.\n\n٥) أدوار FSMO الخمسة:\n• على مستوى الغابة: Schema Master وDomain Naming Master.\n• على مستوى كل مجال: RID Master وPDC Emulator وInfrastructure Master.\nلمعرفة أماكنها: netdom query fsmo.\n\n٦) ما يعتمد عليه AD:\n• DNS: الأجهزة تجد خوادم المجال عبر سجلات SRV، لذا أغلب مشاكل الانضمام للمجال سببها DNS خاطئ.\n• Kerberos: بروتوكول المصادقة الافتراضي، وهو حساس لفرق الوقت بين الأجهزة (الحد الافتراضي 5 دقائق).\n\n٧) أدوات يومية لمسؤول الدعم:\n• Active Directory Users and Computers (dsa.msc) وGroup Policy Management (gpmc.msc).\n• PowerShell: Get-ADUser وUnlock-ADAccount وSet-ADAccountPassword.\nأكثر طلب يومي في الدعم: فك قفل حساب وإعادة تعيين كلمة المرور — تأكد دائمًا من هوية الطالب أولًا.",
+   "quiz": [
+    {
+     "q": "ما ترتيب تطبيق سياسات Group Policy؟",
+     "o": [
+      "OU ثم Domain ثم Site ثم Local",
+      "Local ثم Site ثم Domain ثم OU",
+      "Domain ثم OU ثم Local ثم Site",
+      "Site ثم Local ثم OU ثم Domain"
+     ],
+     "a": 1,
+     "x": "الترتيب LSDOU، والسياسة المطبقة أخيرًا (OU) تغلب عند التعارض.",
+     "en": {
+      "q": "In what order is Group Policy applied?",
+      "o": [
+       "OU, then Domain, then Site, then Local",
+       "Local, then Site, then Domain, then OU",
+       "Domain, then OU, then Local, then Site",
+       "Site, then Local, then OU, then Domain"
+      ],
+      "x": "The order is LSDOU; the policy applied last (OU) wins in a conflict."
+     }
+    },
+    {
+     "q": "أي من أدوار FSMO يعمل على مستوى الغابة كلها؟",
+     "o": [
+      "RID Master",
+      "PDC Emulator",
+      "Schema Master",
+      "Infrastructure Master"
+     ],
+     "a": 2,
+     "x": "Schema Master وDomain Naming Master على مستوى الغابة، والثلاثة الأخرى على مستوى كل مجال.",
+     "en": {
+      "q": "Which FSMO role is forest-wide?",
+      "o": [
+       "RID Master",
+       "PDC Emulator",
+       "Schema Master",
+       "Infrastructure Master"
+      ],
+      "x": "Schema Master and Domain Naming Master are forest-wide; the other three are per domain."
+     }
+    },
+    {
+     "q": "جهاز لا يستطيع الانضمام إلى المجال ويظهر خطأ أنه لا يجد Domain Controller. ما أول ما تفحصه؟",
+     "o": [
+      "إعدادات DNS في الجهاز",
+      "دقة الشاشة",
+      "إصدار Microsoft Office",
+      "سرعة المعالج"
+     ],
+     "a": 0,
+     "x": "الأجهزة تجد خوادم المجال عبر سجلات SRV في DNS، فإن كان الجهاز يشير إلى DNS خاطئ فلن يجدها.",
+     "en": {
+      "q": "A computer cannot join the domain and says it cannot find a domain controller. What do you check first?",
+      "o": [
+       "The computer's DNS settings",
+       "The screen resolution",
+       "The Microsoft Office version",
+       "The CPU speed"
+      ],
+      "x": "Computers locate domain controllers through DNS SRV records, so a wrong DNS server means they cannot find one."
+     }
+    }
+   ],
+   "interview": [
+    {
+     "q": "ما الفرق بين OU والمجموعة (Group)؟",
+     "a": "OU حاوية لتنظيم الكائنات وربط سياسات GPO وتفويض الإدارة، أما المجموعة فتجمع الحسابات لمنحها صلاحيات أو بريدًا. الحساب يكون في OU واحدة فقط لكنه قد ينتمي لعدة مجموعات.",
+     "en": {
+      "q": "What is the difference between an OU and a group?",
+      "a": "An OU is a container for organising objects, linking GPOs and delegating administration, while a group collects accounts to grant permissions or email. An account sits in only one OU but can belong to many groups."
+     }
+    },
+    {
+     "q": "اتصل موظف يقول إن حسابه مقفل. ماذا تفعل؟",
+     "a": "أتحقق من هويته حسب إجراء الشركة، ثم أفك القفل من ADUC أو بأمر Unlock-ADAccount، وأعيد تعيين كلمة المرور إن لزم مع إجباره على تغييرها. وإن تكرر القفل أبحث عن السبب، مثل كلمة مرور قديمة محفوظة في الهاتف أو محاولات دخول مريبة.",
+     "en": {
+      "q": "An employee calls saying their account is locked. What do you do?",
+      "a": "I verify their identity according to company procedure, unlock the account in ADUC or with Unlock-ADAccount, and reset the password if needed, forcing a change at next logon. If lockouts repeat, I look for the cause, such as an old password saved on a phone or suspicious login attempts."
+     }
+    },
+    {
+     "q": "لماذا يعتبر فرق الوقت بين الأجهزة مشكلة في AD؟",
+     "a": "لأن Kerberos يعتمد على الطوابع الزمنية، وإذا تجاوز الفرق الحد المسموح (5 دقائق افتراضيًا) تفشل المصادقة. لذلك تتزامن الأجهزة مع خوادم المجال، ويتزامن PDC Emulator مع مصدر وقت موثوق.",
+     "en": {
+      "q": "Why is a time difference between computers a problem in AD?",
+      "a": "Kerberos relies on timestamps, so if the difference exceeds the allowed limit (5 minutes by default) authentication fails. That is why computers sync with domain controllers and the PDC Emulator syncs with a reliable time source."
+     }
+    }
+   ],
+   "sources": [
+    {
+     "title": "Microsoft Learn — Introduction to AD DS",
+     "url": "https://learn.microsoft.com/training/modules/introduction-to-ad-ds/"
+    },
+    {
+     "title": "Microsoft Learn — Understand FSMO roles in Active Directory",
+     "url": "https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/manage/understand-fsmo-roles"
+    }
+   ]
   }
  ],
  "resources": [
@@ -3362,6 +3586,11 @@
    "date": "2026-12-04",
    "text": "لا تجعل الرفض أو الصمت يوقفك؛ كل طلب لا يصل إلى رد هو تدريب على الطلب التالي. المبادر يتابع، والمنتظر ينسى.",
    "action": "راجع آخر ثلاثة طلبات قدّمتها، واختر أقدمها وأرسل رسالة متابعة قصيرة من سطرين تذكّر فيها بطلبك وتؤكد اهتمامك"
+  },
+  {
+   "date": "2026-12-05",
+   "text": "يوم السبت ليس عطلة للبحث عن عمل؛ ساعة واحدة صباحًا قبل زحمة الأسبوع تجعلك أول المتقدمين حين تفتح الشركات بريدها الأحد.",
+   "action": "اختر نقطة واحدة في سيرتك تبدأ بـ Responsible for وأعد كتابتها بفعل إنجاز ورقم، ثم احفظ السيرة بنسخة جديدة اليوم"
   }
  ]
 }
