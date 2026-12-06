@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-05T02:56:22Z",
+ "updatedAt": "2026-12-06T02:56:30Z",
  "lessons": [
   {
    "id": "it-001",
@@ -3504,6 +3504,226 @@
      "url": "https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/manage/understand-fsmo-roles"
     }
    ]
+  },
+  {
+   "id": "en-20261206",
+   "date": "2026-12-06",
+   "track": "en",
+   "level": "B1-B2",
+   "topic": "Comparing options",
+   "title": "المقارنة بالإنجليزية في المبيعات والتقنية: faster than / the most reliable / not as … as",
+   "summary": "كيف تقارن بين حلّين أو عرضين أمام العميل أو المدير بصيغ المقارنة والتفضيل الصحيحة.",
+   "simple": "حين تعرض على عميل في مسقط حلّين، أنت تقارن: هذا أرخص، وذاك أسرع، وهذا الأكثر أمانًا. في الإنجليزية نضيف ‎-er‎ أو more للمقارنة بين شيئين، و‎-est‎ أو the most للأفضل بين ثلاثة أو أكثر. مثال: Plan B is cheaper than Plan A, but Plan C is the most secure.",
+   "body": "١) الصفة القصيرة (مقطع واحد): أضف ‎-er‎ / ‎-est‎\n• fast → faster → the fastest\n• cheap → cheaper → the cheapest\n• big → bigger → the biggest (نضاعف الحرف الأخير بعد حرف علة قصير)\n\n٢) الصفة المنتهية بـ y: نحوّلها إلى i\n• easy → easier → the easiest\n• busy → busier → the busiest\n\n٣) الصفة الطويلة: more / the most\n• reliable → more reliable → the most reliable\n• expensive → more expensive → the most expensive\n• secure → more secure → the most secure\n\n٤) الشاذة (احفظها):\n• good → better → the best\n• bad → worse → the worst\n• far → further → the furthest\n\n٥) للمقارنة اللطيفة في البيع: not as … as\n• Our price is not as high as you think.\n• The old server is not as fast as the new one.\n\n٦) لتقوية أو تخفيف المقارنة:\n• much / far / a lot + comparative: This model is much faster.\n• slightly / a bit: The annual plan is slightly cheaper.\n\n٧) جمل جاهزة للمبيعات والدعم:\n• This option is more cost-effective in the long term.\n• It's the most popular package among our B2B clients.\n• The cloud backup is faster to restore than tape.\n• The sooner we start, the sooner you'll see results.\n\n٨) أخطاء شائعة عند المتحدث بالعربية:\n✗ more faster → ✓ faster\n✗ more better → ✓ better\n✗ cheaper from → ✓ cheaper than\n✗ the most fast → ✓ the fastest\n✗ He is more good than me → ✓ He is better than me.\n\nنصيحة: عند المقارنة أمام العميل اذكر الفائدة لا الصفة فقط: «It's faster, so your team waits less».",
+   "quiz": [
+    {
+     "q": "Choose the correct sentence:",
+     "o": [
+      "The new laptop is more faster than the old one.",
+      "The new laptop is faster than the old one.",
+      "The new laptop is faster from the old one.",
+      "The new laptop is the most fast than the old one."
+     ],
+     "a": 1,
+     "x": "Short adjectives take -er + than; never use 'more' with -er, and use 'than', not 'from'.",
+     "ar": {
+      "q": "اختر الجملة الصحيحة:",
+      "o": [
+       "The new laptop is more faster than the old one.",
+       "The new laptop is faster than the old one.",
+       "The new laptop is faster from the old one.",
+       "The new laptop is the most fast than the old one."
+      ],
+      "x": "الصفة القصيرة تأخذ ‎-er‎ مع than، ولا نجمع more مع ‎-er‎، ونستخدم than لا from."
+     }
+    },
+    {
+     "q": "Of our three packages, the Gold package is ___ .",
+     "o": [
+      "more reliable",
+      "the most reliable",
+      "reliabler",
+      "the more reliable than"
+     ],
+     "a": 1,
+     "x": "For the top one among three or more, use 'the most' with long adjectives.",
+     "ar": {
+      "q": "من بين باقاتنا الثلاث، الباقة الذهبية هي ___ .",
+      "o": [
+       "more reliable",
+       "the most reliable",
+       "reliabler",
+       "the more reliable than"
+      ],
+      "x": "للأفضل بين ثلاثة أو أكثر نستخدم the most مع الصفة الطويلة."
+     }
+    },
+    {
+     "q": "Which sentence means 'the competitor's price is higher than ours'?",
+     "o": [
+      "Our price is not as high as the competitor's.",
+      "Our price is as high as the competitor's.",
+      "Our price is higher than the competitor's.",
+      "Our price is the highest."
+     ],
+     "a": 0,
+     "x": "'Not as high as' means lower, so the competitor's price is higher.",
+     "ar": {
+      "q": "أي جملة تعني «سعر المنافس أعلى من سعرنا»؟",
+      "o": [
+       "Our price is not as high as the competitor's.",
+       "Our price is as high as the competitor's.",
+       "Our price is higher than the competitor's.",
+       "Our price is the highest."
+      ],
+      "x": "«not as high as» تعني أقل، إذن سعر المنافس هو الأعلى."
+     }
+    }
+   ],
+   "interview": [
+    {
+     "q": "Why should we choose you over the other candidates?",
+     "a": "I can't speak for the others, but I bring a stronger mix of IT knowledge and sales experience than most applicants. I understand the technology, so I can explain it more clearly to clients and close deals faster.",
+     "ar": {
+      "q": "لماذا نختارك بدل المرشحين الآخرين؟",
+      "a": "لا أستطيع الحديث عن غيري، لكنني أجمع بين معرفة تقنية وخبرة مبيعات أقوى من أغلب المتقدمين. أفهم التقنية، فأشرحها للعملاء بوضوح أكبر وأغلق الصفقات أسرع."
+     }
+    },
+    {
+     "q": "A client says your product is more expensive than a competitor's. How do you respond?",
+     "a": "I agree the upfront price is slightly higher, then I show that it is more cost-effective over three years because of lower maintenance and faster support. I compare total cost, not just the price tag.",
+     "ar": {
+      "q": "يقول عميل إن منتجك أغلى من منتج المنافس. كيف ترد؟",
+      "a": "أوافق أن السعر المبدئي أعلى قليلًا، ثم أوضح أنه أوفر على مدى ثلاث سنوات بسبب صيانة أقل ودعم أسرع. أقارن الكلفة الإجمالية لا السعر وحده."
+     }
+    },
+    {
+     "q": "What was the most difficult project you worked on?",
+     "a": "The most difficult one was migrating 200 users to a new email system in two weeks. It was harder than expected because of old data, but we finished on time by splitting users into smaller groups.",
+     "ar": {
+      "q": "ما أصعب مشروع عملت عليه؟",
+      "a": "أصعبها كان نقل 200 مستخدم إلى نظام بريد جديد خلال أسبوعين. كان أصعب من المتوقع بسبب البيانات القديمة، لكننا أنهيناه في موعده بتقسيم المستخدمين إلى مجموعات أصغر."
+     }
+    }
+   ],
+   "sources": [
+    {
+     "title": "Comparative and superlative adjectives — British Council LearnEnglish",
+     "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/comparative-superlative-adjectives"
+    }
+   ]
+  },
+  {
+   "id": "it-20261206",
+   "date": "2026-12-06",
+   "track": "it",
+   "level": "أساسي-متوسط",
+   "topic": "إدارة مخاطر تقنية المعلومات",
+   "title": "إدارة مخاطر تقنية المعلومات: عملية ISO 31000 وسجل المخاطر وخيارات المعالجة الأربعة",
+   "summary": "مطلوبة في وظيفتين من وظائف هذا الأسبوع (استشاري GRC ورئيس أمن المعلومات): كيف تحدد المخاطر وتقيّمها وتعالجها وتوثقها.",
+   "simple": "إدارة المخاطر تشبه ما يفعله مدير محطة وقود في صحار: يسأل ماذا قد يحدث (حريق، انقطاع كهرباء)، وما احتماله، وما ضرره، ثم يقرر: يركّب طفايات (تقليل)، أو يشتري تأمينًا (نقل)، أو يوقف نشاطًا خطرًا (تجنّب)، أو يقبل خطرًا صغيرًا. وفي التقنية نفعل الشيء نفسه مع تعطل الخوادم وتسرب البيانات والهجمات.",
+   "body": "١) ما هو الخطر؟ يعرّف ISO 31000 الخطر بأنه «أثر عدم اليقين على الأهداف». في التقنية نعبّر عنه عادة: تهديد يستغل ثغرة في أصل فيسبب أثرًا.\nمثال: مهاجم (تهديد) يستغل كلمة مرور ضعيفة (ثغرة) في بريد المدير (أصل) فيسرّب عقود العملاء (أثر).\n\n٢) عملية إدارة المخاطر في ISO 31000:2018:\n• التواصل والتشاور مع أصحاب المصلحة طوال العملية.\n• تحديد النطاق والسياق والمعايير (ما مستوى الخطر المقبول؟).\n• تقييم المخاطر، ويتكون من ثلاث خطوات: التحديد (Identification) ثم التحليل (Analysis) ثم التقييم/المقارنة بالمعايير (Evaluation).\n• معالجة المخاطر (Treatment).\n• المراقبة والمراجعة.\n• التسجيل والإبلاغ.\n\n٣) التحليل البسيط: الاحتمال × الأثر\nكثير من الجهات تستخدم مصفوفة 5×5: الاحتمال من 1 إلى 5 والأثر من 1 إلى 5، فالدرجة من 1 إلى 25. مثال: انقطاع خادم بلا نسخة احتياطية: احتمال 3 × أثر 5 = 15 (مرتفع). هذه طريقة شائعة وليست إلزامية في المعيار.\n\n٤) خيارات المعالجة الأربعة الشائعة في أمن المعلومات:\n• تقليل/تعديل (Mitigate/Modify): إضافة ضابط مثل المصادقة متعددة العوامل.\n• نقل/مشاركة (Transfer/Share): تأمين سيبراني أو التعاقد مع مزود خدمة.\n• تجنّب (Avoid): إيقاف النشاط المسبب، مثل منع وحدات USB.\n• قبول/احتفاظ (Accept/Retain): بقرار موثق من مالك الخطر لأن الخطر ضمن الحد المقبول.\n\n٥) سجل المخاطر (Risk Register): جدول يضم لكل خطر: الوصف، والأصل، والمالك، والاحتمال، والأثر، والدرجة، والضوابط الحالية، وقرار المعالجة، والموعد، والخطر المتبقي (Residual Risk) بعد المعالجة.\n\n٦) مصطلحات تُسأل في المقابلات:\n• Inherent risk: الخطر قبل الضوابط. Residual risk: بعدها.\n• Risk appetite: مقدار الخطر الذي تقبله الإدارة لتحقيق أهدافها.\n• Risk owner: الشخص المسؤول والمخوّل باتخاذ القرار بشأن الخطر.\n\n٧) العلاقة بالمعايير الأخرى: ISO/IEC 27001 يطلب عملية لتقييم مخاطر أمن المعلومات ومعالجتها، وISO/IEC 27005 يقدم إرشادات تفصيلية لها، وISO 31000 هو الإطار العام لكل أنواع المخاطر.",
+   "quiz": [
+    {
+     "q": "ما الخطوات الثلاث لتقييم المخاطر (Risk assessment) في ISO 31000 بالترتيب؟",
+     "o": [
+      "المعالجة ثم المراقبة ثم الإبلاغ",
+      "التحديد ثم التحليل ثم التقييم",
+      "التحليل ثم التحديد ثم المعالجة",
+      "التدقيق ثم الامتثال ثم الحوكمة"
+     ],
+     "a": 1,
+     "x": "تقييم المخاطر = Identification ثم Analysis ثم Evaluation، وبعده تأتي المعالجة.",
+     "en": {
+      "q": "In ISO 31000, what are the three steps of risk assessment, in order?",
+      "o": [
+       "Treatment, then monitoring, then reporting",
+       "Identification, then analysis, then evaluation",
+       "Analysis, then identification, then treatment",
+       "Audit, then compliance, then governance"
+      ],
+      "x": "Risk assessment = identification, analysis and evaluation; treatment comes after it."
+     }
+    },
+    {
+     "q": "اشترت الشركة وثيقة تأمين سيبراني لتغطية خسائر هجمات الفدية. ما خيار المعالجة هذا؟",
+     "o": [
+      "تجنّب الخطر",
+      "قبول الخطر",
+      "نقل/مشاركة الخطر",
+      "تقليل الخطر"
+     ],
+     "a": 2,
+     "x": "التأمين ينقل جزءًا من الأثر المالي إلى طرف آخر، فهو نقل أو مشاركة للخطر.",
+     "en": {
+      "q": "The company buys cyber insurance to cover ransomware losses. Which treatment option is this?",
+      "o": [
+       "Avoiding the risk",
+       "Accepting the risk",
+       "Transferring/sharing the risk",
+       "Mitigating the risk"
+      ],
+      "x": "Insurance shifts part of the financial impact to another party, so it is risk transfer/sharing."
+     }
+    },
+    {
+     "q": "ما المقصود بالخطر المتبقي (Residual risk)؟",
+     "o": [
+      "الخطر قبل تطبيق أي ضوابط",
+      "الخطر الذي يبقى بعد تطبيق الضوابط والمعالجة",
+      "خطر لم يُحدَّد بعد",
+      "خطر يخص جهة خارجية فقط"
+     ],
+     "a": 1,
+     "x": "Inherent risk قبل الضوابط، وResidual risk ما يتبقى بعدها ويجب أن يكون ضمن الحد المقبول.",
+     "en": {
+      "q": "What is residual risk?",
+      "o": [
+       "The risk before any controls are applied",
+       "The risk that remains after controls and treatment",
+       "A risk that has not been identified yet",
+       "A risk that only affects a third party"
+      ],
+      "x": "Inherent risk is before controls; residual risk is what remains after them and should be within the acceptable level."
+     }
+    }
+   ],
+   "interview": [
+    {
+     "q": "اشرح لي كيف تقيّم خطرًا تقنيًا.",
+     "a": "أحدد الأصل والتهديد والثغرة، ثم أقدّر الاحتمال والأثر على مقياس متفق عليه مثل 1–5، وأقارن الدرجة بمعايير قبول المخاطر في الجهة. بعدها أقترح المعالجة وأحدد المالك والموعد وأسجل كل ذلك في سجل المخاطر.",
+     "en": {
+      "q": "Explain how you assess an IT risk.",
+      "a": "I identify the asset, threat and vulnerability, then estimate likelihood and impact on an agreed scale such as 1–5 and compare the score with the organisation's risk criteria. Then I propose a treatment, assign an owner and a due date, and record everything in the risk register."
+     }
+    },
+    {
+     "q": "ما الفرق بين قبول الخطر وتجاهله؟",
+     "a": "القبول قرار واعٍ وموثق يتخذه مالك الخطر لأن الخطر ضمن الحد المقبول أو لأن كلفة المعالجة أعلى من الفائدة، ويُراجع دوريًا. أما التجاهل فعدم اتخاذ قرار أصلًا، وهو ضعف في الحوكمة.",
+     "en": {
+      "q": "What is the difference between accepting a risk and ignoring it?",
+      "a": "Acceptance is a conscious, documented decision by the risk owner because the risk is within appetite or treatment costs more than it saves, and it is reviewed regularly. Ignoring means no decision was made at all, which is a governance weakness."
+     }
+    },
+    {
+     "q": "ما الذي يجب أن يحتويه سجل المخاطر؟",
+     "a": "لكل خطر: وصفه والأصل المتأثر والمالك والاحتمال والأثر والدرجة والضوابط الحالية وقرار المعالجة والموعد والخطر المتبقي. والأهم أن يُحدَّث ويُعرض على الإدارة بانتظام لا أن يُكتب مرة واحدة.",
+     "en": {
+      "q": "What should a risk register contain?",
+      "a": "For each risk: a description, the affected asset, the owner, likelihood, impact, score, existing controls, the treatment decision, the due date and the residual risk. Most importantly it must be updated and reported to management regularly, not written once."
+     }
+    }
+   ],
+   "sources": [
+    {
+     "title": "ISO 31000 — Risk management (ISO)",
+     "url": "https://www.iso.org/iso-31000-risk-management.html"
+    },
+    {
+     "title": "ISO 31000:2018 Risk management — Guidelines",
+     "url": "https://www.iso.org/standard/65694.html"
+    }
+   ]
   }
  ],
  "resources": [
@@ -3591,6 +3811,11 @@
    "date": "2026-12-05",
    "text": "يوم السبت ليس عطلة للبحث عن عمل؛ ساعة واحدة صباحًا قبل زحمة الأسبوع تجعلك أول المتقدمين حين تفتح الشركات بريدها الأحد.",
    "action": "اختر نقطة واحدة في سيرتك تبدأ بـ Responsible for وأعد كتابتها بفعل إنجاز ورقم، ثم احفظ السيرة بنسخة جديدة اليوم"
+  },
+  {
+   "date": "2026-12-06",
+   "text": "لا تنتظر الإعلان لتتواصل؛ الشركات التي نشرت وظائف هذا الأسبوع غالبًا ستحتاج غيرها قريبًا، ورسالة قصيرة الآن تجعل اسمك معروفًا قبل أن يُنشر الإعلان القادم.",
+   "action": "اختر شركة واحدة من وظائف هذا الأسبوع وأرسل لها اليوم سيرتك مع رسالة من ثلاثة أسطر تذكر فيها مهارة واحدة تحتاجها"
   }
  ]
 }
