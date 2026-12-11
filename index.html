@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="app-version" content="3.8">
-<script>window.MASARI_VERSION="3.8";window.MASARI_BUILD="29 نوفمبر 2026";</script>
+<script>window.MASARI_VERSION="3.8.1";window.MASARI_BUILD="11 ديسمبر 2026";</script>
 <meta name="viewport" content="width=device-width,initial-scale=1,minimum-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
 <meta name="format-detection" content="telephone=no">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -46,7 +46,11 @@ let S={};            // { collection: { id: data } }
 let meta={};         // { lastBackup, lastJobsImport }
 const colL={},docL={};
 let saveTimer=null;
-function persist(){clearTimeout(saveTimer);saveTimer=setTimeout(()=>{kvPut(STORE_KV,"data",S).catch(()=>toast("تعذّر الحفظ في ذاكرة الجهاز"))},150)}
+function flushSave(){if(saveTimer==null)return;clearTimeout(saveTimer);saveTimer=null;kvPut(STORE_KV,"data",S).catch(()=>toast("تعذّر الحفظ في ذاكرة الجهاز"))}
+function persist(){clearTimeout(saveTimer);saveTimer=setTimeout(flushSave,150)}
+/* احفظ فورًا عند إغلاق التطبيق أو الانتقال لتطبيق آخر، حتى لا يضيع آخر تعديل */
+window.addEventListener("pagehide",flushSave);
+document.addEventListener("visibilitychange",()=>{if(document.visibilityState==="hidden")flushSave()});
 const saveMeta=()=>kvPut(STORE_KV,"meta",meta).catch(()=>{});
 const loaded=(async()=>{
   try{S=(await kvGet(STORE_KV,"data"))||{};Object.assign(meta,(await kvGet(STORE_KV,"meta"))||{})}
@@ -59,6 +63,7 @@ function emit(c,id){(colL[c]||new Set()).forEach(fn=>{try{fn(snapCol(c))}catch(e
 function emitAll(){Object.keys(colL).forEach(c=>colL[c].forEach(fn=>fn(snapCol(c))));Object.keys(docL).forEach(k=>{const i=k.lastIndexOf("/");docL[k].forEach(fn=>fn(snapDoc(k.slice(0,i),k.slice(i+1))))})}
 function write(c,id,d){(S[c]=S[c]||{})[id]=clone(d);persist();emit(c,id)}
 function remove(c,id){if(S[c])delete S[c][id];persist();emit(c,id)}
+function update(c,id,d){const cur=S[c]&&S[c][id];if(cur)write(c,id,Object.assign(clone(cur),clone(d)))}
 function docRef(c,id){return {id,
   get:async()=>snapDoc(c,id),
   set:async d=>write(c,id,d),
@@ -164,7 +169,7 @@ const unb64=(s,type)=>{const bin=atob(s),u=new Uint8Array(bin.length);for(let i=
 async function buildBackup(){
   const keys=await kvKeys(STORE_AS),list=[];
   for(const id of keys){const r=await kvGet(STORE_AS,id);if(r&&r.blob)list.push({id,name:r.name,type:r.type,at:r.at,b64:await b64(r.blob)})}
-  return {app:"masari",version:1,exportedAt:new Date().toISOString(),data:S,assets:list};
+  return {app:"masari",version:1,exportedAt:new Date().toISOString(),data:S,assets:list,seen:{jobs:meta.seen||[],lessons:meta.seenLessons||[]}};
 }
 async function saveFile(name,text){
   const file=new File([text],name,{type:"application/json"});
@@ -174,7 +179,10 @@ async function saveFile(name,text){
 }
 async function restore(obj){
   if(!obj||obj.app!=="masari"||typeof obj.data!=="object")throw new Error("bad");
+  clearTimeout(saveTimer);saveTimer=null;
   S=clone(obj.data)||{};await kvPut(STORE_KV,"data",S);
+  /* حتى لا تعود الوظائف التي حذفتها على الجهاز الآخر */
+  if(obj.seen){meta.seen=[...new Set([...(meta.seen||[]),...(obj.seen.jobs||[])])].slice(-3000);meta.seenLessons=[...new Set([...(meta.seenLessons||[]),...(obj.seen.lessons||[])])].slice(-3000);await saveMeta()}
   await kvClear(STORE_AS);for(const a of obj.assets||[]){try{await kvPut(STORE_AS,a.id,{blob:unb64(a.b64,a.type),name:a.name,type:a.type,size:0,at:a.at})}catch(e){}}
   emitAll();
 }
@@ -258,7 +266,7 @@ function dataMenu(){
   });
 }
 window.MasariLocal={S:()=>S,meta,saveMeta:()=>{saveMeta()},write,remove,
-  update:(c,id,d)=>{const cur=S[c]&&S[c][id];if(cur)write(c,id,Object.assign(clone(cur),clone(d)))},
+  update,
   getAsset:id=>kvGet(STORE_AS,id),importJobs,importLessons,setResources,setTips,sample,modal,toast,genId,todayISO,loaded};
 document.addEventListener("DOMContentLoaded",()=>{
   const b=document.getElementById("dataBtn");if(b)b.addEventListener("click",dataMenu);
