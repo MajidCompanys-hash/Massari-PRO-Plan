@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-06T02:56:30Z",
+ "updatedAt": "2026-12-11T02:58:56Z",
  "lessons": [
   {
    "id": "it-001",
@@ -3724,6 +3724,230 @@
      "url": "https://www.iso.org/standard/65694.html"
     }
    ]
+  },
+  {
+   "id": "en-20261211",
+   "date": "2026-12-11",
+   "track": "en",
+   "level": "B1-B2",
+   "topic": "Obligation and advice",
+   "title": "الإلزام والنصيحة بالإنجليزية في العمل: must / have to / need to / should و mustn't مقابل don't have to",
+   "summary": "كيف تعبّر عن «يجب» و«لا يجب» و«ليس ضروريًا» و«يُنصح» بدقة في الرسائل والعروض ومتطلبات المناقصات.",
+   "simple": "في العربية نقول «يجب» و«لا داعي» و«الأفضل أن». في الإنجليزية لكل معنى كلمة: must وneed to لما هو ضروري، وmustn't لما هو ممنوع، وdon't have to لما ليس ضروريًا، وshould للنصيحة. مثال من شركة في مسقط: Visitors must wear a badge, but they don't have to book a meeting room.",
+   "body": "١) الضرورة: must / have to / need to\n• You must change your password every 90 days.\n• We have to submit the offer before Thursday. (التزام من جهة خارجية: قانون أو عميل أو موعد مناقصة)\n• I need to check the stock before I confirm.\nقاعدة عملية: have to شائعة حين يأتي الإلزام من قاعدة أو جهة خارجية، وmust حين تعطي أنت أمرًا قويًا أو تكتب قاعدة رسمية.\n\n٢) الممنوع: mustn't\n• You mustn't share your password with anyone.\n• Staff mustn't install unlicensed software.\n\n٣) غير الضروري: don't have to / needn't\n• You don't have to come to the office on Saturday. (لك أن تأتي، لكنه ليس واجبًا)\n• You needn't print the report; send it by email.\nانتبه: mustn't ≠ don't have to. الأولى «ممنوع»، والثانية «لا يلزم».\n\n٤) النصيحة: should / shouldn't / ought to\n• You should follow up with the client next week.\n• We shouldn't promise a delivery date before checking with the supplier.\n\n٥) في الماضي: had to\n• I had to restart the server twice yesterday.\n✗ I must restart it yesterday → ✓ I had to restart it yesterday.\n\n٦) في وثائق المناقصات والعقود (RFP):\n• shall وmust تدلان على شرط إلزامي: The bidder shall provide three client references.\n• should أو preferred تدل على ميزة مرغوبة غير إلزامية: The solution should support Arabic.\nاقرأ هذه الكلمات بعناية؛ تجاهل شرط must قد يُخرج عرضك من التقييم.\n\n٧) أخطاء شائعة عند المتحدث بالعربية:\n✗ You must to send it → ✓ You must send it.\n✗ He have to come → ✓ He has to come.\n✗ You mustn't come tomorrow (وأنت تقصد: لا يلزمك) → ✓ You don't have to come tomorrow.\n✗ Do I must sign? → ✓ Do I have to sign?\n\nنصيحة: مع العملاء خفّف الإلزام بعبارات مهذبة: «We'll need your approval by Monday» بدل «You must approve by Monday».",
+   "quiz": [
+    {
+     "q": "Choose the correct sentence:",
+     "o": [
+      "You must to send the invoice today.",
+      "You must send the invoice today.",
+      "You must sending the invoice today.",
+      "You musts send the invoice today."
+     ],
+     "a": 1,
+     "x": "After must we use the base verb without 'to'.",
+     "ar": {
+      "q": "اختر الجملة الصحيحة:",
+      "o": [
+       "You must to send the invoice today.",
+       "You must send the invoice today.",
+       "You must sending the invoice today.",
+       "You musts send the invoice today."
+      ],
+      "x": "بعد must يأتي الفعل في صيغته الأساسية بدون to."
+     }
+    },
+    {
+     "q": "The meeting is optional. Which sentence says this?",
+     "o": [
+      "You mustn't attend the meeting.",
+      "You don't have to attend the meeting.",
+      "You must attend the meeting.",
+      "You had to attend the meeting."
+     ],
+     "a": 1,
+     "x": "'Don't have to' means it is not necessary; 'mustn't' means it is not allowed.",
+     "ar": {
+      "q": "الاجتماع اختياري. أي جملة تعبّر عن ذلك؟",
+      "o": [
+       "You mustn't attend the meeting.",
+       "You don't have to attend the meeting.",
+       "You must attend the meeting.",
+       "You had to attend the meeting."
+      ],
+      "x": "don't have to تعني «ليس ضروريًا»، أما mustn't فتعني «ممنوع»."
+     }
+    },
+    {
+     "q": "In an RFP, 'The solution should support Arabic' usually means Arabic support is ___ .",
+     "o": [
+      "forbidden",
+      "a mandatory requirement",
+      "desirable but not mandatory",
+      "required only in the past"
+     ],
+     "a": 2,
+     "x": "In requirement documents, 'shall/must' mark mandatory items, while 'should' marks a recommended or preferred feature.",
+     "ar": {
+      "q": "في كراسة مناقصة، عبارة «The solution should support Arabic» تعني عادة أن دعم العربية ___ .",
+      "o": [
+       "ممنوع",
+       "شرط إلزامي",
+       "مرغوب لكنه غير إلزامي",
+       "كان مطلوبًا في الماضي فقط"
+      ],
+      "x": "في وثائق المتطلبات تدل shall/must على الشروط الإلزامية، وتدل should على ميزة مرغوبة أو مفضّلة."
+     }
+    }
+   ],
+   "interview": [
+    {
+     "q": "What do you do when a client asks for something that is against company policy?",
+     "a": "I explain politely that we can't do it because we have to follow the policy, and I offer the closest alternative. For example: 'We aren't allowed to extend the warranty, but we can offer a maintenance contract.'",
+     "ar": {
+      "q": "ماذا تفعل حين يطلب العميل شيئًا يخالف سياسة الشركة؟",
+      "a": "أوضح بأدب أننا لا نستطيع لأننا ملزمون باتباع السياسة، ثم أقدّم أقرب بديل. مثلًا: «لا يُسمح لنا بتمديد الضمان، لكن يمكننا تقديم عقد صيانة»."
+     }
+    },
+    {
+     "q": "Tell us about a time you had to meet a tight deadline.",
+     "a": "Last year we had to submit a technical offer in three days. I split the tasks, checked every mandatory requirement first, and we submitted one day early.",
+     "ar": {
+      "q": "حدّثنا عن موقف اضطررت فيه للالتزام بموعد ضيق.",
+      "a": "في العام الماضي كان علينا تقديم عرض فني خلال ثلاثة أيام. وزّعت المهام وراجعت كل الشروط الإلزامية أولًا، فقدّمنا العرض قبل الموعد بيوم."
+     }
+    },
+    {
+     "q": "What advice would you give a new colleague in IT support?",
+     "a": "They should document every ticket clearly, and they mustn't share passwords even with managers. They don't have to know everything on day one; they need to know when to escalate.",
+     "ar": {
+      "q": "ما النصيحة التي تقدمها لزميل جديد في الدعم الفني؟",
+      "a": "ينبغي أن يوثّق كل تذكرة بوضوح، ويُمنع عليه مشاركة كلمات المرور حتى مع المديرين. ولا يلزمه أن يعرف كل شيء من اليوم الأول؛ المهم أن يعرف متى يصعّد المشكلة."
+     }
+    }
+   ],
+   "sources": [
+    {
+     "title": "Suggestions and obligations — British Council LearnEnglish",
+     "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/suggestions-obligations"
+    }
+   ]
+  },
+  {
+   "id": "it-20261211",
+   "date": "2026-12-11",
+   "track": "it",
+   "level": "أساسي-متوسط",
+   "topic": "ما قبل البيع والمناقصات (Presales & RFP)",
+   "title": "ما قبل البيع والمناقصات في تقنية المعلومات: RFI وRFP وRFQ، ومصفوفة التقييم، وقرار الدخول أو عدمه",
+   "summary": "المناقصات والعروض الفنية مطلوبة في 3 من الوظائف الأخيرة وإعداد عروض الأسعار في وظيفتين أخريين: كيف تقرأ كراسة المناقصة وتبني عرضًا يفوز.",
+   "simple": "تخيّل جهة حكومية في مسقط تريد نظامًا جديدًا للبريد. أولًا تسأل السوق «من يستطيع؟» (RFI)، ثم ترسل كراسة تشرح ما تريد وتطلب عروضًا كاملة (RFP)، أو تطلب أسعارًا فقط لشيء واضح المواصفات (RFQ). مهندس ما قبل البيع هو من يقرأ الكراسة، ويصمم الحل، ويكتب العرض الفني، ويتأكد أن كل شرط إلزامي مُجاب عنه.",
+   "body": "١) ثلاثة أنواع من الطلبات:\n• RFI (طلب معلومات): استطلاع رسمي للسوق عن قدرات الموردين وتوفرهم قبل تحديد المتطلبات بدقة.\n• RFP (طلب عروض): دعوة رسمية فيها نطاق العمل وتطلب عرضًا كاملًا (فني ومالي).\n• RFQ (طلب أسعار): لطلب الأسعار حين تكون المواصفات واضحة. وفي الواقع قد تُستخدم الأسماء بالتبادل، فاقرأ المحتوى لا الاسم فقط.\n\n٢) كيف يقيّم المشتري العروض؟\nمثال من ورقة منشورة في مكتبة PMI: تُصنَّف المتطلبات إلى «يجب توفره» و«مرغوب» و«إضافي» بأوزان مثل 5 و3 و1، ويُعطى كل مورد درجة لكل متطلب (نعم = 4، جزئيًا = 2، لا = 0)، ثم تُجمع الدرجات مع النظر في التكلفة والتكامل والدعم. هذا مثال وليس معيارًا ثابتًا؛ ابحث دائمًا في الكراسة عن معايير التقييم وأوزانها.\n\n٣) دور مهندس ما قبل البيع (Presales):\n• فهم حاجة العميل وحضور اجتماع الاستفسارات (Bidders conference) وإرسال الأسئلة في موعدها.\n• تصميم الحل وقائمة المكونات والكميات (BoQ).\n• كتابة العرض الفني والرد على كل بند.\n• تقديم عرض توضيحي (Demo) أو تجربة إثبات المفهوم (PoC) عند الطلب.\n• تسليم المشروع بوضوح لفريق التنفيذ بعد الفوز.\n\n٤) قرار الدخول أو عدمه (Bid / No-bid):\nقبل بذل الجهد اسأل: هل يناسب الحل حاجة العميل؟ هل لدينا فريق ووقت للتسليم؟ هل الفرصة مهمة استراتيجيًا؟ هل هي مربحة؟ الانسحاب المبكر من مناقصة لا تناسبك يوفّر وقتًا لفرصة أفضل.\n\n٥) مصفوفة الامتثال (Compliance matrix):\nجدول تنسخ فيه كل بند من الكراسة، وتكتب أمامه: مُلتزم / مُلتزم جزئيًا / غير مُلتزم، مع رقم الصفحة في عرضك. انتبه لكلمات shall وmust فهي شروط إلزامية.\n\n٦) في عُمان:\nتطرح الجهات الخاضعة لقانون المناقصات مناقصاتها عبر نظام التناقص الإلكتروني «إسناد» التابع لمجلس المناقصات، لذا يحتاج فريق المبيعات إلى متابعته وتسجيل الشركة فيه.\n\n٧) أخطاء شائعة:\n• تجاهل شرط إلزامي صغير (شهادة أو خطاب من المصنّع) فيُستبعد العرض كله.\n• نسخ عرض قديم دون تعديله لاحتياج العميل.\n• التقديم في آخر ساعة فتتعطل رفع الملفات.",
+   "quiz": [
+    {
+     "q": "تريد جهة أن تعرف أي الموردين قادرون على تقديم نظام ما قبل أن تحدد متطلباتها بدقة. ماذا ترسل عادة؟",
+     "o": [
+      "RFQ",
+      "RFI",
+      "عقد صيانة",
+      "أمر شراء"
+     ],
+     "a": 1,
+     "x": "طلب المعلومات (RFI) استطلاع رسمي للسوق عن القدرات والتوفر، ويأتي عادة قبل طلب العروض (RFP).",
+     "en": {
+      "q": "An organization wants to know which vendors can deliver a system before it defines its requirements in detail. What does it usually send?",
+      "o": [
+       "RFQ",
+       "RFI",
+       "A maintenance contract",
+       "A purchase order"
+      ],
+      "x": "A Request for Information (RFI) is a formal market inquiry about capability and availability, usually sent before an RFP."
+     }
+    },
+    {
+     "q": "ما الغرض الأساسي من مصفوفة الامتثال (Compliance matrix) في العرض الفني؟",
+     "o": [
+      "حساب هامش الربح",
+      "إثبات الرد على كل بند في الكراسة ومكانه في العرض",
+      "اختيار شعار الشركة",
+      "جدولة اجتماعات الفريق"
+     ],
+     "a": 1,
+     "x": "تربط المصفوفة كل متطلب في الكراسة بحالة الالتزام ومكان الرد في العرض، فتمنع نسيان شرط إلزامي وتسهّل التقييم.",
+     "en": {
+      "q": "What is the main purpose of a compliance matrix in a technical proposal?",
+      "o": [
+       "Calculating the profit margin",
+       "Showing a response to every RFP item and where it is in the proposal",
+       "Choosing the company logo",
+       "Scheduling team meetings"
+      ],
+      "x": "The matrix links each requirement to its compliance status and its location in the proposal, so no mandatory item is missed and evaluation is easier."
+     }
+    },
+    {
+     "q": "أي مما يلي ليس من أسئلة قرار الدخول أو عدمه (Bid/No-bid)؟",
+     "o": [
+      "هل يناسب حلنا حاجة العميل؟",
+      "هل لدينا فريق ووقت للتسليم؟",
+      "ما لون غلاف العرض؟",
+      "هل الفرصة مربحة ومهمة استراتيجيًا؟"
+     ],
+     "a": 2,
+     "x": "قرار الدخول يعتمد على ملاءمة الحل والقدرة على التسليم والأهمية الاستراتيجية والجدوى المالية، لا على الشكل.",
+     "en": {
+      "q": "Which of the following is NOT a bid/no-bid question?",
+      "o": [
+       "Does our solution fit the client's need?",
+       "Do we have the team and time to deliver?",
+       "What colour is the proposal cover?",
+       "Is the opportunity profitable and strategically important?"
+      ],
+      "x": "The bid decision depends on solution fit, delivery capacity, strategic importance and financial value, not on appearance."
+     }
+    }
+   ],
+   "interview": [
+    {
+     "q": "ما الفرق بين RFI وRFP وRFQ؟",
+     "a": "RFI لاستطلاع قدرات الموردين قبل تحديد المتطلبات، وRFP دعوة لعرض كامل فني ومالي بناءً على نطاق عمل، وRFQ لطلب الأسعار حين تكون المواصفات واضحة. وأقرأ دائمًا محتوى الكراسة لأن الأسماء قد تُستخدم بالتبادل.",
+     "en": {
+      "q": "What is the difference between an RFI, an RFP and an RFQ?",
+      "a": "An RFI surveys vendor capabilities before requirements are fixed, an RFP invites a full technical and commercial proposal against a scope of work, and an RFQ asks for prices when specifications are clear. I always read the content, because the names are sometimes used interchangeably."
+     }
+    },
+    {
+     "q": "كيف تتأكد أن عرضك الفني لن يُستبعد لسبب شكلي؟",
+     "a": "أبني مصفوفة امتثال لكل بند، وأضع قائمة بالمستندات الإلزامية مثل الشهادات وخطابات المصنّع، وأراجع العرض مع زميل قبل يوم من الموعد، وأرفع الملفات مبكرًا.",
+     "en": {
+      "q": "How do you make sure your technical proposal is not disqualified on a formality?",
+      "a": "I build a compliance matrix for every item, keep a checklist of mandatory documents such as certificates and manufacturer letters, review the proposal with a colleague a day before the deadline, and upload early."
+     }
+    },
+    {
+     "q": "عميل طلب ميزة لا يدعمها منتجنا، كيف تتصرف في العرض؟",
+     "a": "لا أكتب «مُلتزم» لشيء غير صحيح. أكتب «مُلتزم جزئيًا» وأشرح البديل أو خارطة الطريق أو حلًا من شريك، لأن الوعد الخاطئ يضر بالشركة عند التنفيذ ويفقدنا ثقة العميل.",
+     "en": {
+      "q": "A client asks for a feature our product does not support. How do you handle it in the proposal?",
+      "a": "I never mark it 'compliant' if it is not true. I mark it 'partially compliant' and explain the workaround, the roadmap or a partner solution, because a false promise hurts us during delivery and costs the client's trust."
+     }
+    }
+   ],
+   "sources": [
+    {
+     "title": "Project managing the RFP process for software acquisition — PMI",
+     "url": "https://www.pmi.org/learning/library/rfp-process-software-acquisition-structured-approach-1064"
+    },
+    {
+     "title": "Applying PMI best practices to proposal development projects — PMI",
+     "url": "https://www.pmi.org/learning/library/applying-best-practices-proposal-development-projects-8395"
+    },
+    {
+     "title": "3056 مناقصة طُرحت عبر نظام «إسناد» لمجلس المناقصات — جريدة عمان",
+     "url": "https://www.omandaily.om/article/1158029"
+    }
+   ]
   }
  ],
  "resources": [
@@ -3816,6 +4040,11 @@
    "date": "2026-12-06",
    "text": "لا تنتظر الإعلان لتتواصل؛ الشركات التي نشرت وظائف هذا الأسبوع غالبًا ستحتاج غيرها قريبًا، ورسالة قصيرة الآن تجعل اسمك معروفًا قبل أن يُنشر الإعلان القادم.",
    "action": "اختر شركة واحدة من وظائف هذا الأسبوع وأرسل لها اليوم سيرتك مع رسالة من ثلاثة أسطر تذكر فيها مهارة واحدة تحتاجها"
+  },
+  {
+   "date": "2026-12-11",
+   "text": "التسويف يحب كلمة «لاحقًا». اربط مهمة البحث عن عمل بعادة ثابتة تفعلها كل يوم، مثل قهوة الصباح، فتبدأ تلقائيًا دون انتظار المزاج المناسب.",
+   "action": "مع قهوة اليوم افتح قائمة الوظائف الجديدة، واحفظ وظيفة واحدة تناسبك، واكتب سطرين يربطان خبرتك بأهم شرطين فيها."
   }
  ]
 }
