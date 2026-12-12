@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-11T02:58:56Z",
+ "updatedAt": "2026-12-12T02:59:49Z",
  "lessons": [
   {
    "id": "it-001",
@@ -3948,6 +3948,230 @@
      "url": "https://www.omandaily.om/article/1158029"
     }
    ]
+  },
+  {
+   "id": "en-20261212",
+   "date": "2026-12-12",
+   "track": "en",
+   "level": "B1-B2",
+   "topic": "Indirect and reported questions",
+   "title": "الأسئلة غير المباشرة والمنقولة بالإنجليزية: Could you tell me where the server is? و He asked if…",
+   "summary": "كيف تسأل العميل أو المدير بأدب، وكيف تنقل في تقريرك ما سأله العميل، دون خطأ ترتيب الكلمات الشائع.",
+   "simple": "حين تسأل مباشرة تقول: Where is the invoice? لكن حين تبدأ بعبارة مهذبة مثل Could you tell me… يتحول السؤال إلى جملة عادية: Could you tell me where the invoice is? والأمر نفسه حين تنقل سؤال عميل لمديرك: The client asked when we could deliver. تخيّل أنك تكتب لمديرك في مسقط ملخص مكالمة: لا تقول asked when can we، بل asked when we could.",
+   "body": "١) القاعدة الذهبية: بعد العبارة التمهيدية يصبح ترتيب الكلمات ترتيب جملة خبرية (فاعل + فعل)، ولا نستخدم do/does/did.\n• Where is the server room? → Could you tell me where the server room is?\n• When does the contract start? → Do you know when the contract starts?\n• What did the client say? → Can you tell me what the client said?\n\n٢) أسئلة نعم/لا: نستخدم if أو whether (وif أكثر شيوعًا).\n• Is the system down? → Do you know if the system is down?\n• Did they approve the quote? → I'd like to know whether they approved the quote.\n\n٣) عبارات مهذبة مفيدة في العمل:\n• Could you tell me…? / Do you know…? / I was wondering…\n• Would you mind telling me…? / I'd like to know…\n\n٤) نقل السؤال في التقارير والرسائل (Reported questions):\nنستخدم asked / wanted to know / wondered، مع ترتيب الجملة الخبرية، وغالبًا نرجع الزمن خطوة للوراء:\n• \"Do you offer on-site support?\" → The client asked if we offered on-site support.\n• \"When can you deliver?\" → She wanted to know when we could deliver.\n• \"Have you fixed the printer?\" → He asked if I had fixed the printer.\n\n٥) الطلبات تُنقل بـ asked + شخص + to:\n• \"Can you send the proposal today?\" → The manager asked me to send the proposal today.\n\n٦) أخطاء شائعة عند المتحدث بالعربية:\n✗ Could you tell me where is the meeting room? → ✓ Could you tell me where the meeting room is?\n✗ Do you know when does the store open? → ✓ Do you know when the store opens?\n✗ He asked me did I finish → ✓ He asked me if I had finished.\n✗ She asked what is the price? → ✓ She asked what the price was.\n\n٧) علامة الترقيم: تنتهي الجملة بعلامة استفهام إذا كانت العبارة التمهيدية سؤالًا (Could you tell me…?)، وبنقطة إذا كانت خبرًا (I'd like to know… / He asked…).\n\nنصيحة: في المكالمات مع عملاء جدد، الأسئلة غير المباشرة تبدو ألطف وأكثر احترافية من الأسئلة المباشرة القصيرة.",
+   "quiz": [
+    {
+     "q": "Choose the correct sentence:",
+     "o": [
+      "Could you tell me where is the IT office?",
+      "Could you tell me where the IT office is?",
+      "Could you tell me where does the IT office is?",
+      "Could you tell me the IT office is where?"
+     ],
+     "a": 1,
+     "x": "After 'Could you tell me', use statement word order: subject + verb (the IT office is).",
+     "ar": {
+      "q": "اختر الجملة الصحيحة:",
+      "o": [
+       "Could you tell me where is the IT office?",
+       "Could you tell me where the IT office is?",
+       "Could you tell me where does the IT office is?",
+       "Could you tell me the IT office is where?"
+      ],
+      "x": "بعد Could you tell me نستخدم ترتيب الجملة الخبرية: الفاعل ثم الفعل (the IT office is)."
+     }
+    },
+    {
+     "q": "The client asked: \"Do you offer a warranty?\" Which report is correct?",
+     "o": [
+      "The client asked do we offer a warranty.",
+      "The client asked if we offered a warranty.",
+      "The client asked if did we offer a warranty.",
+      "The client asked that we offered a warranty?"
+     ],
+     "a": 1,
+     "x": "Yes/no questions are reported with if/whether + statement word order, usually with the tense moved back.",
+     "ar": {
+      "q": "سأل العميل: \"Do you offer a warranty?\" أي نقل صحيح؟",
+      "o": [
+       "The client asked do we offer a warranty.",
+       "The client asked if we offered a warranty.",
+       "The client asked if did we offer a warranty.",
+       "The client asked that we offered a warranty?"
+      ],
+      "x": "أسئلة نعم/لا تُنقل بـ if أو whether مع ترتيب الجملة الخبرية، وغالبًا يرجع الزمن خطوة للوراء."
+     }
+    },
+    {
+     "q": "Complete: \"Do you know when the meeting ___?\"",
+     "o": [
+      "does start",
+      "starts",
+      "is start",
+      "start does"
+     ],
+     "a": 1,
+     "x": "In an indirect question we do not use do/does; the verb takes its normal form: when the meeting starts.",
+     "ar": {
+      "q": "أكمل: \"Do you know when the meeting ___?\"",
+      "o": [
+       "does start",
+       "starts",
+       "is start",
+       "start does"
+      ],
+      "x": "في السؤال غير المباشر لا نستخدم do/does، ويأتي الفعل بصيغته العادية: when the meeting starts."
+     }
+    }
+   ],
+   "interview": [
+    {
+     "q": "Do you have any questions for us?",
+     "a": "Yes, thank you. Could you tell me what the first three months in this role look like? I'd also like to know how the team measures success.",
+     "ar": {
+      "q": "هل لديك أسئلة لنا؟",
+      "a": "نعم، شكرًا. هل يمكن أن تخبرني كيف تبدو الأشهر الثلاثة الأولى في هذه الوظيفة؟ وأود أيضًا أن أعرف كيف يقيس الفريق النجاح. (لاحظ ترتيب الكلمات: what the first three months look like)."
+     }
+    },
+    {
+     "q": "Tell me about a difficult customer call.",
+     "a": "A client called because his system was down. He asked when we could fix it and whether he would lose data. I asked him to describe the error, told him what we were checking, and called back within an hour with an update.",
+     "ar": {
+      "q": "حدّثني عن مكالمة صعبة مع عميل.",
+      "a": "اتصل عميل لأن نظامه متوقف، وسأل متى يمكننا الإصلاح وهل سيفقد بياناته. طلبت منه وصف الخطأ، وأخبرته بما نفحصه، واتصلت به خلال ساعة بالمستجدات. (لاحظ نقل الأسئلة: asked when we could… whether he would…)."
+     }
+    },
+    {
+     "q": "How do you clarify requirements with a new client?",
+     "a": "I ask open, polite questions, for example: Could you tell me which systems you use now? Do you know how many users will need access? Then I summarise in writing: You asked if the solution supports Arabic, and it does.",
+     "ar": {
+      "q": "كيف توضّح متطلبات عميل جديد؟",
+      "a": "أطرح أسئلة مفتوحة ومهذبة مثل: هل يمكن أن تخبرني بالأنظمة التي تستخدمونها الآن؟ هل تعرف كم مستخدمًا سيحتاج إلى الوصول؟ ثم ألخّص كتابيًا: سألتم إن كان الحل يدعم العربية، وهو يدعمها."
+     }
+    }
+   ],
+   "sources": [
+    {
+     "title": "Reported speech: questions — British Council LearnEnglish",
+     "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/reported-speech-questions"
+    }
+   ]
+  },
+  {
+   "id": "it-20261212",
+   "date": "2026-12-12",
+   "track": "it",
+   "level": "أساسي-متوسط",
+   "topic": "تدقيق تقنية المعلومات (IT Audit)",
+   "title": "تدقيق تقنية المعلومات للمبتدئ: مراحل التدقيق، والأدلة، واختبار الضوابط، ونموذج الخطوط الثلاثة، وشهادة CISA",
+   "summary": "التدقيق وشهادات CISA وLead Auditor مطلوبة في 3 من الوظائف الأخيرة (GRC وأمن المعلومات): كيف يعمل مدقق تقنية المعلومات من التخطيط إلى التقرير.",
+   "simple": "تخيّل أن البنك في مسقط وضع قاعدة: «لا يُعطى موظف صلاحية النظام إلا بموافقة مديره». مدقق تقنية المعلومات لا يكتفي بقراءة القاعدة، بل يأخذ عينة من الموظفين الجدد ويطلب دليل الموافقة لكل واحد. إن وجد موظفًا بلا موافقة كتب ملاحظة وخطرها وتوصية، ثم يعود لاحقًا ليتأكد أنها عولجت.",
+   "body": "١) ما هو تدقيق تقنية المعلومات؟\nتقييم مستقل وموضوعي يجيب عن سؤال: هل ضوابط تقنية المعلومات مصممة جيدًا وتعمل فعلًا بحيث تحمي الأصول والبيانات وتحقق أهداف الجهة؟\n\n٢) مراحل التدقيق:\n• التخطيط: فهم الجهة والأنظمة، وتقييم المخاطر، وتحديد النطاق والأهداف وبرنامج العمل.\n• التنفيذ (العمل الميداني): مقابلات، وفحص سجلات وإعدادات، واختبار عينات، وجمع الأدلة.\n• التقرير: لكل ملاحظة الشرط (ما وجدناه)، والمعيار (ما يجب أن يكون)، والسبب، والأثر، والتوصية، ورد الإدارة.\n• المتابعة: التأكد من تنفيذ خطط المعالجة في مواعيدها.\n\n٣) اختبار الضوابط:\n• تصميم الضابط: هل الضابط كما هو مكتوب يعالج الخطر؟\n• فعالية التشغيل: هل عمل الضابط فعلًا طوال الفترة؟ يُختبر بعينة (مثلًا 25 طلب صلاحية من السنة).\n• أمثلة شائعة: إدارة الصلاحيات ومراجعتها الدورية، وإدارة التغيير، والنسخ الاحتياطي والاستعادة، وفصل المهام.\n\n٤) الأدلة:\nكلما كان الدليل مستقلًا ومن النظام نفسه كان أقوى من الكلام الشفهي. لقطة إعدادات أو سجل نظام أقوى من «نعم نفعل ذلك».\n\n٥) أين يقف المدقق؟ نموذج الخطوط الثلاثة (IIA، 2020):\n• الخط الأول: الإدارة التي تقدم الخدمات وتملك المخاطر (مثل قسم تقنية المعلومات).\n• الخط الثاني: أدوار تساعد في إدارة المخاطر بالخبرة والمراقبة والتحدي (الامتثال، أمن المعلومات، إدارة المخاطر).\n• الخط الثالث: التدقيق الداخلي، يقدم تأكيدًا ومشورة مستقلين وموضوعيين، ومسؤول أساسًا أمام مجلس الإدارة (لجنة التدقيق) ومستقل عن مسؤوليات الإدارة.\n\n٦) المرجعيات:\n• ITAF من ISACA: إطار معايير ممارسة تدقيق تقنية المعلومات، صدرت نسخته الخامسة في فبراير 2026 وأضافت تدقيق الذكاء الاصطناعي وتحليلات البيانات والتأكيد المستمر.\n• COBIT وISO/IEC 27001 مصادر شائعة لـ«المعيار» الذي يُقاس عليه.\n\n٧) شهادة CISA:\nاختبار من 150 سؤالًا في خمسة مجالات: عملية التدقيق 18%، الحوكمة والإدارة 18%، الاقتناء والتطوير والتنفيذ 12%، العمليات ومرونة الأعمال 26%، حماية أصول المعلومات 26%.\n\n٨) أخطاء شائعة:\n• كتابة ملاحظة بلا دليل أو بلا أثر واضح.\n• الخلط بين وجود سياسة مكتوبة وتطبيقها فعلًا.\n• أن يدقق الشخص عملًا شارك في تنفيذه، فتضيع الاستقلالية.",
+   "quiz": [
+    {
+     "q": "وجد المدقق سياسة مكتوبة لمراجعة الصلاحيات كل ثلاثة أشهر، ثم أخذ عينة ليتأكد أن المراجعات تمت فعلًا. ماذا يختبر في الخطوة الثانية؟",
+     "o": [
+      "تصميم الضابط",
+      "فعالية تشغيل الضابط",
+      "استقلالية المدقق",
+      "ميزانية القسم"
+     ],
+     "a": 1,
+     "x": "فحص العينة يثبت أن الضابط عمل فعلًا خلال الفترة، وهذا اختبار فعالية التشغيل، أما قراءة السياسة فتقييم للتصميم.",
+     "en": {
+      "q": "The auditor found a written policy for quarterly access reviews, then sampled to confirm the reviews actually happened. What is tested in the second step?",
+      "o": [
+       "Control design",
+       "Control operating effectiveness",
+       "Auditor independence",
+       "The department budget"
+      ],
+      "x": "Sampling shows the control actually worked during the period, which tests operating effectiveness; reading the policy evaluates design."
+     }
+    },
+    {
+     "q": "في نموذج الخطوط الثلاثة لمعهد المدققين الداخليين (IIA)، أين يقع التدقيق الداخلي؟",
+     "o": [
+      "الخط الأول",
+      "الخط الثاني",
+      "الخط الثالث",
+      "خارج النموذج"
+     ],
+     "a": 2,
+     "x": "التدقيق الداخلي هو الخط الثالث: يقدم تأكيدًا ومشورة مستقلين ومسؤول أساسًا أمام مجلس الإدارة.",
+     "en": {
+      "q": "In the IIA Three Lines Model, where does internal audit sit?",
+      "o": [
+       "First line",
+       "Second line",
+       "Third line",
+       "Outside the model"
+      ],
+      "x": "Internal audit is the third line: it gives independent assurance and advice and is primarily accountable to the governing body."
+     }
+    },
+    {
+     "q": "أي مما يلي أقوى دليل تدقيق على أن النسخ الاحتياطي يعمل؟",
+     "o": [
+      "قول مدير النظام إن النسخ يتم يوميًا",
+      "سجلات النظام لمهام النسخ مع نتيجة اختبار استعادة موثقة",
+      "بريد إلكتروني قديم عن شراء جهاز تخزين",
+      "وجود سياسة نسخ احتياطي غير موقعة"
+     ],
+     "a": 1,
+     "x": "الدليل المأخوذ من النظام مع اختبار استعادة فعلي أقوى من الكلام الشفهي أو الوثائق غير المرتبطة بالتنفيذ.",
+     "en": {
+      "q": "Which is the strongest audit evidence that backups work?",
+      "o": [
+       "The system admin says backups run daily",
+       "System logs of backup jobs plus a documented restore test result",
+       "An old email about buying a storage device",
+       "An unsigned backup policy"
+      ],
+      "x": "Evidence from the system plus an actual restore test is stronger than verbal statements or documents not linked to execution."
+     }
+    }
+   ],
+   "interview": [
+    {
+     "q": "ما الفرق بين اختبار تصميم الضابط واختبار فعالية تشغيله؟",
+     "a": "التصميم يعني هل الضابط كما هو موصوف قادر على معالجة الخطر، وأختبره بالقراءة والمقابلة والتتبع. فعالية التشغيل تعني هل عمل الضابط فعلًا طوال الفترة، وأختبرها بعينة وأدلة من النظام.",
+     "en": {
+      "q": "What is the difference between testing control design and operating effectiveness?",
+      "a": "Design asks whether the control, as described, can address the risk; I test it through reading, interviews and walkthroughs. Operating effectiveness asks whether it actually worked throughout the period; I test it with a sample and system evidence."
+     }
+    },
+    {
+     "q": "كيف تكتب ملاحظة تدقيق قوية؟",
+     "a": "أكتب الشرط أي ما وجدته، والمعيار الذي يجب الالتزام به، والسبب، والأثر على الجهة، ثم توصية عملية ومالكًا وموعدًا للمعالجة، وأدعم كل ذلك بدليل موثق.",
+     "en": {
+      "q": "How do you write a strong audit finding?",
+      "a": "I state the condition (what I found), the criteria that should be met, the cause and the impact on the organization, then a practical recommendation with an owner and a due date, all supported by documented evidence."
+     }
+    },
+    {
+     "q": "لماذا يجب أن يكون التدقيق الداخلي مستقلًا عن إدارة تقنية المعلومات؟",
+     "a": "لأن دوره تقديم تأكيد موضوعي لمجلس الإدارة. إذا كان المدقق يتبع الإدارة التي يدققها أو شارك في تنفيذ العمل نفسه، فقد يتأثر حكمه ويفقد التقرير مصداقيته؛ لذلك يرفع التدقيق تقاريره إلى لجنة التدقيق.",
+     "en": {
+      "q": "Why must internal audit be independent from IT management?",
+      "a": "Because its role is to give objective assurance to the board. If the auditor reports to the management being audited or helped do the work, judgement can be biased and the report loses credibility; that is why audit reports to the audit committee."
+     }
+    }
+   ],
+   "sources": [
+    {
+     "title": "CISA Exam Content Outline — ISACA",
+     "url": "https://www.isaca.org/credentialing/cisa/cisa-exam-content-outline"
+    },
+    {
+     "title": "ISACA launches future-ready IT Audit Framework (ITAF 5th edition) — ISACA, Feb 2026",
+     "url": "https://www.isaca.org/about-us/newsroom/press-releases/2026/isaca-launches-future-ready-it-audit-framework-update-to-strengthen-digital-trust"
+    },
+    {
+     "title": "The IIA's Three Lines Model — The Institute of Internal Auditors",
+     "url": "https://www.theiia.org/globalassets/documents/resources/the-iias-three-lines-model-an-update-of-the-three-lines-of-defense-july-2020/three-lines-model-updated-english.pdf"
+    }
+   ]
   }
  ],
  "resources": [
@@ -4045,6 +4269,11 @@
    "date": "2026-12-11",
    "text": "التسويف يحب كلمة «لاحقًا». اربط مهمة البحث عن عمل بعادة ثابتة تفعلها كل يوم، مثل قهوة الصباح، فتبدأ تلقائيًا دون انتظار المزاج المناسب.",
    "action": "مع قهوة اليوم افتح قائمة الوظائف الجديدة، واحفظ وظيفة واحدة تناسبك، واكتب سطرين يربطان خبرتك بأهم شرطين فيها."
+  },
+  {
+   "date": "2026-12-12",
+   "text": "بعض الإعلانات تُغلق بعد أيام قليلة من نشرها؛ من يؤجل التقديم «إلى الأسبوع القادم» يجد الباب مغلقًا. اجعل قاعدتك: الإعلان المناسب يُقدَّم عليه في يوم ظهوره.",
+   "action": "افتح الوظائف الجديدة اليوم، واكتب تاريخ آخر موعد لكل وظيفة تناسبك في التقويم، وقدّم الآن على الأقرب إغلاقًا."
   }
  ]
 }

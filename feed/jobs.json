@@ -1,7 +1,37 @@
 {
- "updatedAt": "2026-12-11T07:14:31Z",
+ "updatedAt": "2026-12-12T02:59:49Z",
  "note": "تُحدَّث تلقائيًا من مهام Claude المجدولة",
  "jobs": [
+  {
+   "id": "tm-cced-ict-20261208",
+   "title": "مدير تقنية المعلومات والاتصالات (Head of Information & Communication Technology)",
+   "company": "شركة CCED لتطوير الطاقة (CC Energy Development)",
+   "location": "عُمان",
+   "field": "it",
+   "source": "jobs.tamol.om",
+   "postedAt": "2026-12-08",
+   "deadline": "2026-12-12",
+   "url": "https://kwader.mem.gov.om/CNF-1226-00290/head-of-information-communication-technology",
+   "applyEmail": "",
+   "howToApply": "سجّل وقدّم من صفحة الإعلان في بوابة «كوادر» قبل نهاية اليوم (آخر موعد 12 ديسمبر)",
+   "description": "وظيفة قيادية لإدارة تقنية المعلومات والاتصالات في شركة طاقة، للعُمانيين فقط.\nتفاصيل الشروط في صفحة البوابة؛ يُغلق التقديم اليوم.",
+   "foundAt": "2026-12-12"
+  },
+  {
+   "id": "tm-mdo-it-20261208",
+   "title": "موظف تقنية المعلومات (IT Officer)",
+   "company": "تنمية معادن عُمان (Minerals Development Oman) — مزون للتعدين",
+   "location": "عُمان",
+   "field": "it",
+   "source": "jobs.tamol.om / ol.om",
+   "postedAt": "2026-12-08",
+   "deadline": "2026-12-17",
+   "url": "https://jobs.tamol.om/private/%D8%AA%D9%86%D9%85%D9%8A%D8%A9-%D9%85%D8%B9%D8%A7%D8%AF%D9%86-%D8%B9%D9%8F%D9%85%D8%A7%D9%86-%D8%AA%D8%B9%D9%84%D9%86-%D8%B9%D9%86-%D9%88%D8%B8%D9%8A%D9%81%D8%A9-%D9%85%D9%88%D8%B8%D9%81-%D8%AA/",
+   "applyEmail": "",
+   "howToApply": "قدّم من رابط «التفاصيل والتسجيل» في صفحة الإعلان (بوابة توريد MDO) قبل 17 ديسمبر",
+   "description": "وظيفة تقنية معلومات في شركة تنمية معادن عُمان (أُعلنت أيضًا باسم مزون للتعدين)، للعُمانيين فقط.\nالشروط التفصيلية في بوابة التقديم.",
+   "foundAt": "2026-12-12"
+  },
   {
    "id": "gt-664957",
    "title": "أخصائي أول حوكمة ومخاطر وامتثال تقنية المعلومات (Senior IT GRC Specialist)",
