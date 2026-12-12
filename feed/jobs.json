@@ -1,7 +1,22 @@
 {
- "updatedAt": "2026-12-12T02:59:49Z",
+ "updatedAt": "2026-12-12T07:14:18Z",
  "note": "تُحدَّث تلقائيًا من مهام Claude المجدولة",
  "jobs": [
+  {
+   "id": "in-aa98lp4hh2gq",
+   "title": "أخصائي أول إدارة الطلب – نظام تنفيذ التصنيع (Sr Specialist Demand – MES)",
+   "company": "OQ Chemicals (أوكيو)",
+   "location": "صحار، عُمان",
+   "field": "it",
+   "source": "Indeed",
+   "postedAt": "2026-12-10",
+   "deadline": "",
+   "url": "https://to.indeed.com/aa98lp4hh2gq",
+   "applyEmail": "",
+   "howToApply": "التقديم عبر رابط الإعلان في Indeed (يحوّل إلى بوابة توظيف أوكيو).",
+   "description": "بكالوريوس تقنية معلومات مع 6–8 سنوات خبرة في شركات النفط والغاز، وخبرة في OSI PI (PI AF/Vision) وأنظمة MES.\nالمهام: جمع متطلبات الأعمال، دعم المستوى الثاني، الحوكمة واتفاقيات SLA، ومعرفة SAP/ERP.",
+   "foundAt": "2026-12-12"
+  },
   {
    "id": "tm-cced-ict-20261208",
    "title": "مدير تقنية المعلومات والاتصالات (Head of Information & Communication Technology)",
