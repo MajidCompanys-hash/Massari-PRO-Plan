@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-12T02:59:49Z",
+ "updatedAt": "2026-12-19T02:57:24Z",
  "lessons": [
   {
    "id": "it-001",
@@ -4172,6 +4172,226 @@
      "url": "https://www.theiia.org/globalassets/documents/resources/the-iias-three-lines-model-an-update-of-the-three-lines-of-defense-july-2020/three-lines-model-updated-english.pdf"
     }
    ]
+  },
+  {
+   "id": "en-20261219",
+   "date": "2026-12-19",
+   "track": "en",
+   "level": "B1-B2",
+   "topic": "Future forms at work",
+   "title": "الحديث عن المستقبل في العمل: will و be going to و present continuous في الوعود والخطط والمواعيد",
+   "summary": "متى تقول I'll call you ومتى تقول I'm going to upgrade ومتى تقول I'm meeting the client — في الرسائل والمكالمات مع العملاء والمدير.",
+   "simple": "في الإنجليزية ثلاث طرق شائعة للحديث عن المستقبل. will لقرار تتخذه الآن أو وعد: «I'll send it now». و be going to لخطة قررتها مسبقًا: «We're going to upgrade the network next month». و present continuous لموعد مرتب ومحدد: «I'm meeting the client on Sunday». تخيّل مكالمة مع عميل في صحار: تعد بإرسال العرض (will)، وتشرح خطة الشركة (going to)، وتؤكد موعد الزيارة (continuous).",
+   "body": "١) will — قرار لحظي، وعد، عرض مساعدة:\n• The printer isn't working? I'll check it now.\n• Don't worry, I'll send you the quotation today.\n• I'll call you back in ten minutes.\n\n٢) be going to — خطة أو نية قررتها قبل الكلام:\n• We're going to migrate our email to Microsoft 365 next quarter.\n• I'm going to visit three new clients this week.\n• كما تُستخدم للتوقع المبني على دليل ظاهر: Look at these numbers — we're going to miss the target.\n\n٣) present continuous — ترتيب مؤكد بوقت ومكان (غالبًا في الجدول أو التقويم):\n• I'm meeting the procurement team on Sunday at 10.\n• We're installing the new firewall on Thursday night.\n\n٤) present simple — للجداول الرسمية الثابتة:\n• The tender closes on 31 December.\n• The training starts at 9 a.m.\n\n٥) عبارات مفيدة في رسائل المتابعة:\n• I'll keep you updated.\n• We're going to share the final proposal by Tuesday.\n• I'm sending the technician tomorrow morning.\n\n٦) أخطاء شائعة عند المتحدث بالعربية:\n✗ I will to send the report. → ✓ I'll send the report.\n✗ I going to call him. → ✓ I'm going to call him.\n✗ Tomorrow I meet the client at 10 (للموعد المرتب) → ✓ Tomorrow I'm meeting the client at 10.\n✗ When the engineer will arrive, I'll call you. → ✓ When the engineer arrives, I'll call you. (بعد when / as soon as / before نستخدم المضارع البسيط للمستقبل)\n\n٧) نصيحة للمبيعات والدعم: الوعد بـ will مع وقت محدد (I'll send it by 3 p.m.) يبني الثقة أكثر من I will try، بشرط أن تفي به.",
+   "quiz": [
+    {
+     "q": "A customer says the system is slow. You decide to help right now. What do you say?",
+     "o": [
+      "I'm going to check it now.",
+      "I'll check it now.",
+      "I check it now.",
+      "I'm checking it next week."
+     ],
+     "a": 1,
+     "x": "For a decision made at the moment of speaking, we use will: I'll check it now.",
+     "ar": {
+      "q": "يقول عميل إن النظام بطيء، وتقرر مساعدته الآن. ماذا تقول؟",
+      "o": [
+       "I'm going to check it now.",
+       "I'll check it now.",
+       "I check it now.",
+       "I'm checking it next week."
+      ],
+      "x": "للقرار الذي نتخذه لحظة الكلام نستخدم will: I'll check it now."
+     }
+    },
+    {
+     "q": "Your manager approved the plan last week. Choose the best sentence:",
+     "o": [
+      "We'll upgrade the servers in January, I think so now.",
+      "We're going to upgrade the servers in January.",
+      "We upgrade the servers in January yesterday.",
+      "We will to upgrade the servers in January."
+     ],
+     "a": 1,
+     "x": "A plan decided before speaking uses be going to.",
+     "ar": {
+      "q": "وافق مديرك على الخطة الأسبوع الماضي. اختر أفضل جملة:",
+      "o": [
+       "We'll upgrade the servers in January, I think so now.",
+       "We're going to upgrade the servers in January.",
+       "We upgrade the servers in January yesterday.",
+       "We will to upgrade the servers in January."
+      ],
+      "x": "الخطة المقررة قبل الكلام نعبّر عنها بـ be going to."
+     }
+    },
+    {
+     "q": "Complete: \"As soon as the engineer ___, I'll call you.\"",
+     "o": [
+      "will arrive",
+      "arrives",
+      "is going to arrive",
+      "arrive"
+     ],
+     "a": 1,
+     "x": "After time words like when / as soon as / before, we use the present simple for the future: arrives.",
+     "ar": {
+      "q": "أكمل: \"As soon as the engineer ___, I'll call you.\"",
+      "o": [
+       "will arrive",
+       "arrives",
+       "is going to arrive",
+       "arrive"
+      ],
+      "x": "بعد كلمات الزمن مثل when و as soon as و before نستخدم المضارع البسيط للمستقبل: arrives."
+     }
+    }
+   ],
+   "interview": [
+    {
+     "q": "Where do you see yourself in five years?",
+     "a": "I'm going to keep building my skills in IT governance. I'm planning to get a professional certificate next year, and I hope I'll be leading a small team by then.",
+     "ar": {
+      "q": "أين ترى نفسك بعد خمس سنوات؟",
+      "a": "سأواصل تطوير مهاراتي في حوكمة تقنية المعلومات؛ أخطط للحصول على شهادة مهنية العام القادم، وآمل أن أقود فريقًا صغيرًا حينها. (لاحظ: going to للخطة، و will مع hope للتوقع)."
+     }
+    },
+    {
+     "q": "What would you do in your first month here?",
+     "a": "First, I'm going to meet the team and the key clients. Then I'll review the current processes and share a short improvement plan by the end of the month.",
+     "ar": {
+      "q": "ماذا ستفعل في شهرك الأول هنا؟",
+      "a": "أولًا سألتقي الفريق والعملاء الرئيسيين، ثم سأراجع الإجراءات الحالية وأشارك خطة تحسين قصيرة مع نهاية الشهر."
+     }
+    },
+    {
+     "q": "A client is angry because a delivery is late. What do you tell them?",
+     "a": "I'm sorry for the delay. I'll check the status right now and call you back within 30 minutes. The new delivery is arriving on Sunday morning, and I'll confirm the exact time.",
+     "ar": {
+      "q": "عميل غاضب لأن التوريد تأخر. ماذا تقول له؟",
+      "a": "أعتذر عن التأخير، سأتحقق من الحالة الآن وأعاود الاتصال بك خلال 30 دقيقة. الشحنة الجديدة تصل صباح الأحد وسأؤكد لك الوقت بالضبط. (will للوعد، و present continuous للموعد المرتب)."
+     }
+    }
+   ],
+   "sources": [
+    {
+     "title": "Future forms: 'will', 'be going to' and present continuous — British Council LearnEnglish",
+     "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/future-forms-will-be-going-present-continuous"
+    }
+   ]
+  },
+  {
+   "id": "it-20261219",
+   "date": "2026-12-19",
+   "track": "it",
+   "level": "أساسي-متوسط",
+   "topic": "أنظمة إدارة علاقات العملاء (CRM)",
+   "title": "أنظمة CRM للمبتدئ: العميل المحتمل والفرصة وخط المبيعات (Pipeline)، ومراحل Qualify وDevelop وPropose وClose في Dynamics 365 Sales",
+   "summary": "CRM مطلوب في 3 من الوظائف الأخيرة (مبيعات إقليمية ودعم تطبيقات): ما هو نظام CRM وكيف يتتبع الصفقة من أول اتصال حتى الإغلاق.",
+   "simple": "تخيّل شركة في مسقط تبيع أجهزة شبكات، وكل مندوب يحفظ عملاءه في دفتره الخاص؛ إذا غاب المندوب ضاعت المعلومات. نظام CRM هو «دفتر مشترك ذكي» يحفظ كل عميل وكل مكالمة وكل عرض سعر في مكان واحد، ويُظهر للمدير كم صفقة في الطريق وفي أي مرحلة. وعندما يتصل عميل بالدعم الفني يرى الموظف تاريخه كاملًا فورًا.",
+   "body": "١) ما هو CRM؟\nنظام لإدارة علاقات العملاء يجمع بيانات العملاء وتفاعلاتهم (مكالمات، رسائل، زيارات، عروض أسعار، تذاكر دعم) في قاعدة بيانات واحدة يشترك فيها فريق المبيعات والتسويق والخدمة. أمثلة شائعة: Microsoft Dynamics 365 Sales وSalesforce وZoho CRM وHubSpot.\n\n٢) المصطلحات الأساسية:\n• العميل المحتمل (Lead): شخص أو جهة أبدت اهتمامًا ولم يُتحقق بعد من جدية الصفقة.\n• الحساب (Account): الشركة أو الجهة العميلة.\n• جهة الاتصال (Contact): الشخص داخل الحساب.\n• الفرصة (Opportunity): صفقة محتملة لها قيمة تقديرية وتاريخ إغلاق متوقع واحتمال نجاح.\n• النشاط (Activity): مكالمة أو بريد أو موعد مرتبط بالسجل.\n\n٣) من العميل المحتمل إلى الفرصة:\nيتحقق المندوب من الجدية (الحاجة، الميزانية، صاحب القرار، التوقيت). إذا كانت الصفقة جادة يؤهَّل (Qualify) العميل المحتمل، وإلا يُستبعد (Disqualify) مع ذكر السبب. في Dynamics 365 Sales عند تأهيل العميل المحتمل تُنشأ فرصة تلقائيًا وتبدأ في مرحلة Qualify.\n\n٤) مراحل الفرصة في Dynamics 365 Sales:\n• Qualify: تحديد جهة الاتصال والحساب والميزانية والجدول الزمني.\n• Develop: فهم احتياجات العميل وتحديد الحل المقترح.\n• Propose: إعداد العرض وعرض السعر ومراجعته مع العميل.\n• Close: إتمام الصفقة ثم إغلاق الفرصة بالفوز أو الخسارة.\n\n٥) خط المبيعات (Pipeline) والتوقعات:\nمجموع الفرص المفتوحة موزعة على المراحل. القيمة المرجّحة = قيمة الفرصة × احتمال النجاح؛ فرصة بقيمة 10,000 ر.ع واحتمالها 40% تُحسب 4,000 ر.ع في التوقع.\n\n٦) مؤشرات يتابعها مدير المبيعات:\n• معدل التحويل من عميل محتمل إلى فرصة ومن فرصة إلى فوز.\n• متوسط مدة دورة البيع.\n• حجم الـ Pipeline مقارنة بالهدف.\n\n٧) جودة البيانات مسؤولية الجميع:\nسجل مكرر أو هاتف ناقص يفسد التقارير. ضع حقولًا إلزامية، وامنع التكرار، وحدّث المرحلة بعد كل تواصل.\n\n٨) أخطاء شائعة:\n• تسجيل الصفقات بعد إغلاقها فقط، فيضيع تتبع المراحل.\n• ترك فرص قديمة مفتوحة فتتضخم التوقعات.\n• منح كل المستخدمين صلاحية رؤية كل البيانات دون حاجة، وهذا يخالف مبدأ أقل الصلاحيات.",
+   "quiz": [
+    {
+     "q": "اتصلت شركة تسأل عن أسعار كاميرات المراقبة ولم يُعرف بعد إن كانت لديها ميزانية. كيف تُسجَّل في CRM أولًا؟",
+     "o": [
+      "فرصة (Opportunity) مغلقة بالفوز",
+      "عميل محتمل (Lead)",
+      "فاتورة",
+      "تذكرة دعم فني"
+     ],
+     "a": 1,
+     "x": "الجهة المهتمة التي لم يُتحقق من جدية صفقتها تُسجَّل عميلًا محتملًا، ثم تُؤهَّل إلى فرصة إذا ثبتت الجدية.",
+     "en": {
+      "q": "A company calls asking about CCTV prices, and it is not yet known if they have a budget. How is it recorded in the CRM first?",
+      "o": [
+       "An opportunity closed as won",
+       "A lead",
+       "An invoice",
+       "A support ticket"
+      ],
+      "x": "An interested party whose deal is not yet verified is recorded as a lead, then qualified into an opportunity if it is serious."
+     }
+    },
+    {
+     "q": "ما ترتيب مراحل الفرصة الافتراضية في Dynamics 365 Sales؟",
+     "o": [
+      "Close ثم Propose ثم Develop ثم Qualify",
+      "Qualify ثم Develop ثم Propose ثم Close",
+      "Propose ثم Qualify ثم Close ثم Develop",
+      "Develop ثم Close ثم Qualify ثم Propose"
+     ],
+     "a": 1,
+     "x": "تبدأ الفرصة في Qualify ثم Develop ثم Propose وتنتهي في Close.",
+     "en": {
+      "q": "What is the order of the default opportunity stages in Dynamics 365 Sales?",
+      "o": [
+       "Close → Propose → Develop → Qualify",
+       "Qualify → Develop → Propose → Close",
+       "Propose → Qualify → Close → Develop",
+       "Develop → Close → Qualify → Propose"
+      ],
+      "x": "The opportunity starts in Qualify, then Develop, then Propose, and ends in Close."
+     }
+    },
+    {
+     "q": "فرصة قيمتها 20,000 ر.ع واحتمال نجاحها 25%. كم قيمتها المرجّحة في التوقعات؟",
+     "o": [
+      "20,000 ر.ع",
+      "25,000 ر.ع",
+      "5,000 ر.ع",
+      "15,000 ر.ع"
+     ],
+     "a": 2,
+     "x": "القيمة المرجّحة = 20,000 × 0.25 = 5,000 ر.ع.",
+     "en": {
+      "q": "An opportunity is worth OMR 20,000 with a 25% probability. What is its weighted value in the forecast?",
+      "o": [
+       "OMR 20,000",
+       "OMR 25,000",
+       "OMR 5,000",
+       "OMR 15,000"
+      ],
+      "x": "Weighted value = 20,000 × 0.25 = OMR 5,000."
+     }
+    }
+   ],
+   "interview": [
+    {
+     "q": "ما الفرق بين العميل المحتمل (Lead) والفرصة (Opportunity)؟",
+     "a": "العميل المحتمل جهة أبدت اهتمامًا ولم نتحقق بعد من حاجتها وميزانيتها وصاحب القرار. بعد التأهيل تصبح فرصة لها قيمة متوقعة وتاريخ إغلاق ومرحلة نتابعها حتى الفوز أو الخسارة.",
+     "en": {
+      "q": "What is the difference between a lead and an opportunity?",
+      "a": "A lead has shown interest but we have not yet verified the need, budget and decision maker. Once qualified, it becomes an opportunity with an estimated value, a close date and a stage we track until it is won or lost."
+     }
+    },
+    {
+     "q": "كيف تستخدم CRM لتحقيق هدف المبيعات الشهري؟",
+     "a": "أراجع الـ Pipeline أسبوعيًا، وأقارن القيمة المرجّحة بالهدف، وأركز على الفرص في مرحلتي Propose وClose، وأحدّث كل فرصة بعد كل تواصل حتى تكون التوقعات دقيقة.",
+     "en": {
+      "q": "How do you use a CRM to reach a monthly sales target?",
+      "a": "I review the pipeline weekly, compare the weighted value with the target, focus on opportunities in the Propose and Close stages, and update each opportunity after every contact so the forecast stays accurate."
+     }
+    },
+    {
+     "q": "لاحظت أن بيانات CRM مليئة بالتكرار والنقص. ماذا تفعل؟",
+     "a": "أبدأ بتنظيف البيانات ودمج المكرر، ثم أضع حقولًا إلزامية وقواعد لاكتشاف التكرار، وأدرّب الفريق على تحديث السجلات، وأتابع تقريرًا دوريًا لجودة البيانات.",
+     "en": {
+      "q": "You notice the CRM data is full of duplicates and gaps. What do you do?",
+      "a": "I start by cleaning the data and merging duplicates, then set mandatory fields and duplicate detection rules, train the team to keep records updated, and track a regular data-quality report."
+     }
+    }
+   ],
+   "sources": [
+    {
+     "title": "Move the opportunity through different stages — Microsoft Learn (Dynamics 365 Sales)",
+     "url": "https://learn.microsoft.com/en-us/dynamics365/sales/move-opportunity-stages"
+    },
+    {
+     "title": "Qualify and convert a lead to opportunity — Microsoft Learn",
+     "url": "https://learn.microsoft.com/en-us/dynamics365/sales/qualify-lead-convert-opportunity-sales"
+    }
+   ]
   }
  ],
  "resources": [
@@ -4274,6 +4494,11 @@
    "date": "2026-12-12",
    "text": "بعض الإعلانات تُغلق بعد أيام قليلة من نشرها؛ من يؤجل التقديم «إلى الأسبوع القادم» يجد الباب مغلقًا. اجعل قاعدتك: الإعلان المناسب يُقدَّم عليه في يوم ظهوره.",
    "action": "افتح الوظائف الجديدة اليوم، واكتب تاريخ آخر موعد لكل وظيفة تناسبك في التقويم، وقدّم الآن على الأقرب إغلاقًا."
+  },
+  {
+   "date": "2026-12-19",
+   "text": "الخوف من المقابلة يجعلنا نؤجل التقديم نفسه. التدريب بصوت عالٍ ولو أمام المرآة يحوّل الخوف إلى ثقة، ومن جرّب الجواب مرة لا يتلعثم فيه.",
+   "action": "اختر سؤال مقابلة واحدًا من درس اليوم، وسجّل إجابتك عليه صوتيًا في هاتفك خلال دقيقتين، ثم استمع لها وحسّن جملة واحدة."
   }
  ]
 }
