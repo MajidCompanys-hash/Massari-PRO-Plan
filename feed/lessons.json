@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-19T02:57:24Z",
+ "updatedAt": "2026-12-20T02:59:10Z",
  "lessons": [
   {
    "id": "it-001",
@@ -4392,6 +4392,222 @@
      "url": "https://learn.microsoft.com/en-us/dynamics365/sales/qualify-lead-convert-opportunity-sales"
     }
    ]
+  },
+  {
+   "id": "en-20261220",
+   "date": "2026-12-20",
+   "track": "en",
+   "level": "B1-B2",
+   "topic": "Deductions with modals",
+   "title": "الاستنتاج بالإنجليزية في الدعم الفني والمبيعات: must be / might be / could be / can't be",
+   "summary": "كيف تعبّر عن درجة يقينك من سبب العطل أو موقف العميل: متأكد، محتمل، مستحيل — دون أن تبدو جازمًا بلا دليل.",
+   "simple": "حين لا تعرف السبب بالضبط وتستنتج من الدلائل، تستخدم الإنجليزية أفعالًا مساعدة تبيّن درجة يقينك. must be إذا كنت شبه متأكد، و might / could / may be إذا كان الأمر محتملًا فقط، و can't be إذا كنت متأكدًا أنه غير ممكن. مثال: موظف في شركة بمسقط لا يستطيع الدخول إلى البريد، وكل زملائه يدخلون بلا مشكلة: «It can't be the server. It must be his password».",
+   "body": "١) must be — متأكد تقريبًا بناءً على دليل:\n• All the lights on the switch are off. It must be a power problem.\n• The client opened our email three times. He must be interested.\n\n٢) might be / could be / may be — احتمال، لست متأكدًا:\n• The printer might be offline, or the cable could be loose.\n• He's not answering. He could be in a meeting.\n• may أكثر رسمية قليلًا من might و could، والمعنى واحد.\n\n٣) can't be — متأكد أنه غير ممكن:\n• It can't be the internet — other users are online.\n• That price can't be right. Let me check the quotation again.\n\n٤) القاعدة: بعد هذه الأفعال يأتي الفعل في صورته المجردة بلا to:\n• It must be… / It might be… / It can't be…\n\n٥) للحديث عن شيء يحدث الآن: must / might / can't + be + ‎-ing:\n• The update might be running in the background.\n• They must be waiting for the manager's approval.\n\n٦) عبارات مفيدة في الدعم الفني:\n• It looks like… so it must be…\n• I'm not 100% sure — it might be the DNS settings. Let me test it.\n• Let's rule that out: it can't be the cable, I've already replaced it.\n\n٧) أخطاء شائعة عند المتحدث بالعربية:\n✗ It must to be the router. → ✓ It must be the router.\n✗ It mustn't be the server (بمعنى: مستحيل) → ✓ It can't be the server.\n✗ He maybe is busy. → ✓ He might be busy. / Maybe he is busy.\n✗ It can be the cable (عن احتمال في موقف محدد الآن) → ✓ It could be the cable. / It might be the cable.\n\n٨) نصيحة: في الدعم والمبيعات، استخدم might عندما لا تملك دليلًا كافيًا، ثم أكد بعد الفحص بـ must أو can't؛ فهذا يجعلك دقيقًا ومهنيًا أمام العميل.",
+   "quiz": [
+    {
+     "q": "All users in the building can't connect, but the Wi-Fi in other buildings works. Choose the best sentence:",
+     "o": [
+      "It can't be a problem in this building.",
+      "It must be a problem in this building.",
+      "It must to be the building.",
+      "It mustn't be the other buildings."
+     ],
+     "a": 1,
+     "x": "The evidence points strongly to one cause, so we use must be + noun.",
+     "ar": {
+      "q": "لا يستطيع أي مستخدم في المبنى الاتصال، بينما تعمل الشبكة اللاسلكية في المباني الأخرى. اختر أفضل جملة:",
+      "o": [
+       "It can't be a problem in this building.",
+       "It must be a problem in this building.",
+       "It must to be the building.",
+       "It mustn't be the other buildings."
+      ],
+      "x": "الدليل يشير بقوة إلى سبب واحد، لذلك نستخدم must be."
+     }
+    },
+    {
+     "q": "You replaced the cable and the problem is still there. What do you say?",
+     "o": [
+      "It must be the cable.",
+      "It can't be the cable.",
+      "It mustn't be the cable.",
+      "It can't to be the cable."
+     ],
+     "a": 1,
+     "x": "When we are sure something is not possible, we use can't be (not mustn't be).",
+     "ar": {
+      "q": "استبدلت الكابل وما زالت المشكلة موجودة. ماذا تقول؟",
+      "o": [
+       "It must be the cable.",
+       "It can't be the cable.",
+       "It mustn't be the cable.",
+       "It can't to be the cable."
+      ],
+      "x": "عندما نكون متأكدين أن الأمر غير ممكن نستخدم can't be وليس mustn't be."
+     }
+    },
+    {
+     "q": "The client hasn't replied to your offer. You don't know why. Choose the best sentence:",
+     "o": [
+      "He must be on holiday.",
+      "He maybe is busy.",
+      "He might be busy this week.",
+      "He can't be busy."
+     ],
+     "a": 2,
+     "x": "With no clear evidence, we show possibility with might / could / may + be.",
+     "ar": {
+      "q": "لم يرد العميل على عرضك ولا تعرف السبب. اختر أفضل جملة:",
+      "o": [
+       "He must be on holiday.",
+       "He maybe is busy.",
+       "He might be busy this week.",
+       "He can't be busy."
+      ],
+      "x": "عندما لا يوجد دليل واضح نعبّر عن الاحتمال بـ might أو could أو may مع be."
+     }
+    }
+   ],
+   "interview": [
+    {
+     "q": "A user says their laptop is very slow. How would you start?",
+     "a": "I'd ask a few questions first. It might be a heavy update running in the background, or the disk could be almost full. I'd check Task Manager and the free space, and then I'd know which one it is.",
+     "ar": {
+      "q": "يقول مستخدم إن جهازه المحمول بطيء جدًا. كيف تبدأ؟",
+      "a": "أبدأ بأسئلة قليلة. قد يكون هناك تحديث ثقيل يعمل في الخلفية، أو قد يكون القرص ممتلئًا تقريبًا. أفحص مدير المهام والمساحة المتاحة فأعرف أيهما السبب. (might / could للاحتمال قبل الفحص)."
+     }
+    },
+    {
+     "q": "A big client stopped ordering last month. What do you think happened, and what would you do?",
+     "a": "They might be testing a cheaper competitor, or their budget could be on hold. It can't be our delivery, because our last three deliveries were on time. I'd call the decision maker this week and ask directly.",
+     "ar": {
+      "q": "توقف عميل كبير عن الطلب الشهر الماضي. ما السبب برأيك وماذا ستفعل؟",
+      "a": "ربما يجرّب منافسًا أرخص، أو قد تكون ميزانيته مجمّدة. لا يمكن أن يكون السبب التوريد لأن آخر ثلاث شحنات وصلت في موعدها. سأتصل بصاحب القرار هذا الأسبوع وأسأله مباشرة."
+     }
+    },
+    {
+     "q": "Tell me about a time you found the cause of a problem.",
+     "a": "Users in one office lost the shared drive. Other offices were fine, so it couldn't be the server. It had to be local, and I found a faulty switch port. I moved the connection and the service came back in 20 minutes.",
+     "ar": {
+      "q": "حدّثني عن موقف اكتشفت فيه سبب مشكلة.",
+      "a": "فقد مستخدمو مكتب واحد الوصول إلى المجلد المشترك بينما كانت المكاتب الأخرى تعمل، فلم يكن ممكنًا أن يكون الخادم هو السبب. كان السبب محليًا، فوجدت منفذًا معطلًا في المحوّل ونقلت التوصيل فعادت الخدمة خلال 20 دقيقة. (couldn't be و had to be للاستنتاج في الماضي)."
+     }
+    }
+   ],
+   "sources": [
+    {
+     "title": "Modals: deductions about the present — British Council LearnEnglish",
+     "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/modals-deductions-about-present"
+    }
+   ]
+  },
+  {
+   "id": "it-20261220",
+   "date": "2026-12-20",
+   "track": "it",
+   "level": "أساسي-متوسط",
+   "topic": "جدران الحماية وتقسيم الشبكة",
+   "title": "جدران الحماية (Firewalls) للمبتدئ: القواعد وStateful وNGFW، وDMZ وتقسيم الشبكة بـ VLAN، وVPN",
+   "summary": "الشبكات مطلوبة في 8 من الوظائف الأخيرة: كيف يحمي جدار الحماية الشبكة، وما الذي يضيفه الجيل التالي NGFW، ولماذا نقسّم الشبكة.",
+   "simple": "جدار الحماية مثل حارس البوابة في شركة بمسقط: يحمل قائمة تقول من يدخل وإلى أي مكتب، ويمنع كل من ليس في القائمة. وتقسيم الشبكة مثل تقسيم المبنى إلى طوابق بأبواب مقفلة؛ فلو دخل لص إلى طابق الضيوف لا يصل إلى غرفة الخوادم.",
+   "body": "١) ما هو جدار الحماية؟\nجهاز أو برنامج يراقب حركة البيانات بين شبكتين (مثل شبكة الشركة والإنترنت) ويسمح بها أو يمنعها وفق قواعد (Rules / ACL).\n\n٢) كيف تُكتب القاعدة؟\nكل قاعدة تحدد: عنوان المصدر، عنوان الوجهة، البروتوكول، المنفذ (Port)، ثم الإجراء Allow أو Deny.\n• مثال: اسمح لشبكة الموظفين بالوصول إلى خادم الويب على المنفذ 443 (HTTPS).\n• القواعد تُقرأ عادة من الأعلى إلى الأسفل، وأول قاعدة مطابقة تُطبَّق؛ لذلك ترتيبها مهم.\n• المبدأ الآمن: امنع كل شيء افتراضيًا (Default deny) واسمح فقط بما تحتاجه الأعمال (أقل صلاحية).\n\n٣) الجدار التقليدي Stateful\nيتذكر حالة الاتصال: إذا بدأ جهاز داخلي اتصالًا بالخارج يسمح بالرد تلقائيًا. لكنه يقرر بناءً على العناوين والمنافذ وحالة الاتصال فقط.\n\n٤) الجيل التالي NGFW\nيجمع وظائف الجدار التقليدي مع: التعرف على التطبيقات والتحكم بها (مثلًا السماح بـ Teams ومنع ألعاب الإنترنت)، ومنع التسلل IPS، والحماية من البرمجيات الخبيثة، ومعرفة هوية المستخدم، وفك تشفير TLS/SSL للفحص، والربط بمعلومات التهديدات. من أشهر الشركات: Fortinet وCisco وPalo Alto Networks.\n\n٥) DMZ\nمنطقة معزولة توضع فيها الخوادم التي يصل إليها الجمهور (موقع الشركة، البريد). لو اختُرق خادم فيها يبقى الجدار حاجزًا بينه وبين الشبكة الداخلية.\n\n٦) تقسيم الشبكة (Segmentation) بـ VLAN\nنفصل الأجهزة في شبكات منطقية: الموظفون، الضيوف، الكاميرات، الخوادم. وتمر الحركة بين الأقسام عبر الجدار وقواعده؛ فيُحدّ انتشار الهجوم.\n\n٧) VPN\nنفق مشفّر عبر الإنترنت:\n• Site-to-site: يربط فرع صحار بالمقر في مسقط.\n• Remote access: يتيح للموظف العمل من البيت بأمان.\n\n٨) نصائح عملية\n• وثّق سبب كل قاعدة وصاحب طلبها، وراجع القواعد دوريًا واحذف غير المستخدمة.\n• فعّل السجلات (Logs) وأرسلها إلى نظام SIEM.\n• احفظ نسخة احتياطية من الإعدادات قبل أي تغيير، ونفّذ التغيير بطلب تغيير معتمد.",
+   "quiz": [
+    {
+     "q": "ما المبدأ الأكثر أمانًا عند إعداد قواعد جدار الحماية؟",
+     "o": [
+      "السماح بكل شيء ثم منع ما يسبب مشكلة",
+      "منع كل شيء افتراضيًا والسماح فقط بما تحتاجه الأعمال",
+      "فتح جميع المنافذ للخوادم الداخلية",
+      "حذف السجلات لتسريع الجهاز"
+     ],
+     "a": 1,
+     "x": "المنع الافتراضي (Default deny) مع السماح بالحد الأدنى يقلل الثغرات المفتوحة.",
+     "en": {
+      "q": "What is the safest principle when configuring firewall rules?",
+      "o": [
+       "Allow everything, then block what causes problems",
+       "Deny everything by default and allow only what the business needs",
+       "Open all ports to internal servers",
+       "Delete logs to speed up the device"
+      ],
+      "x": "Default deny with minimum allowed traffic reduces open gaps."
+     }
+    },
+    {
+     "q": "ما الذي يميز جدار الحماية من الجيل التالي (NGFW) عن الجدار التقليدي؟",
+     "o": [
+      "يعمل بدون قواعد",
+      "يتعرف على التطبيقات والمستخدمين ويضم منع التسلل",
+      "يقرر بناءً على المنفذ فقط",
+      "يستبدل الحاجة إلى كلمات المرور"
+     ],
+     "a": 1,
+     "x": "NGFW يضيف التحكم بالتطبيقات ومعرفة هوية المستخدم ومنع التسلل IPS إلى الفحص التقليدي للعناوين والمنافذ وحالة الاتصال.",
+     "en": {
+      "q": "What distinguishes a next-generation firewall (NGFW) from a traditional firewall?",
+      "o": [
+       "It works without rules",
+       "It recognizes applications and users and includes intrusion prevention",
+       "It decides based on the port only",
+       "It replaces the need for passwords"
+      ],
+      "x": "An NGFW adds application control, user identity awareness and IPS to traditional address, port and connection-state inspection."
+     }
+    },
+    {
+     "q": "تريد الشركة أن تنشر موقعها الإلكتروني للجمهور دون تعريض الشبكة الداخلية للخطر. أين تضع خادم الموقع؟",
+     "o": [
+      "في شبكة الموظفين نفسها",
+      "في منطقة DMZ معزولة بجدار الحماية",
+      "في شبكة الضيوف اللاسلكية",
+      "على جهاز مدير تقنية المعلومات"
+     ],
+     "a": 1,
+     "x": "DMZ تعزل الخوادم العامة؛ فلو اختُرق الخادم يبقى الجدار حاجزًا أمام الشبكة الداخلية.",
+     "en": {
+      "q": "The company wants to publish its website to the public without putting the internal network at risk. Where should the web server go?",
+      "o": [
+       "In the same staff network",
+       "In a DMZ isolated by the firewall",
+       "In the guest Wi-Fi network",
+       "On the IT manager's computer"
+      ],
+      "x": "A DMZ isolates public servers; if a server is compromised, the firewall still stands between it and the internal network."
+     }
+    }
+   ],
+   "interview": [
+    {
+     "q": "ما الفرق بين جدار الحماية Stateful وجدار الجيل التالي NGFW؟",
+     "a": "الجدار Stateful يقرر بناءً على العناوين والمنافذ وحالة الاتصال. أما NGFW فيضيف التعرف على التطبيقات والمستخدمين ومنع التسلل وفحص التهديدات، فيمكنني مثلًا السماح بتطبيق Teams ومنع تطبيقات أخرى على المنفذ نفسه.",
+     "en": {
+      "q": "What is the difference between a stateful firewall and an NGFW?",
+      "a": "A stateful firewall decides based on addresses, ports and connection state. An NGFW adds application and user awareness, intrusion prevention and threat inspection, so I can, for example, allow Teams and block other apps on the same port."
+     }
+    },
+    {
+     "q": "طلب منك قسم المبيعات فتح منفذ لنظام جديد. كيف تتعامل مع الطلب؟",
+     "a": "أطلب طلب تغيير موثقًا فيه المصدر والوجهة والمنفذ وسبب العمل وموافقة المسؤول. أفتح أضيق نطاق ممكن، وأحفظ نسخة من الإعدادات قبل التغيير، ثم أختبر وأوثق القاعدة وأضعها في المراجعة الدورية.",
+     "en": {
+      "q": "The sales department asks you to open a port for a new system. How do you handle it?",
+      "a": "I ask for a documented change request with source, destination, port, business reason and owner approval. I open the narrowest scope possible, back up the configuration first, then test, document the rule and add it to the periodic review."
+     }
+    },
+    {
+     "q": "لماذا نقسم الشبكة إلى VLANs؟",
+     "a": "لنفصل الموظفين والضيوف والكاميرات والخوادم، فلا ينتشر الهجوم أو العطل من قسم إلى آخر، وتمر الحركة بين الأقسام عبر قواعد الجدار. كما يسهل ذلك الإدارة وتحديد مصدر المشكلة.",
+     "en": {
+      "q": "Why do we segment the network into VLANs?",
+      "a": "To separate staff, guests, cameras and servers so an attack or fault does not spread from one segment to another, with traffic between segments passing through firewall rules. It also makes management and troubleshooting easier."
+     }
+    }
+   ],
+   "sources": [
+    {
+     "title": "What is a next-generation firewall (NGFW)? — Cisco",
+     "url": "https://www.cisco.com/c/en/us/products/security/firewalls/what-is-a-next-generation-firewall.html"
+    }
+   ]
   }
  ],
  "resources": [
@@ -4499,6 +4715,11 @@
    "date": "2026-12-19",
    "text": "الخوف من المقابلة يجعلنا نؤجل التقديم نفسه. التدريب بصوت عالٍ ولو أمام المرآة يحوّل الخوف إلى ثقة، ومن جرّب الجواب مرة لا يتلعثم فيه.",
    "action": "اختر سؤال مقابلة واحدًا من درس اليوم، وسجّل إجابتك عليه صوتيًا في هاتفك خلال دقيقتين، ثم استمع لها وحسّن جملة واحدة."
+  },
+  {
+   "date": "2026-12-20",
+   "text": "الأحد بداية أسبوع العمل في عُمان، ومن يخطط لأسبوعه صباح الأحد لا يترك البحث عن عمل للمزاج. ثلاث مهام صغيرة مكتوبة أقوى من نية كبيرة في الذهن.",
+   "action": "اكتب الآن ثلاث مهام للبحث عن عمل هذا الأسبوع (تقديم واحد، رسالة تواصل واحدة، تحسين واحد في السيرة)، وضع لكل مهمة يومًا محددًا في تقويم هاتفك."
   }
  ]
 }

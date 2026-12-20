@@ -1,7 +1,22 @@
 {
-  "updatedAt": "2026-12-19T07:12:04Z",
+  "updatedAt": "2026-12-20T02:59:10Z",
   "note": "تُحدَّث تلقائيًا من مهام Claude المجدولة",
   "jobs": [
+    {
+      "id": "in-hilton-csm-leisure-20261217",
+      "title": "مدير مبيعات المجموعة – قطاع الترفيه (Cluster Sales Manager – Leisure)",
+      "company": "هيلتون (Hilton)",
+      "location": "مسقط",
+      "field": "sales",
+      "source": "Indeed",
+      "postedAt": "2026-12-17",
+      "deadline": "",
+      "url": "https://to.indeed.com/aagggc76hgr8",
+      "applyEmail": "",
+      "howToApply": "قدّم من صفحة الإعلان",
+      "description": "تطوير مبيعات الترفيه لمجموعة فنادق هيلتون مع وكلاء السفر ومنظمي الرحلات والتفاوض على العقود. يتطلب 3–5 سنوات في مبيعات الفنادق أو السفر، وإجادة الألمانية أو الفرنسية مع الإنجليزية، ورخصة قيادة.",
+      "foundAt": "2026-12-20"
+    },
     {
       "id": "ol-8221850",
       "title": "مشرف مبيعات – قطاع الهايبر ماركت (Sales Supervisor – Hypermarkets)",
