@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-20T02:59:10Z",
+ "updatedAt": "2026-12-21T03:00:23Z",
  "lessons": [
   {
    "id": "it-001",
@@ -4608,6 +4608,230 @@
      "url": "https://www.cisco.com/c/en/us/products/security/firewalls/what-is-a-next-generation-firewall.html"
     }
    ]
+  },
+  {
+   "id": "en-20261221",
+   "date": "2026-12-21",
+   "track": "en",
+   "level": "B1-B2",
+   "topic": "Relative clauses",
+   "title": "وصف المنتجات والأنظمة بجمل الصلة: who / which / that / whose / where وجمل الصلة غير المحددة بالفواصل",
+   "summary": "كيف تصف منتجًا أو نظامًا أو عميلًا في جملة واحدة واضحة: The server which… / The client who… / Our Sohar branch, where…",
+   "simple": "جملة الصلة تشبه «الذي/التي» في العربية: تضيف وصفًا لاسم دون أن تبدأ جملة جديدة. بدل أن تقول لمديرك في مسقط: «We have a client. He wants a demo.» تقول: «We have a client who wants a demo.» وإذا كانت المعلومة إضافية فقط تضعها بين فاصلتين: «Our CRM, which we installed last year, is very fast.»",
+   "body": "١) جملة الصلة المحددة (Defining) — تحدد أي شخص أو شيء نقصد، بلا فواصل:\n• who للأشخاص: The engineer who fixed the server is on leave.\n• which أو that للأشياء: The laptop which/that I ordered hasn't arrived.\n• يمكن حذف الضمير إذا كان مفعولًا به: The quote (that) we sent yesterday is valid for 30 days.\n\n٢) جملة الصلة غير المحددة (Non-defining) — معلومة إضافية غير ضرورية لفهم المقصود:\n• تُفصل بفواصل: Mr Salim, who manages procurement, will join the call.\n• تبدأ دائمًا بضمير: who أو which أو whose أو when أو where — ولا نستخدم that.\n• لا يُحذف الضمير فيها.\n\n٣) whose للملكية (شخص أو شيء يملك شيئًا):\n• We met a client whose network is very old.\n• Al Noor Trading, whose contract ends in March, wants a new offer.\n\n٤) where و when للمكان والزمان:\n• Our Sohar branch, where we keep the spare parts, opens at 8.\n• I'll call you on Sunday, when the manager is back.\n\n٥) عبارات مفيدة في المبيعات والدعم:\n• This is the model which saves the most power.\n• We need someone who can support users in Arabic and English.\n• The ticket that you opened last week is now closed.\n\n٦) أخطاء شائعة عند المتحدث بالعربية:\n✗ The client who he called me… → ✓ The client who called me…\n(لا نكرر الضمير بعد who/which كما نفعل أحيانًا في العربية)\n✗ The server, that we bought in 2024, is slow. → ✓ The server, which we bought in 2024, is slow.\n✗ The man which called… → ✓ The man who called…\n✗ A company who’s network… → ✓ A company whose network…\n\n٧) نصيحة: في البريد الرسمي، جملة الصلة تجعل رسالتك أقصر وأوضح: بدل جملتين قصيرتين متقطعتين، اكتب جملة واحدة مترابطة.",
+   "quiz": [
+    {
+     "q": "Choose the correct sentence:",
+     "o": [
+      "The client who he called me wants a discount.",
+      "The client who called me wants a discount.",
+      "The client which called me wants a discount.",
+      "The client whose called me wants a discount."
+     ],
+     "a": 1,
+     "x": "We use who for people and we don't repeat the subject pronoun (he) after it.",
+     "ar": {
+      "q": "اختر الجملة الصحيحة:",
+      "o": [
+       "The client who he called me wants a discount.",
+       "The client who called me wants a discount.",
+       "The client which called me wants a discount.",
+       "The client whose called me wants a discount."
+      ],
+      "x": "نستخدم who للأشخاص، ولا نكرر الضمير (he) بعدها."
+     }
+    },
+    {
+     "q": "Complete: Our CRM, ___ we installed last year, is very fast.",
+     "o": [
+      "that",
+      "which",
+      "who",
+      "whose"
+     ],
+     "a": 1,
+     "x": "This is extra information between commas (non-defining), so we use which, not that.",
+     "ar": {
+      "q": "أكمل: Our CRM, ___ we installed last year, is very fast.",
+      "o": [
+       "that",
+       "which",
+       "who",
+       "whose"
+      ],
+      "x": "المعلومة إضافية بين فاصلتين (جملة صلة غير محددة)، لذلك نستخدم which وليس that."
+     }
+    },
+    {
+     "q": "Complete: We met a company ___ network needs a full upgrade.",
+     "o": [
+      "who",
+      "which",
+      "whose",
+      "where"
+     ],
+     "a": 2,
+     "x": "whose shows possession: the company's network.",
+     "ar": {
+      "q": "أكمل: We met a company ___ network needs a full upgrade.",
+      "o": [
+       "who",
+       "which",
+       "whose",
+       "where"
+      ],
+      "x": "whose تدل على الملكية: شبكة الشركة."
+     }
+    }
+   ],
+   "interview": [
+    {
+     "q": "Describe a product or system you know well.",
+     "a": "I worked with a helpdesk system which tracks every user request. Each ticket has an owner who is responsible for it, and managers get a weekly report which shows open and closed tickets.",
+     "ar": {
+      "q": "صف منتجًا أو نظامًا تعرفه جيدًا.",
+      "a": "عملت على نظام مكتب مساعدة يتتبع كل طلب من المستخدمين. لكل تذكرة مسؤول يتابعها، ويحصل المديرون على تقرير أسبوعي يوضح التذاكر المفتوحة والمغلقة. (which للأشياء و who للأشخاص)."
+     }
+    },
+    {
+     "q": "What kind of team do you like to work in?",
+     "a": "I like a team where people share information early, and a manager who gives clear goals. In my last job, my team leader, who had ten years in sales, taught me a lot about negotiation.",
+     "ar": {
+      "q": "في أي نوع من الفرق تحب أن تعمل؟",
+      "a": "أحب فريقًا يشارك فيه الجميع المعلومات مبكرًا، ومديرًا يضع أهدافًا واضحة. في عملي السابق علّمني قائد فريقي، الذي كانت لديه عشر سنوات في المبيعات، الكثير عن التفاوض. (where للمكان، و who بين فاصلتين لمعلومة إضافية)."
+     }
+    },
+    {
+     "q": "Tell me about a customer you helped.",
+     "a": "I helped a customer whose backup had failed for a week. I found the job which was stopping, fixed the schedule and tested a restore, which gave the customer confidence again.",
+     "ar": {
+      "q": "حدّثني عن عميل ساعدته.",
+      "a": "ساعدت عميلًا كان النسخ الاحتياطي لديه متوقفًا منذ أسبوع. وجدت المهمة التي كانت تتوقف، وأصلحت الجدولة، واختبرت الاستعادة، فعادت ثقة العميل. (whose للملكية، و which للأشياء)."
+     }
+    }
+   ],
+   "sources": [
+    {
+     "title": "Relative clauses: non-defining relative clauses — British Council LearnEnglish",
+     "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/relative-clauses-non-defining-relative-clauses"
+    },
+    {
+     "title": "B1–B2 grammar — British Council LearnEnglish",
+     "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2"
+    }
+   ]
+  },
+  {
+   "id": "it-20261221",
+   "date": "2026-12-21",
+   "track": "it",
+   "level": "أساسي-متوسط",
+   "topic": "منع تسرب البيانات (DLP)",
+   "title": "منع تسرب البيانات (DLP) للمبتدئ: تصنيف البيانات، وتسميات الحساسية، وسياسات DLP في Microsoft Purview",
+   "summary": "مطلوبة في 2 من الوظائف الأخيرة (DLP): كيف تعرف بياناتك الحساسة، وتحميها، وتمنع خروجها بالخطأ من الشركة.",
+   "simple": "منع تسرب البيانات مثل موظف الأمن عند بوابة مخزن في صحار: يعرف أي البضائع ثمينة، ويوقف من يحاول إخراجها بلا إذن، أو ينبهه ويطلب منه سببًا. وفي تقنية المعلومات تتعرف أنظمة DLP على البيانات الحساسة مثل أرقام البطاقات وبيانات العملاء، ثم تنبّه الموظف أو تمنعه إذا حاول إرسالها بالبريد أو مشاركتها خارج الشركة.",
+   "body": "١) ما هو DLP؟\nمنع تسرب البيانات (Data Loss Prevention) مجموعة سياسات وأدوات تمنع خروج المعلومات الحساسة بالخطأ أو عمدًا: مثل البيانات المالية، وأرقام بطاقات الائتمان، والسجلات الصحية، وبيانات العملاء. في Microsoft Purview يُطبَّق DLP بتعريف سياسات DLP وتطبيقها.\n\n٢) ثلاث خطوات لحماية المعلومات (حسب Microsoft Purview):\n• اعرف بياناتك (Know your data): اكتشف البيانات الحساسة وصنّفها بأنواع المعلومات الحساسة (Sensitive Information Types) والمصنّفات القابلة للتدريب.\n• احمِ بياناتك (Protect your data): بتسميات الحساسية (Sensitivity labels) التي قد تضيف تشفيرًا وقيود وصول وعلامات مرئية، وتنتقل مع الملف داخل الشركة وخارجها.\n• امنع فقدان البيانات (Prevent data loss): بسياسات DLP التي تمنع المشاركة الزائدة غير المقصودة.\n\n٣) كيف تتعرف السياسة على البيانات الحساسة؟\nبتحليل عميق للمحتوى، لا مجرد بحث عن نص: كلمات مفتاحية، وتعابير نمطية (Regex)، والتحقق بالدوال، وقرب الكلمات من بعضها، وتعلّم الآلة. ويمكن أن يكون الشرط أيضًا أن الملف يحمل تسمية حساسية معينة.\n\n٤) أين تعمل السياسات؟\nبريد Exchange، ومواقع SharePoint، وحسابات OneDrive، ومحادثات Teams، وأجهزة Windows وmacOS، وتطبيقات السحابة عبر Defender for Cloud Apps، والمستودعات المحلية.\n\n٥) ماذا تفعل السياسة عند المطابقة؟\n• تُظهر للموظف تلميحًا (Policy tip) يشرح المخاطرة.\n• تمنع المشاركة مع السماح بالتجاوز بعد كتابة سبب (Block with override).\n• تمنع المشاركة تمامًا.\n• على الأجهزة: تدقيق أو منع نسخ ملف حساس إلى ذاكرة USB.\n• تُسجَّل الأنشطة المراقبة في سجل التدقيق.\n\n٦) كيف تُطبَّق في شركة؟\nخطط ← جهّز ← انشر. وعند النشر: صمّم السياسة، ثم شغّلها في وضع المحاكاة (Simulation mode) حيث لا تُطبَّق الإجراءات، ثم راقب النتائج وعدّلها، ثم فعّلها. البدء بالمنع مباشرة يعطّل أعمالًا مشروعة ويُغضب المستخدمين.\n\n٧) نصائح عملية\n• ابدأ بنوع واحد مهم (مثل أرقام البطاقات) قبل التوسع.\n• اشرك أصحاب الأعمال والقانونية في تحديد ما هو حساس.\n• درّب الموظفين؛ فالتلميح الواضح يغيّر السلوك أكثر من المنع الصامت.",
+   "quiz": [
+    {
+     "q": "ما الخطوة الصحيحة قبل تفعيل سياسة DLP بالمنع الكامل؟",
+     "o": [
+      "حذف سجل التدقيق",
+      "تشغيلها في وضع المحاكاة ومراقبة النتائج وتعديلها",
+      "إبلاغ العملاء فقط",
+      "تعطيل تسميات الحساسية"
+     ],
+     "a": 1,
+     "x": "توصي Microsoft بنشر السياسات في وضع المحاكاة وتقييم أثرها قبل الأوضاع الأكثر تشددًا، ولا تُطبَّق الإجراءات أثناء المحاكاة.",
+     "en": {
+      "q": "What is the right step before enabling a DLP policy in full block mode?",
+      "o": [
+       "Delete the audit log",
+       "Run it in simulation mode, monitor the results and fine-tune it",
+       "Inform customers only",
+       "Disable sensitivity labels"
+      ],
+      "x": "Microsoft recommends deploying policies in simulation mode and evaluating their impact before more restrictive modes; actions are not applied during simulation."
+     }
+    },
+    {
+     "q": "أي مما يلي يصف تسمية الحساسية (Sensitivity label)؟",
+     "o": [
+      "برنامج مكافحة فيروسات",
+      "تصنيف يرافق الملف ويمكن أن يضيف تشفيرًا وقيود وصول وعلامات مرئية",
+      "جدار حماية للشبكة",
+      "كلمة مرور للبريد"
+     ],
+     "a": 1,
+     "x": "تسميات الحساسية تحمي البيانات أثناء انتقالها داخل المؤسسة وخارجها، بالتشفير وقيود الوصول والعلامات المرئية.",
+     "en": {
+      "q": "Which of the following describes a sensitivity label?",
+      "o": [
+       "An antivirus program",
+       "A classification that travels with the file and can add encryption, access restrictions and visual markings",
+       "A network firewall",
+       "An email password"
+      ],
+      "x": "Sensitivity labels protect data as it travels inside and outside the organization, with encryption, access restrictions and visual markings."
+     }
+    },
+    {
+     "q": "موظف يحاول إرسال ملف فيه أرقام بطاقات عملاء إلى بريد خارجي، والسياسة مضبوطة على «منع مع السماح بالتجاوز». ماذا يحدث؟",
+     "o": [
+      "يُرسل الملف بلا أي تنبيه",
+      "يُحذف حساب الموظف",
+      "يُمنع الإرسال ويمكنه التجاوز بعد كتابة سبب يُسجَّل",
+      "يُغلق البريد للشركة كلها"
+     ],
+     "a": 2,
+     "x": "في وضع Block with override يرى الموظف تلميحًا، ويمكنه التجاوز مع تسجيل مبرره.",
+     "en": {
+      "q": "An employee tries to email a file with customer card numbers to an external address, and the policy is set to 'block with override'. What happens?",
+      "o": [
+       "The file is sent with no alert",
+       "The employee's account is deleted",
+       "Sending is blocked, but they can override it by giving a justification that is recorded",
+       "Email is shut down for the whole company"
+      ],
+      "x": "In block-with-override mode the user sees a policy tip and can override the block, with their justification captured."
+     }
+    }
+   ],
+   "interview": [
+    {
+     "q": "ما هو DLP ولماذا تحتاجه الشركة؟",
+     "a": "منع تسرب البيانات سياسات وأدوات تتعرف على المعلومات الحساسة مثل بيانات العملاء والبطاقات، وتنبه أو تمنع مشاركتها خارج الشركة. تحتاجه الشركة لحماية سمعتها والالتزام بمتطلبات حماية البيانات، ولتقليل الأخطاء البشرية مثل إرسال ملف لشخص خاطئ.",
+     "en": {
+      "q": "What is DLP and why does a company need it?",
+      "a": "Data loss prevention is a set of policies and tools that detect sensitive information, such as customer or card data, and warn or block when it is shared outside the company. It protects the company's reputation, supports data protection compliance and reduces human mistakes like emailing a file to the wrong person."
+     }
+    },
+    {
+     "q": "كيف تطبّق سياسة DLP جديدة دون تعطيل العمل؟",
+     "a": "أحدد مع أصحاب الأعمال نوع البيانات الأهم، ثم أشغّل السياسة في وضع المحاكاة وأراجع التطابقات والإنذارات الخاطئة وأعدّل الشروط. بعدها أبدأ بتلميحات للمستخدمين، ثم المنع مع التجاوز، ثم المنع الكامل للحالات الأخطر.",
+     "en": {
+      "q": "How would you roll out a new DLP policy without disrupting work?",
+      "a": "I'd agree with business owners on the most important data type, then run the policy in simulation mode, review matches and false positives and tune the conditions. Then I'd start with policy tips, move to block with override, and use full blocking only for the riskiest cases."
+     }
+    },
+    {
+     "q": "ما الفرق بين تسمية الحساسية وسياسة DLP؟",
+     "a": "تسمية الحساسية تصنّف الملف نفسه وقد تحميه بالتشفير والعلامات، وتبقى معه أينما ذهب. أما سياسة DLP فتراقب الأنشطة مثل الإرسال والمشاركة والنسخ إلى USB، ويمكن أن تستخدم التسمية شرطًا لتقرر التنبيه أو المنع.",
+     "en": {
+      "q": "What is the difference between a sensitivity label and a DLP policy?",
+      "a": "A sensitivity label classifies the file itself and can protect it with encryption and markings wherever it goes. A DLP policy monitors activities like sending, sharing or copying to USB, and it can use the label as a condition to decide whether to warn or block."
+     }
+    }
+   ],
+   "sources": [
+    {
+     "title": "Learn about data loss prevention — Microsoft Learn",
+     "url": "https://learn.microsoft.com/en-us/purview/dlp-learn-about-dlp"
+    },
+    {
+     "title": "Microsoft Purview Information Protection — Microsoft Learn",
+     "url": "https://learn.microsoft.com/en-us/purview/information-protection"
+    }
+   ]
   }
  ],
  "resources": [
@@ -4720,6 +4944,11 @@
    "date": "2026-12-20",
    "text": "الأحد بداية أسبوع العمل في عُمان، ومن يخطط لأسبوعه صباح الأحد لا يترك البحث عن عمل للمزاج. ثلاث مهام صغيرة مكتوبة أقوى من نية كبيرة في الذهن.",
    "action": "اكتب الآن ثلاث مهام للبحث عن عمل هذا الأسبوع (تقديم واحد، رسالة تواصل واحدة، تحسين واحد في السيرة)، وضع لكل مهمة يومًا محددًا في تقويم هاتفك."
+  },
+  {
+   "date": "2026-12-21",
+   "text": "لا تنتظر الوظيفة «المثالية» لتقدّم؛ الإعلان الذي يطابق 70% من خبرتك يستحق طلبًا اليوم، فأصحاب العمل نادرًا ما يجدون مرشحًا يطابق كل الشروط.",
+   "action": "اختر من وظائف اليوم وظيفة واحدة تطابق أغلب شروطها، واكتب في رسالة التقديم سطرًا عن الشرط الذي ينقصك وكيف تتعلمه بسرعة، ثم أرسل الطلب قبل نهاية اليوم."
   }
  ]
 }
