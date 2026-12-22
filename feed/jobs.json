@@ -1,7 +1,22 @@
 {
- "updatedAt": "2026-12-22T02:09:42Z",
+ "updatedAt": "2026-12-22T02:58:16Z",
  "note": "تُحدَّث تلقائيًا من مهام Claude المجدولة",
  "jobs": [
+  {
+   "id": "in-aasdrrrbvt7k",
+   "title": "تنفيذي مبيعات – للكفاءات المحلية (Sales Executive – Local Talents)",
+   "company": "منتجع كراون بلازا صلالة (Crowne Plaza Resort Salalah – IHG)",
+   "location": "صلالة، ظفار",
+   "field": "sales",
+   "source": "Indeed عُمان",
+   "postedAt": "2026-12-21",
+   "deadline": "",
+   "url": "https://to.indeed.com/aasdrrrbvt7k",
+   "applyEmail": "",
+   "howToApply": "قدّم من صفحة الإعلان (زر Apply)",
+   "description": "بكالوريوس أو دبلوم إدارة أعمال/ضيافة/تسويق، وخبرة 1–2 سنة في مبيعات الفنادق، وإجادة العربية والإنجليزية ومهارات تفاوض وMicrosoft Office.\nالمهام: جلب عملاء الشركات ووكالات السفر، وإعداد العروض والعقود، وتحقيق أهداف المبيعات.",
+   "foundAt": "2026-12-22"
+  },
   {
    "id": "in-aatzldshmqwx",
    "title": "مهندس اتصالات – المستوى الأول (Telecommunications Engineer Level I)",

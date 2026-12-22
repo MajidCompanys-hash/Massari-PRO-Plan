@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-21T03:00:23Z",
+ "updatedAt": "2026-12-22T02:58:16Z",
  "lessons": [
   {
    "id": "it-001",
@@ -4832,6 +4832,230 @@
      "url": "https://learn.microsoft.com/en-us/purview/information-protection"
     }
    ]
+  },
+  {
+   "id": "en-20261222",
+   "date": "2026-12-22",
+   "track": "en",
+   "level": "B1-B2",
+   "topic": "Reported speech and reporting verbs",
+   "title": "نقل كلام العميل أو المدير بالإنجليزية: Reported speech وأفعال النقل (said / told / advised / suggested)",
+   "summary": "كيف تنقل في بريد أو اجتماع ما قاله العميل أو المدير بدقة: The client said that… / He asked us to… / She suggested meeting…",
+   "simple": "الكلام المنقول هو أن تخبر شخصًا بما قاله شخص آخر، مثل أن تقول لمديرك في مسقط: «العميل قال إنه يحتاج العرض غدًا». بالإنجليزية نرجع الفعل خطوة إلى الماضي عادة: «I need the quote» تصبح «He said that he needed the quote». وبدل تكرار said دائمًا نستخدم أفعالًا أدق مثل advised وpromised وsuggested.",
+   "body": "١) القاعدة الأساسية: الرجوع خطوة إلى الماضي (Backshift)\nعندما يكون فعل النقل في الماضي (said / told) نرجع زمن الكلام الأصلي خطوة:\n• present simple ← past simple: \"I need a discount.\" → He said that he needed a discount.\n• present continuous ← past continuous: \"We're testing the server.\" → They said they were testing the server.\n• present perfect ← past perfect: \"I've sent the invoice.\" → She said she had sent the invoice.\n• past simple ← past perfect عادة: \"The link failed at 9.\" → He told me the link had failed at 9.\n• past perfect لا يتغير.\n\n٢) متى لا نغيّر الزمن؟\nإذا كانت المعلومة ما زالت صحيحة الآن: \"Our office is in Sohar.\" → She told me their office is in Sohar.\n\n٣) said أم told؟\n• say بلا مفعول: He said (that) the price was high.\n• tell مع شخص: He told me (that) the price was high.\n✗ He said me… ✓ He told me…\n\n٤) تغيّر الضمائر وكلمات الزمان والمكان\n• I ← he/she، my ← his/her.\n• now ← then، today ← that day، tomorrow ← the next day، yesterday ← the day before، ago ← before، this ← that.\n\n٥) أفعال النقل (Reporting verbs) — أدق من said:\n• فعل + to-infinitive: agree, decide, offer, promise, refuse.\n  The supplier promised to deliver by Thursday.\n• فعل + شخص + to-infinitive: tell, advise, remind, warn, persuade, encourage, invite.\n  IT advised us not to open the attachment.\n  The manager reminded me to update the CRM.\n• فعل + ‑ing: suggest, admit, deny, apologise for, insist on.\n  The client suggested meeting on Sunday.\n  He apologised for sending the wrong file.\n\n٦) أخطاء شائعة\n✗ She suggested to meet. ✓ She suggested meeting. / She suggested that we meet.\n✗ He told that… ✓ He told me that… / He said that…\n✗ They advised to restart. ✓ They advised us to restart.\n\n٧) جملة جاهزة لبريد بعد اجتماع\n\"During the call, Mr Hamed said that they were happy with the demo. He asked us to send a revised quote and promised to reply by the end of the week.\"",
+   "quiz": [
+    {
+     "q": "Choose the correct sentence:",
+     "o": [
+      "He said me that the server was down.",
+      "He told me that the server was down.",
+      "He told that the server was down.",
+      "He said to me the server is down yesterday."
+     ],
+     "a": 1,
+     "x": "tell needs a person after it (told me); say is used without a person (He said that…).",
+     "ar": {
+      "q": "اختر الجملة الصحيحة:",
+      "o": [
+       "He said me that the server was down.",
+       "He told me that the server was down.",
+       "He told that the server was down.",
+       "He said to me the server is down yesterday."
+      ],
+      "x": "الفعل tell يحتاج شخصًا بعده (told me)، أما say فيُستخدم بلا شخص (He said that…)."
+     }
+    },
+    {
+     "q": "The client said: \"I have received the contract.\" Report it correctly:",
+     "o": [
+      "The client said he has receive the contract.",
+      "The client said he receives the contract.",
+      "The client said he had received the contract.",
+      "The client said he was receive the contract."
+     ],
+     "a": 2,
+     "x": "Present perfect (have received) usually moves back to past perfect (had received) after said.",
+     "ar": {
+      "q": "قال العميل: \"I have received the contract.\" انقلها بشكل صحيح:",
+      "o": [
+       "The client said he has receive the contract.",
+       "The client said he receives the contract.",
+       "The client said he had received the contract.",
+       "The client said he was receive the contract."
+      ],
+      "x": "المضارع التام (have received) يرجع عادة إلى الماضي التام (had received) بعد said."
+     }
+    },
+    {
+     "q": "Choose the correct sentence:",
+     "o": [
+      "The manager suggested to call the client.",
+      "The manager suggested calling the client.",
+      "The manager suggested us to call the client.",
+      "The manager suggested call the client."
+     ],
+     "a": 1,
+     "x": "suggest is followed by -ing (suggested calling) or a that-clause (suggested that we call), not by a to-infinitive.",
+     "ar": {
+      "q": "اختر الجملة الصحيحة:",
+      "o": [
+       "The manager suggested to call the client.",
+       "The manager suggested calling the client.",
+       "The manager suggested us to call the client.",
+       "The manager suggested call the client."
+      ],
+      "x": "يأتي بعد suggest فعل بـ ‑ing (suggested calling) أو جملة that (suggested that we call)، ولا يأتي بعده to + فعل."
+     }
+    }
+   ],
+   "interview": [
+    {
+     "q": "Tell me about a time you received difficult feedback from a customer.",
+     "a": "A customer told me that our delivery had been late twice. I apologised for the delay and promised to share a tracking update every day. My manager advised me to offer a small discount, and the customer agreed to continue with us.",
+     "ar": {
+      "q": "حدثني عن موقف تلقيت فيه ملاحظات صعبة من عميل.",
+      "a": "أخبرني عميل أن التوصيل تأخر مرتين. اعتذرت عن التأخير ووعدته بإرسال تحديث يومي عن الشحنة. ونصحني مديري بتقديم خصم بسيط، فوافق العميل على الاستمرار معنا. (لاحظ: told me that… had been / apologised for / promised to / advised me to / agreed to)."
+     }
+    },
+    {
+     "q": "How do you report the results of a client meeting to your manager?",
+     "a": "I send a short email the same day. I write what the client said, what they asked us to do and the deadline. For example: 'The client said they were happy with the demo and asked us to send a revised quote by Thursday.'",
+     "ar": {
+      "q": "كيف تنقل نتائج اجتماع مع عميل إلى مديرك؟",
+      "a": "أرسل بريدًا قصيرًا في اليوم نفسه، أكتب فيه ما قاله العميل وما طلب منا فعله والموعد النهائي. مثلًا: «قال العميل إنه راضٍ عن العرض التجريبي وطلب منا إرسال عرض سعر معدّل قبل الخميس»."
+     }
+    },
+    {
+     "q": "What did your previous manager say about your work?",
+     "a": "She said that I was very reliable with deadlines. She also encouraged me to lead the weekly sales meeting, and she recommended me for a training course in negotiation.",
+     "ar": {
+      "q": "ماذا قال مديرك السابق عن عملك؟",
+      "a": "قالت إنني ملتزم جدًا بالمواعيد النهائية، وشجعتني على إدارة اجتماع المبيعات الأسبوعي، ورشحتني لدورة تدريبية في التفاوض. (said that I was / encouraged me to)."
+     }
+    }
+   ],
+   "sources": [
+    {
+     "title": "Reported speech: statements — British Council LearnEnglish",
+     "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/reported-speech-statements"
+    },
+    {
+     "title": "Reported speech: reporting verbs — British Council LearnEnglish",
+     "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/reported-speech-reporting-verbs"
+    }
+   ]
+  },
+  {
+   "id": "it-20261222",
+   "date": "2026-12-22",
+   "track": "it",
+   "level": "أساسي-متوسط",
+   "topic": "الألياف الضوئية وروابط الاتصالات",
+   "title": "الألياف الضوئية للمبتدئ: Single-mode وMulti-mode، والطول الموجي، ووحدات SFP، وتشخيص الرابط بقراءة Tx/Rx",
+   "summary": "ذُكرت الاتصالات في 6 من الوظائف الأخيرة: كيف تختار الليف والوحدة المناسبة، ولماذا لا يعمل الرابط، وكيف تقرأ قوة الإشارة على المحوّل.",
+   "simple": "الليف الضوئي أنبوب زجاجي رفيع جدًا ينقل البيانات على شكل ضوء. تخيّل طريقين: طريق داخلي ضيق في مسقط تمشي فيه سيارة واحدة مستقيمة فتصل بعيدًا (Single-mode)، وطريق أعرض تتزاحم فيه سيارات كثيرة بمسارات مختلفة فيصلح للمسافات القصيرة داخل المبنى (Multi-mode). وأشهر سبب لتعطل الرابط أن طرفيه غير متطابقين في نوع الليف أو الوحدة أو الطول الموجي.",
+   "body": "١) نوعا الليف الضوئي (حسب Cisco)\n• Single-mode (SMF): قلب صغير قطره النموذجي 9 ميكرون، ويعمل بأطوال موجية 1310 و1550 نانومتر بمصادر ليزر. عرض نطاق أعلى ومسافات أطول، ويُستخدم عادة للروابط التي تزيد على 1 كم (بين المباني والمدن ومحطات النفط والغاز).\n• Multi-mode (MMF): قلب أكبر قطره 50 أو 62.5 ميكرون، وطوله الموجي النموذجي 850 نانومتر. عرض نطاقه أقل بسبب تشتت الأنماط، فيُستخدم للروابط القصيرة (1 كم أو أقل) داخل المبنى ومركز البيانات.\n• درجات MMF: OM1 (62.5 ميكرون، كان يعمل بـ LED)، OM2 (50 ميكرون)، OM3 مصمم لليزر VCSEL، وOM4 لمسافات أطول من OM3.\n\n٢) وحدات الإرسال والاستقبال (Transceivers / SFP)\nالوحدة تحوّل الإشارة الكهربائية في المحوّل إلى ضوء. أمثلة من Cisco:\n• SFP-10G-SR وSFP-GE-S للألياف multi-mode.\n• SFP-10G-LR وGLC-LH-SMD للألياف single-mode.\nقاعدة ذهبية: الطرفان يجب أن يتطابقا في نوع الليف، والطول الموجي، والسرعة.\n\n٣) قائمة فحص عندما لا يعمل الرابط (من دليل Cisco لمحوّلات Catalyst 9000)\n• التوافق: هل الوحدة مدعومة؟ show interfaces transceiver supported-list\n• هوية الوحدة: show idprom interface <المنفذ> | include PID\n• السرعة: show interface <المنفذ> capabilities — يجب أن تتطابق على الطرفين.\n• نوع الليف: الوحدتان والكابل كلها MMF أو كلها SMF.\n• القطبية: منفذ الإرسال (Tx) في طرف يتصل بمنفذ الاستقبال (Rx) في الطرف الآخر.\n• الطول الموجي: show idprom interface <المنفذ> detail | include laser wave\n• نوع صقل الموصل (PC/UPC/APC): عدم التطابق قد يتلف الوحدة ويسبب أخطاء في الطبقة الأولى.\n\n٤) قراءة قوة الإشارة (DOM)\nالأمر show interfaces <المنفذ> transceiver detail يعرض قوة الإرسال Tx والاستقبال Rx بوحدة dBm، والحرارة والجهد والتيار مع حدود التحذير.\n• Rx منخفض: غالبًا مشكلة في الوحدة البعيدة أو الجهاز البعيد أو الكابل.\n• مشكلة في Tx: غالبًا في الوحدة المحلية أو المحوّل.\n• ملاحظة: ليست كل الوحدات تدعم DOM.\n\n٥) نصائح عملية\n• افحص الموصلات ونظّفها قبل استبدال أي قطعة؛ لدى Cisco دليل خاص بالفحص والتنظيف.\n• لا تنظر أبدًا داخل موصل أو وحدة تعمل؛ ضوء الليزر يؤذي العين.\n• وثّق نوع الليف والوحدة لكل رابط في سجل الأصول.",
+   "quiz": [
+    {
+     "q": "رابط بين مبنيين في منطقة صناعية يبعدان 8 كم. أي نوع ليف ووحدة أنسب؟",
+     "o": [
+      "Multi-mode مع SFP-10G-SR",
+      "Single-mode مع SFP-10G-LR",
+      "كابل نحاسي Cat6",
+      "Multi-mode OM1 مع LED"
+     ],
+     "a": 1,
+     "x": "حسب Cisco، الروابط الأطول من 1 كم تستخدم الألياف single-mode، وSFP-10G-LR وحدة single-mode، أما SR فهي للألياف multi-mode والمسافات القصيرة.",
+     "en": {
+      "q": "A link between two buildings in an industrial area is 8 km long. Which fiber type and module fit best?",
+      "o": [
+       "Multi-mode with SFP-10G-SR",
+       "Single-mode with SFP-10G-LR",
+       "Cat6 copper cable",
+       "Multi-mode OM1 with an LED"
+      ],
+      "x": "According to Cisco, links longer than 1 km use single-mode fiber; SFP-10G-LR is a single-mode module, while SR is for multi-mode fiber and short distances."
+     }
+    },
+    {
+     "q": "ما القطر النموذجي لقلب الليف single-mode؟",
+     "o": [
+      "9 ميكرون",
+      "50 ميكرون",
+      "62.5 ميكرون",
+      "125 ميكرون"
+     ],
+     "a": 0,
+     "x": "قلب الليف single-mode النموذجي 9 ميكرون، أما 50 و62.5 ميكرون فهي أقطار قلب الليف multi-mode.",
+     "en": {
+      "q": "What is the typical core diameter of single-mode fiber?",
+      "o": [
+       "9 microns",
+       "50 microns",
+       "62.5 microns",
+       "125 microns"
+      ],
+      "x": "Typical single-mode fiber has a 9-micron core; 50 and 62.5 microns are multi-mode core sizes."
+     }
+    },
+    {
+     "q": "أظهر الأمر show interfaces transceiver detail أن قوة الاستقبال Rx منخفضة جدًا، وقوة الإرسال Tx طبيعية. أين تبحث أولًا؟",
+     "o": [
+      "في كلمة مرور المحوّل",
+      "في الوحدة أو الجهاز في الطرف البعيد أو الكابل",
+      "في إعدادات DNS",
+      "في رخصة نظام التشغيل"
+     ],
+     "a": 1,
+     "x": "يوضح دليل Cisco أن انخفاض Rx يشير عادة إلى الوحدة البعيدة أو الجهاز البعيد أو الكابل، بينما مشاكل Tx تشير إلى الوحدة المحلية أو المحوّل.",
+     "en": {
+      "q": "show interfaces transceiver detail shows very low Rx power while Tx power is normal. Where do you look first?",
+      "o": [
+       "The switch password",
+       "The far-end module or device, or the cable",
+       "The DNS settings",
+       "The operating system licence"
+      ],
+      "x": "Cisco's guide explains that low Rx usually points to the far-end transceiver, the far-end device or the cable, while Tx issues point to the local transceiver or switch."
+     }
+    }
+   ],
+   "interview": [
+    {
+     "q": "ما الفرق بين الألياف single-mode وmulti-mode، ومتى تستخدم كلًا منهما؟",
+     "a": "Single-mode قلبه صغير (حوالي 9 ميكرون) ويعمل بالليزر على 1310 أو 1550 نانومتر، فيصلح للمسافات الطويلة فوق 1 كم. Multi-mode قلبه 50 أو 62.5 ميكرون ويعمل غالبًا على 850 نانومتر، وعرض نطاقه أقل، فيصلح للروابط القصيرة داخل المبنى ومركز البيانات.",
+     "en": {
+      "q": "What is the difference between single-mode and multi-mode fiber, and when do you use each?",
+      "a": "Single-mode has a small core (about 9 microns) and uses lasers at 1310 or 1550 nm, so it suits long links over 1 km. Multi-mode has a 50 or 62.5-micron core, usually runs at 850 nm and has lower bandwidth, so it suits short links inside a building or data center."
+     }
+    },
+    {
+     "q": "رابط ليفي بين محوّلين لا يعمل بعد التركيب. كيف تشخّص المشكلة؟",
+     "a": "أتأكد أن الوحدتين مدعومتان ومتطابقتان في نوع الليف والطول الموجي والسرعة، وأن القطبية صحيحة (Tx إلى Rx). ثم أقرأ قوة Tx وRx بالأمر show interfaces transceiver detail، وأفحص الموصلات وأنظفها قبل استبدال الكابل أو الوحدة.",
+     "en": {
+      "q": "A fiber link between two switches does not come up after installation. How do you troubleshoot it?",
+      "a": "I check that both modules are supported and match in fiber type, wavelength and speed, and that polarity is correct (Tx to Rx). Then I read Tx and Rx power with show interfaces transceiver detail, and inspect and clean the connectors before replacing the cable or module."
+     }
+    },
+    {
+     "q": "ما الاحتياطات التي تتخذها عند العمل على الألياف الضوئية؟",
+     "a": "لا أنظر أبدًا داخل موصل أو وحدة تعمل لأن ضوء الليزر يؤذي العين، وأستخدم الوحدات المتوافقة فقط، وأتأكد من تطابق نوع صقل الموصلات لأن عدم التطابق قد يتلف الوحدة. وأوثّق كل رابط بنوع الليف والوحدة.",
+     "en": {
+      "q": "What precautions do you take when working with fiber optics?",
+      "a": "I never look into an active connector or module because laser light can harm the eyes, I use only compatible modules, and I make sure connector polish types match because a mismatch can damage the transceiver. I also document each link's fiber and module type."
+     }
+    }
+   ],
+   "sources": [
+    {
+     "title": "Fiber Optics Part 2: Single-Mode Fiber vs. Multi-Mode Fiber — Cisco Blogs",
+     "url": "https://blogs.cisco.com/sp/fiberopticspt2singlemultifiber"
+    },
+    {
+     "title": "Troubleshoot Fiber Links on Catalyst 9000 Series Switches — Cisco",
+     "url": "https://www.cisco.com/c/en/us/support/docs/switches/catalyst-9200-switch-stack/222738-troubleshoot-fiber-links-on-catalyst-900.html"
+    }
+   ]
   }
  ],
  "resources": [
@@ -4949,6 +5173,11 @@
    "date": "2026-12-21",
    "text": "لا تنتظر الوظيفة «المثالية» لتقدّم؛ الإعلان الذي يطابق 70% من خبرتك يستحق طلبًا اليوم، فأصحاب العمل نادرًا ما يجدون مرشحًا يطابق كل الشروط.",
    "action": "اختر من وظائف اليوم وظيفة واحدة تطابق أغلب شروطها، واكتب في رسالة التقديم سطرًا عن الشرط الذي ينقصك وكيف تتعلمه بسرعة، ثم أرسل الطلب قبل نهاية اليوم."
+  },
+  {
+   "date": "2026-12-22",
+   "text": "التسويف يختبئ أحيانًا خلف «أنتظر ردهم». لا تجعل طلبًا أرسلته قبل أسبوع يوقف بحثك؛ أرسل متابعة قصيرة وتقدّم لوظيفة جديدة في اليوم نفسه، فالمبادر يملأ وقته بخطوات لا بالانتظار.",
+   "action": "افتح آخر وظيفة تقدّمت لها قبل أكثر من 5 أيام، وأرسل اليوم رسالة متابعة من ثلاثة أسطر تذكر فيها المسمى وتاريخ تقديمك، ثم قدّم لوظيفة واحدة جديدة من قائمة اليوم."
   }
  ]
 }
