@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22T02:58:16Z",
+ "updatedAt": "2026-12-23T02:58:56Z",
  "lessons": [
   {
    "id": "it-001",
@@ -5056,6 +5056,226 @@
      "url": "https://www.cisco.com/c/en/us/support/docs/switches/catalyst-9200-switch-stack/222738-troubleshoot-fiber-links-on-catalyst-900.html"
     }
    ]
+  },
+  {
+   "id": "en-20261223",
+   "date": "2026-12-23",
+   "track": "en",
+   "level": "B1-B2",
+   "topic": "Presentation signposting",
+   "title": "إنجليزية العروض التقديمية: افتتاح العرض وعبارات الانتقال (Signposting) والأسئلة والختام",
+   "summary": "عبارات جاهزة تقود بها الحضور في عرض منتج أو تقرير تقني: Today I'm going to… / Let's move on to… / To sum up… مع أشهر الأخطاء.",
+   "simple": "عبارات الانتقال في العرض مثل لافتات الطريق في مسقط: تخبر السائق أين هو وإلى أين سيذهب بعد قليل. عندما تقول للحضور «First… then… finally…» يعرفون خريطة العرض فلا يضيعون، حتى لو كانت إنجليزيتك بسيطة. والقاعدة المشهورة: قل ما ستقوله، ثم قله، ثم لخّص ما قلته.",
+   "body": "١) الافتتاح: عرّف بنفسك وبهدف العرض\n• Good morning, everyone. My name is Ahmed, and I'm the IT sales lead at…\n• Today I'm going to talk about our new backup solution.\n• The purpose of this presentation is to show you how it reduces downtime.\nنصيحة British Council: عرّف بنفسك في البداية، وإذا كانت الإنجليزية ليست لغتك الأولى فلا تعتذر عن ذلك.\n\n٢) خريطة العرض (Say what you're going to say)\n• I've divided my talk into three parts.\n• First, I'll look at the problem. Then, I'll show the solution. Finally, I'll talk about cost.\n• I'll be happy to answer your questions at the end.\n\n٣) الانتقال بين النقاط\n• Let's move on to the cost.\n• That brings me to my next point.\n• Now I'd like to turn to the timeline.\n• Going back to what I said earlier…\n\n٤) الإشارة إلى الشرائح والأرقام\n• As you can see on this slide, response time fell by half.\n• Let me draw your attention to this chart.\n• This figure shows the number of tickets per month.\n\n٥) الأسئلة\n• That's a good question. Let me explain.\n• I'm not sure about that, but I'll check and get back to you by email.\n• Does that answer your question?\n\n٦) الختام (Say what you've said)\n• To sum up, / In summary, the solution saves time and money.\n• So, the next step is to book a short demo. (دعوة إلى إجراء — Call to action)\n• Thank you for your time. Are there any questions?\n\nأخطاء شائعة وتصحيحها\n• ✗ I will talk you about… ← ✓ I'm going to talk to you about… / I'll tell you about…\n• ✗ Let's move to next point. ← ✓ Let's move on to the next point.\n• ✗ As you see in the slide ← ✓ As you can see on this slide\n• ✗ In conclusion, I finish. ← ✓ To sum up, … Thank you for listening.\n• ✗ Sorry for my bad English. ← لا تعتذر؛ ابدأ مباشرة بثقة.",
+   "quiz": [
+    {
+     "q": "Choose the best phrase to start a new section of your presentation:",
+     "o": [
+      "Let's move to next point.",
+      "Let's move on to the next point.",
+      "Let's moving on the next point.",
+      "We move next point now."
+     ],
+     "a": 1,
+     "x": "The correct phrasal verb is move on to, and point needs the article: the next point.",
+     "ar": {
+      "q": "اختر أفضل عبارة لبدء قسم جديد في عرضك:",
+      "o": [
+       "Let's move to next point.",
+       "Let's move on to the next point.",
+       "Let's moving on the next point.",
+       "We move next point now."
+      ],
+      "x": "الفعل المركّب الصحيح هو move on to، وكلمة point تحتاج أداة التعريف: the next point."
+     }
+    },
+    {
+     "q": "A client asks a question you can't answer during the demo. What is the most professional reply?",
+     "o": [
+      "I don't know.",
+      "That's not my job.",
+      "I'm not sure about that, but I'll check and get back to you by email.",
+      "Please don't ask questions."
+     ],
+     "a": 2,
+     "x": "Be honest, promise a follow-up and say how you will reply; this keeps trust with the client.",
+     "ar": {
+      "q": "سألك عميل سؤالًا لا تعرف جوابه أثناء العرض التجريبي. ما أكثر رد احترافي؟",
+      "o": [
+       "I don't know.",
+       "That's not my job.",
+       "I'm not sure about that, but I'll check and get back to you by email.",
+       "Please don't ask questions."
+      ],
+      "x": "كن صادقًا، وعِد بالمتابعة، واذكر طريقة الرد؛ هذا يحافظ على ثقة العميل."
+     }
+    },
+    {
+     "q": "Which sentence correctly refers to a slide?",
+     "o": [
+      "As you see in the slide, sales grew.",
+      "As you can see on this slide, sales grew.",
+      "Like you watch at this slide, sales grew.",
+      "As you can saw on this slide, sales grew."
+     ],
+     "a": 1,
+     "x": "We say on this slide, and can is followed by the base verb: can see.",
+     "ar": {
+      "q": "أي جملة تشير إلى الشريحة بشكل صحيح؟",
+      "o": [
+       "As you see in the slide, sales grew.",
+       "As you can see on this slide, sales grew.",
+       "Like you watch at this slide, sales grew.",
+       "As you can saw on this slide, sales grew."
+      ],
+      "x": "نقول on this slide، وبعد can يأتي الفعل في صورته الأساسية: can see."
+     }
+    }
+   ],
+   "interview": [
+    {
+     "q": "Can you give us a two-minute presentation about yourself?",
+     "a": "Sure. I've divided it into three parts. First, my background: I've worked in IT support and sales in Muscat. Then, my key achievement: I helped a client reduce downtime. Finally, why I'm interested in this role. To sum up, I bring both technical and customer skills.",
+     "ar": {
+      "q": "هل يمكنك أن تقدّم لنا عرضًا عن نفسك في دقيقتين؟",
+      "a": "بالتأكيد. قسّمته إلى ثلاثة أجزاء: أولًا خلفيتي، فقد عملت في الدعم الفني والمبيعات في مسقط. ثانيًا أهم إنجاز لي، إذ ساعدت عميلًا على تقليل توقف أنظمته. وأخيرًا سبب اهتمامي بهذه الوظيفة. باختصار، أجمع بين المهارة التقنية ومهارة التعامل مع العملاء."
+     }
+    },
+    {
+     "q": "How do you present a technical solution to a non-technical client?",
+     "a": "I start with the client's problem, not the technology. I use simple words, one idea per slide and clear signposts like 'First' and 'Next'. I end with a short summary and a clear next step, such as a demo.",
+     "ar": {
+      "q": "كيف تعرض حلًا تقنيًا على عميل غير تقني؟",
+      "a": "أبدأ بمشكلة العميل لا بالتقنية، وأستخدم كلمات بسيطة وفكرة واحدة في كل شريحة وعبارات انتقال واضحة مثل First وNext، ثم أختم بملخص قصير وخطوة تالية واضحة مثل عرض تجريبي."
+     }
+    },
+    {
+     "q": "What do you do if someone interrupts your presentation with questions?",
+     "a": "I thank them and, if the question fits later, I say: 'Good question. I'll cover that in a moment' or 'I'll be happy to take questions at the end.' I write it down so I don't forget to answer it.",
+     "ar": {
+      "q": "ماذا تفعل إذا قاطعك أحد بأسئلة أثناء العرض؟",
+      "a": "أشكره، وإذا كان السؤال يناسب جزءًا لاحقًا أقول: «سؤال جيد، سأتناوله بعد قليل» أو «يسعدني تلقي الأسئلة في النهاية»، وأدوّنه حتى لا أنسى الإجابة عنه."
+     }
+    }
+   ],
+   "sources": [
+    {
+     "title": "British Council English Online – How to Ace Your Business Presentation in English",
+     "url": "https://englishonline.britishcouncil.org/blog/articles/how-to-ace-your-business-presentation-in-english"
+    }
+   ]
+  },
+  {
+   "id": "it-20261223",
+   "date": "2026-12-23",
+   "track": "it",
+   "level": "أساسي-متوسط",
+   "topic": "إدارة الهوية والوصول (IAM) والوصول المميّز (PAM)",
+   "title": "إدارة الهوية والوصول للمبتدئ: AuthN وAuthZ وMFA وSSO، وإدارة الوصول المميّز بمثال Microsoft Entra PIM",
+   "summary": "الأمن السيبراني مطلوب في 18 من الوظائف الأخيرة، ومنها وظيفة مهندس إدارة الوصول المميّز (PAM): الفرق بين التحقق والتفويض، ولماذا تُمنح صلاحيات المدير مؤقتًا فقط.",
+   "simple": "تخيّل فندقًا في مسقط: موظف الاستقبال يتأكد من هويتك ببطاقتك (هذا هو التحقق Authentication)، ثم يعطيك مفتاحًا يفتح غرفتك فقط لا كل الغرف (هذا هو التفويض Authorization). أما مفتاح «الماستر» الذي يفتح كل الغرف فلا يُعطى لأي موظف بشكل دائم، بل عند الحاجة ولوقت محدد مع تسجيل من أخذه؛ وهذه فكرة إدارة الوصول المميّز (PAM).",
+   "body": "١) ما إدارة الهوية والوصول (IAM)؟\nحسب Microsoft Learn، تضمن IAM أن الأشخاص والأجهزة والبرامج المناسبين يصلون إلى الموارد المناسبة في الوقت المناسب.\n• الهوية الرقمية: مجموعة معرّفات أو خصائص فريدة تمثل شخصًا أو جهازًا أو برنامجًا في النظام. وأنواعها: بشرية، وأحمال عمل (workload)، وأجهزة، ووكلاء (agents).\n\n٢) التحقق والتفويض: عمليتان منفصلتان\n• التحقق (Authentication / AuthN): يطلب بيانات اعتماد ليثبت أنك من تدّعي أنك هو.\n• التفويض (Authorization / AuthZ): يحدد هل لديك إذن بالوصول إلى مورد معيّن.\nالترتيب دائمًا: أولًا من أنت؟ ثم ماذا يحق لك؟\n\n٣) مصطلحات أساسية\n• MFA (المصادقة متعددة العوامل): تطلب أكثر من دليل: شيء تعرفه (كلمة مرور)، أو تملكه (هاتف)، أو هو جزء منك (بصمة).\n• SSO (تسجيل الدخول الموحد): تسجّل الدخول مرة واحدة ثم تصل إلى أنظمة متعددة تعتمد الهوية نفسها.\n• مزوّد الهوية (Identity Provider): ينشئ معلومات الهوية ويديرها ويقدم خدمات التحقق والتفويض والتدقيق، مثل Microsoft Entra.\n• التوفير وإلغاء التوفير (Provisioning / Deprovisioning): إنشاء الحساب عند التعيين وإيقافه فور مغادرة الموظف.\n• مبدأ أقل صلاحية (Least privilege): امنح كل مستخدم أقل صلاحية تكفي لعمله فقط.\n\n٤) الوصول المميّز (PAM) بمثال Microsoft Entra PIM\nحسابات المدير (Admin) هي الهدف الأول للمهاجمين، لذلك تُدار بطريقة خاصة. تذكر Microsoft أن خدمة PIM تتيح:\n• صلاحية «في الوقت المناسب» (Just-in-time) بدل الصلاحية الدائمة.\n• صلاحية محددة بتاريخ بداية ونهاية.\n• اشتراط موافقة لتفعيل الدور المميّز.\n• فرض MFA عند تفعيل أي دور.\n• كتابة مبرر (Justification) لسبب التفعيل.\n• إشعارات عند تفعيل الأدوار المميّزة.\n• مراجعات وصول (Access reviews) للتأكد أن المستخدم ما زال يحتاج الدور.\n• تنزيل سجل التدقيق للتدقيق الداخلي أو الخارجي.\n\n٥) مؤهَّل أم نشط؟\n• Eligible (مؤهَّل): يحتاج المستخدم إلى خطوة قبل استخدام الدور، مثل MFA أو مبرر أو موافقة.\n• Active (نشط): الصلاحية متاحة مباشرة دون أي خطوة.\nالممارسة الجيدة: اجعل أغلب المديرين «مؤهَّلين» لا «نشطين».\n\n٦) ملاحظات عملية\n• استخدام PIM يتطلب تراخيص.\n• راجع الحسابات المميّزة دوريًا، وأوقف حساب الموظف المغادر في يوم مغادرته.",
+   "quiz": [
+    {
+     "q": "موظف أدخل كلمة المرور الصحيحة، لكنه لا يستطيع فتح مجلد الرواتب. أي عملية منعته؟",
+     "o": [
+      "التحقق (Authentication)",
+      "التفويض (Authorization)",
+      "تسجيل الدخول الموحد (SSO)",
+      "إلغاء التوفير (Deprovisioning)"
+     ],
+     "a": 1,
+     "x": "نجح التحقق لأنه أثبت هويته بكلمة المرور، لكن التفويض قرر أنه لا يملك إذنًا بالوصول إلى هذا المورد.",
+     "en": {
+      "q": "An employee entered the correct password but cannot open the payroll folder. Which process blocked him?",
+      "o": [
+       "Authentication",
+       "Authorization",
+       "Single sign-on (SSO)",
+       "Deprovisioning"
+      ],
+      "x": "Authentication succeeded because he proved his identity with the password, but authorization decided he has no permission to access this resource."
+     }
+    },
+    {
+     "q": "في Microsoft Entra PIM، ما الفرق بين التعيين «المؤهَّل» (Eligible) و«النشط» (Active)؟",
+     "o": [
+      "المؤهَّل يحتاج خطوة مثل MFA أو موافقة قبل استخدام الدور، والنشط متاح مباشرة",
+      "المؤهَّل صلاحية أقل دائمًا من النشط",
+      "النشط يُستخدم للضيوف فقط",
+      "لا يوجد فرق في طريقة الاستخدام"
+     ],
+     "a": 0,
+     "x": "حسب Microsoft Learn، التعيين المؤهَّل يتطلب من المستخدم إجراءً لاستخدام الدور (مثل MFA أو مبرر أو موافقة)، أما النشط فلا يتطلب أي إجراء.",
+     "en": {
+      "q": "In Microsoft Entra PIM, what is the difference between an Eligible and an Active assignment?",
+      "o": [
+       "Eligible needs a step such as MFA or approval before using the role; Active is available immediately",
+       "Eligible always gives fewer permissions than Active",
+       "Active is used for guests only",
+       "There is no difference in how they are used"
+      ],
+      "x": "According to Microsoft Learn, an eligible assignment requires the user to perform an action to use the role (such as MFA, a justification or approval), while an active assignment requires no action."
+     }
+    },
+    {
+     "q": "أي مما يلي مثال على المصادقة متعددة العوامل (MFA)؟",
+     "o": [
+      "كلمتا مرور مختلفتان",
+      "كلمة مرور ثم رمز يصل إلى هاتف المستخدم",
+      "اسم المستخدم وكلمة المرور",
+      "تسجيل الدخول مرة واحدة لعدة أنظمة"
+     ],
+     "a": 1,
+     "x": "MFA تطلب أكثر من نوع دليل: كلمة المرور شيء تعرفه، والهاتف شيء تملكه. كلمتا المرور من النوع نفسه، والخيار الأخير يصف SSO.",
+     "en": {
+      "q": "Which of the following is an example of multifactor authentication (MFA)?",
+      "o": [
+       "Two different passwords",
+       "A password and then a code sent to the user's phone",
+       "A username and a password",
+       "Signing in once for several systems"
+      ],
+      "x": "MFA requires more than one type of evidence: a password is something you know and the phone is something you have. Two passwords are the same type, and the last option describes SSO."
+     }
+    }
+   ],
+   "interview": [
+    {
+     "q": "ما الفرق بين التحقق (Authentication) والتفويض (Authorization)؟",
+     "a": "التحقق يثبت هوية المستخدم أو الجهاز، مثل كلمة المرور مع MFA. والتفويض يأتي بعده ويحدد الموارد التي يحق له الوصول إليها حسب دوره وصلاحياته. هما عمليتان منفصلتان، ونجاح الأولى لا يعني منح كل الصلاحيات.",
+     "en": {
+      "q": "What is the difference between authentication and authorization?",
+      "a": "Authentication proves the identity of a user or device, for example a password plus MFA. Authorization comes next and decides which resources they can access based on their role and permissions. They are separate processes, and passing the first does not mean getting every permission."
+     }
+    },
+    {
+     "q": "كيف تحمي حسابات المديرين (Admin) في المؤسسة؟",
+     "a": "أطبّق مبدأ أقل صلاحية، وأجعل الأدوار المميّزة مؤهَّلة لا دائمة باستخدام أداة PAM مثل Entra PIM، مع صلاحية مؤقتة وMFA ومبرر وموافقة عند التفعيل. وأفعّل الإشعارات وأجري مراجعات وصول دورية وأحتفظ بسجل التدقيق.",
+     "en": {
+      "q": "How do you protect administrator accounts in an organization?",
+      "a": "I apply least privilege and make privileged roles eligible rather than permanent with a PAM tool such as Entra PIM, with time-bound access, MFA, justification and approval on activation. I also enable notifications, run regular access reviews and keep the audit history."
+     }
+    },
+    {
+     "q": "موظف غادر الشركة اليوم. ما الخطوات التي تتخذها في إدارة الهوية؟",
+     "a": "أوقف حسابه في اليوم نفسه (إلغاء التوفير)، وأزيل عضويته في المجموعات والأدوار المميّزة، وأنهي جلساته النشطة. ثم أراجع الحسابات المشتركة أو كلمات المرور التي كان يعرفها وأغيّرها، وأوثّق ما تم للتدقيق.",
+     "en": {
+      "q": "An employee left the company today. What identity steps do you take?",
+      "a": "I disable the account the same day (deprovisioning), remove group memberships and privileged roles, and end active sessions. Then I review and change any shared accounts or passwords he knew, and document the steps for audit."
+     }
+    }
+   ],
+   "sources": [
+    {
+     "title": "Microsoft Learn – Identity and access management (IAM) fundamental concepts",
+     "url": "https://learn.microsoft.com/en-au/Entra/fundamentals/identity-fundamental-concepts"
+    },
+    {
+     "title": "Microsoft Learn – What is Microsoft Entra Privileged Identity Management?",
+     "url": "https://learn.microsoft.com/entra/id-governance/privileged-identity-management/pim-configure"
+    }
+   ]
   }
  ],
  "resources": [
@@ -5178,6 +5398,11 @@
    "date": "2026-12-22",
    "text": "التسويف يختبئ أحيانًا خلف «أنتظر ردهم». لا تجعل طلبًا أرسلته قبل أسبوع يوقف بحثك؛ أرسل متابعة قصيرة وتقدّم لوظيفة جديدة في اليوم نفسه، فالمبادر يملأ وقته بخطوات لا بالانتظار.",
    "action": "افتح آخر وظيفة تقدّمت لها قبل أكثر من 5 أيام، وأرسل اليوم رسالة متابعة من ثلاثة أسطر تذكر فيها المسمى وتاريخ تقديمك، ثم قدّم لوظيفة واحدة جديدة من قائمة اليوم."
+  },
+  {
+   "date": "2026-12-23",
+   "text": "الخجل من طلب المساعدة نوع خفي من التسويف؛ كثير من الوظائف تُشغل بترشيح من موظف داخل الشركة قبل أن تنتشر. المبادر لا يكتفي بالإعلانات، بل يسأل من يعرفهم مباشرة.",
+   "action": "اختر زميلًا أو مديرًا سابقًا يعمل اليوم في شركة تقنية أو مبيعات، وأرسل له رسالة قصيرة تسأله فيها هل لديهم شواغر في مجالك وهل يمكنه ترشيحك، وأرفق سيرتك الذاتية."
   }
  ]
 }

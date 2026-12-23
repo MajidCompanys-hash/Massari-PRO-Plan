@@ -1,7 +1,22 @@
 {
- "updatedAt": "2026-12-23T02:09:57Z",
+ "updatedAt": "2026-12-23T02:58:56Z",
  "note": "تُحدَّث تلقائيًا من مهام Claude المجدولة",
  "jobs": [
+  {
+   "id": "in-talentconsultant-bdm-20261220",
+   "title": "مدير تطوير الأعمال – قطاع الإنشاءات والهندسة (Business Development Manager)",
+   "company": "Talent Consultant (لصالح شركة إنشاءات)",
+   "location": "مسقط، عُمان",
+   "field": "sales",
+   "source": "Indeed",
+   "postedAt": "2026-12-20",
+   "deadline": "",
+   "url": "https://to.indeed.com/aaypw7m7vy6m",
+   "applyEmail": "",
+   "howToApply": "قدّم من صفحة الإعلان على Indeed",
+   "description": "تطوير فرص ومشاريع جديدة في الإنشاءات والبنية التحتية، ومتابعة المناقصات والتفاوض على العقود وإعداد توقعات المبيعات.\nبكالوريوس هندسة مدنية أو إدارة أعمال، وخبرة 10 سنوات على الأقل في تطوير الأعمال بالسوق العُماني، وإجادة الإنجليزية.",
+   "foundAt": "2026-12-23"
+  },
   {
    "id": "in-omterra-lscm-20261221",
    "title": "مدير أول لحسابات العملاء في المبيعات – خدمات الغاز (Lead Sales Client Manager – Gas Services, Oman & Pakistan)",
