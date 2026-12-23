@@ -1,7 +1,22 @@
 {
- "updatedAt": "2026-12-22T07:06:39Z",
+ "updatedAt": "2026-12-23T02:09:57Z",
  "note": "تُحدَّث تلقائيًا من مهام Claude المجدولة",
  "jobs": [
+  {
+   "id": "in-omterra-lscm-20261221",
+   "title": "مدير أول لحسابات العملاء في المبيعات – خدمات الغاز (Lead Sales Client Manager – Gas Services, Oman & Pakistan)",
+   "company": "أومتيرا (Omterra)",
+   "location": "مسقط، عُمان",
+   "field": "sales",
+   "source": "Indeed",
+   "postedAt": "2026-12-21",
+   "deadline": "",
+   "url": "https://to.indeed.com/aafyy9mjnbss",
+   "applyEmail": "",
+   "howToApply": "التقديم عبر رابط الوظيفة في Indeed.",
+   "description": "قيادة فريق من 1–3 مديري حسابات ومسؤولية الطلبيات والإيرادات لحسابات رئيسية مثل OQ وPDO في عُمان وباكستان.\nخبرة 10+ سنوات في المبيعات أو القيادة التجارية بقطاع الطاقة/المعدات الصناعية، ويفضّل خلفية هندسية والعربية ميزة.",
+   "foundAt": "2026-12-23"
+  },
   {
    "id": "gt-667745",
    "title": "مهندس أمن شبكات أول (Senior Network Security Engineer)",
