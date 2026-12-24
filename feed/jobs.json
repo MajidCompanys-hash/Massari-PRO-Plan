@@ -1,7 +1,22 @@
 {
- "updatedAt": "2026-12-24T02:14:05Z",
+ "updatedAt": "2026-12-24T03:01:48Z",
  "note": "تُحدَّث تلقائيًا من مهام Claude المجدولة",
  "jobs": [
+  {
+   "id": "in-omterra-scm-20261223",
+   "title": "مدير مبيعات للعملاء – عُمان (Sales Client Manager, Oman)",
+   "company": "أومتيرا (Omterra)",
+   "location": "مسقط، عُمان",
+   "field": "sales",
+   "source": "Indeed",
+   "postedAt": "2026-12-23",
+   "deadline": "",
+   "url": "https://to.indeed.com/aavrt2rhfxcv",
+   "applyEmail": "",
+   "howToApply": "قدّم من صفحة الإعلان",
+   "description": "إدارة أهداف الطلبات (Order intake) وحسابات رئيسية مثل OQ وPDO وMarafiq وDaleel، مع ضبط خط المبيعات والتوقعات في CRM والالتزام بمعايير المناقصات.\nخبرة 10 سنوات فأكثر في مبيعات خدمات توربينات الغاز أو مجال قريب بالشرق الأوسط، وخلفية هندسية مفضلة، والإنجليزية بطلاقة والعربية ميزة.",
+   "foundAt": "2026-12-24"
+  },
   {
    "id": "ol-8222125",
    "title": "مدير تجاري (Commercial Manager)",

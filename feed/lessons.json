@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-23T02:58:56Z",
+ "updatedAt": "2026-12-24T03:01:48Z",
  "lessons": [
   {
    "id": "it-001",
@@ -5276,6 +5276,226 @@
      "url": "https://learn.microsoft.com/entra/id-governance/privileged-identity-management/pim-configure"
     }
    ]
+  },
+  {
+   "id": "en-20261224",
+   "date": "2026-12-24",
+   "track": "en",
+   "level": "B1-B2",
+   "topic": "Giving step-by-step instructions",
+   "title": "إعطاء التعليمات خطوة بخطوة بالإنجليزية: صيغة الأمر (Imperative) وكلمات الترتيب first / next / once / after that",
+   "summary": "كيف ترشد مستخدمًا أو عميلًا بالهاتف أو البريد لإعداد جهاز أو حل مشكلة: Click… / Don't… / First… then… مع أشهر الأخطاء.",
+   "simple": "إرشاد المستخدم بالهاتف يشبه وصف الطريق لضيف قادم إلى بيتك في السيب: «اخرج من الدوار الثاني، ثم انعطف يمينًا، وبعد المسجد توقف». جمل قصيرة تبدأ بالفعل، وكلمات ترتيب واضحة، وخطوة واحدة في كل مرة. بالإنجليزية نفس الفكرة: Click… then… after that…",
+   "body": "١) صيغة الأمر (Imperative)\nنبدأ الجملة بالفعل في صورته الأساسية، بلا فاعل:\n• Click the Start button.\n• Open the settings.\n• Restart your laptop.\nوللنفي نستخدم Don't + الفعل:\n• Don't turn off the computer during the update.\n• Don't share your password with anyone.\n\n٢) جعل الأمر مهذبًا\nمع العملاء والمديرين نلطّف صيغة الأمر:\n• Please click Save. / Click Save, please.\n• Could you restart the router, please?\n• Can you check if the cable is connected?\n\n٣) كلمات الترتيب (Sequencing)\n• First, … — أولًا\n• Then, … / Next, … — ثم / بعد ذلك\n• After that, … — بعد ذلك\n• Once it restarts, … — بمجرد أن يعيد التشغيل\n• Finally, … — أخيرًا\nمثال كامل:\nFirst, unplug the router. Wait for 30 seconds. Then, plug it back in. Once the lights turn green, try to open a website. Finally, tell me if it works.\n\n٤) التحقق من الفهم\n• Can you see the blue icon?\n• What does the screen show now?\n• Let me know when you're done.\n• Let's try it again. (Let's = لنفعل معًا)\n\n٥) أخطاء شائعة وتصحيحها\n• ✗ You click the button. ← ✓ Click the button.\n• ✗ Not turn off the PC. ← ✓ Don't turn off the PC.\n• ✗ Clicking on Save. ← ✓ Click Save.\n• ✗ After restart it, open Outlook. ← ✓ After you restart it, open Outlook.\n• ✗ Once it will restart, … ← ✓ Once it restarts, … (بعد once نستخدم المضارع للمستقبل)\n\n٦) نصيحة عملية\nأعطِ خطوة واحدة، وانتظر حتى ينفذها العميل، ثم أعطِ الخطوة التالية. والتعليمات المكتوبة بالبريد اجعلها قائمة مرقّمة.",
+   "quiz": [
+    {
+     "q": "Choose the correct instruction:",
+     "o": [
+      "Not unplug the cable.",
+      "Don't unplug the cable.",
+      "No unplug the cable.",
+      "You don't unplugging the cable."
+     ],
+     "a": 1,
+     "x": "The negative imperative is Don't + base verb.",
+     "ar": {
+      "q": "اختر التعليمة الصحيحة:",
+      "o": [
+       "Not unplug the cable.",
+       "Don't unplug the cable.",
+       "No unplug the cable.",
+       "You don't unplugging the cable."
+      ],
+      "x": "صيغة الأمر المنفية هي Don't + الفعل في صورته الأساسية."
+     }
+    },
+    {
+     "q": "Complete: \"Once the laptop ___, log in with your new password.\"",
+     "o": [
+      "will restart",
+      "restarts",
+      "restarting",
+      "is restart"
+     ],
+     "a": 1,
+     "x": "After once (like when), we use the present simple to talk about the future: once it restarts.",
+     "ar": {
+      "q": "أكمل: \"Once the laptop ___, log in with your new password.\"",
+      "o": [
+       "will restart",
+       "restarts",
+       "restarting",
+       "is restart"
+      ],
+      "x": "بعد once (مثل when) نستخدم المضارع البسيط للحديث عن المستقبل: once it restarts."
+     }
+    },
+    {
+     "q": "Which is the most polite way to ask a client to do something?",
+     "o": [
+      "Restart the printer now.",
+      "You must restart the printer.",
+      "Could you restart the printer, please?",
+      "Restart printer."
+     ],
+     "a": 2,
+     "x": "Could you … please? softens the instruction and sounds polite with clients.",
+     "ar": {
+      "q": "أي جملة هي الأكثر تهذيبًا لطلب شيء من عميل؟",
+      "o": [
+       "Restart the printer now.",
+       "You must restart the printer.",
+       "Could you restart the printer, please?",
+       "Restart printer."
+      ],
+      "x": "صيغة Could you … please? تلطّف الأمر وتبدو مهذبة مع العملاء."
+     }
+    }
+   ],
+   "interview": [
+    {
+     "q": "How would you guide a non-technical user to fix a problem over the phone?",
+     "a": "I stay calm and give one short step at a time, for example: First, click the Start button. Then I wait and check: What do you see now? I use simple words, no jargon, and at the end I confirm that everything works.",
+     "ar": {
+      "q": "كيف ترشد مستخدمًا غير تقني لحل مشكلة عبر الهاتف؟",
+      "a": "أبقى هادئًا وأعطي خطوة قصيرة واحدة في كل مرة، مثل: أولًا اضغط زر ابدأ. ثم أنتظر وأتحقق: ماذا ترى الآن؟ أستخدم كلمات بسيطة بلا مصطلحات، وفي النهاية أتأكد أن كل شيء يعمل."
+     }
+    },
+    {
+     "q": "Can you explain to us how to connect to the office Wi-Fi?",
+     "a": "Sure. First, click the Wi-Fi icon at the bottom of the screen. Next, choose the office network. Then, enter the password and click Connect. Once you're connected, open a website to check that it works.",
+     "ar": {
+      "q": "هل يمكنك أن تشرح لنا طريقة الاتصال بشبكة Wi-Fi في المكتب؟",
+      "a": "بالتأكيد. أولًا اضغط أيقونة Wi-Fi أسفل الشاشة. بعد ذلك اختر شبكة المكتب. ثم أدخل كلمة المرور واضغط اتصال. وبمجرد الاتصال افتح موقعًا للتأكد أنه يعمل."
+     }
+    },
+    {
+     "q": "How do you write instructions for customers by email?",
+     "a": "I use a short numbered list, one action in each line, starting with a verb such as Open or Click. I add a warning with Don't where needed, and I end with: Let me know if you need any help.",
+     "ar": {
+      "q": "كيف تكتب التعليمات للعملاء بالبريد الإلكتروني؟",
+      "a": "أستخدم قائمة مرقّمة قصيرة، فيها إجراء واحد في كل سطر يبدأ بفعل مثل Open أو Click، وأضيف تحذيرًا بـ Don't عند الحاجة، وأختم بعبارة: Let me know if you need any help."
+     }
+    }
+   ],
+   "sources": [
+    {
+     "title": "British Council LearnEnglish Kids – Grammar: imperatives",
+     "url": "https://learnenglishkids.britishcouncil.org/grammar-vocabulary/grammar-practice/imperatives"
+    },
+    {
+     "title": "British Council LearnEnglish – A phone call from a customer (B1 listening)",
+     "url": "https://learnenglish.britishcouncil.org/free-resources/listening/b1/phone-call-customer"
+    }
+   ]
+  },
+  {
+   "id": "it-20261224",
+   "date": "2026-12-24",
+   "track": "it",
+   "level": "أساسي",
+   "topic": "منهجية حل المشكلات في الدعم الفني",
+   "title": "منهجية حل المشكلات في الدعم الفني: خطوات CompTIA السبع من تحديد المشكلة إلى التوثيق",
+   "summary": "الدعم الفني مطلوب في 5 من الوظائف الأخيرة (IT Support Specialist / Officer / Technician): طريقة منظمة لحل أي عطل بدل التجربة العشوائية.",
+   "simple": "تخيّل ميكانيكيًا في ورشة بالمعبيلة: لا يغيّر قطع السيارة عشوائيًا، بل يسأل صاحبها متى بدأ الصوت، ثم يضع احتمالًا ويختبره، وبعد الإصلاح يجرّب السيارة ويكتب ما فعله في الفاتورة. هذا بالضبط ما تفعله في الدعم الفني: تسأل وتفترض وتختبر وتصلح وتتأكد وتوثّق.",
+   "body": "لماذا نحتاج منهجية؟\nالموظف الجديد في الدعم الفني يميل إلى تجربة الحلول عشوائيًا، فيضيع الوقت وقد يسبب عطلًا أكبر. تنشر CompTIA (الجهة المانحة لشهادة A+) منهجية من سبع خطوات بالترتيب:\n\n١) تحديد المشكلة (Identify the problem)\n• اسأل المستخدم: ماذا يحدث بالضبط؟ متى بدأ؟ هل تظهر رسالة خطأ؟\n• اعرف التغييرات الأخيرة: تحديث، أو برنامج جديد، أو نقل الجهاز.\n• لا تغيّر شيئًا قبل أن تفهم المشكلة جيدًا.\n\n٢) وضع نظرية للسبب المحتمل (Establish a theory of probable cause)\n• ابدأ بالبسيط ثم انتقل إلى المعقد: هل الكابل موصول؟ هل الجهاز يعمل؟\n• «شكّك في الواضح» (Question the obvious): من أشهر أخطاء المبتدئين تجاهل السبب البسيط.\n\n٣) اختبار النظرية لتحديد السبب (Test the theory)\n• إذا ثبتت النظرية انتقل إلى الخطوة التالية، وإذا لم تثبت ضع نظرية جديدة أو صعّد المشكلة.\n\n٤) وضع خطة عمل للحل وتحديد آثارها المحتملة (Plan of action)\n• فكّر: من سيتأثر بالحل؟ هل يحتاج إيقاف خدمة؟\n• خذ نسخة احتياطية من البيانات المعرّضة للخطر، وجهّز خطة تراجع (Rollback) إذا لم ينجح الإصلاح.\n• قد تحتاج موافقة زملاء أو مدير قبل التغيير.\n\n٥) تنفيذ الحل أو التصعيد عند الحاجة (Implement or escalate)\n• إذا كان الحل خارج صلاحياتك أو خبرتك فصعّده إلى المستوى الأعلى مع كل ما جمعته من معلومات.\n\n٦) التحقق من عمل النظام بالكامل وتطبيق إجراءات وقائية (Verify)\n• اطلب من المستخدم أن يجرّب بنفسه، وتأكد أن الإصلاح لم يكسر شيئًا آخر.\n• فكّر في منع تكرار المشكلة.\n\n٧) توثيق النتائج والإجراءات والدروس المستفادة (Document)\n• اكتب في التذكرة: الأعراض والسبب والحل. التوثيق يوفّر وقتك أنت وزملاءك عند تكرار المشكلة.\n\nمثال سريع من مكتب في مسقط\nموظفة تقول: «الإنترنت لا يعمل». تسأل: هل زملاؤك متأثرون؟ لا، هي وحدها. نظريتك: كابل الشبكة. تختبر فتجده مفصولًا من الجدار، فتعيد توصيله، وتطلب منها فتح موقع للتأكد، ثم تكتب في التذكرة السبب والحل.",
+   "quiz": [
+    {
+     "q": "ما الخطوة الأولى في منهجية CompTIA لحل المشكلات؟",
+     "o": [
+      "تنفيذ الحل",
+      "تحديد المشكلة",
+      "توثيق النتائج",
+      "إعادة تشغيل الجهاز"
+     ],
+     "a": 1,
+     "x": "تبدأ المنهجية بتحديد المشكلة: سؤال المستخدم ومعرفة التغييرات الأخيرة قبل تغيير أي شيء.",
+     "en": {
+      "q": "What is the first step in the CompTIA troubleshooting methodology?",
+      "o": [
+       "Implement the solution",
+       "Identify the problem",
+       "Document findings",
+       "Restart the computer"
+      ],
+      "x": "The methodology starts by identifying the problem: questioning the user and finding recent changes before changing anything."
+     }
+    },
+    {
+     "q": "اختبرت نظريتك فتبيّن أنها غير صحيحة. ماذا تفعل؟",
+     "o": [
+      "تنفّذ الحل على أي حال",
+      "تغلق التذكرة",
+      "تضع نظرية جديدة أو تصعّد المشكلة",
+      "تطلب من المستخدم شراء جهاز جديد"
+     ],
+     "a": 2,
+     "x": "إذا لم تثبت النظرية تعود لوضع نظرية جديدة، أو تصعّد المشكلة إذا كانت خارج خبرتك.",
+     "en": {
+      "q": "You tested your theory and it was wrong. What do you do?",
+      "o": [
+       "Implement the fix anyway",
+       "Close the ticket",
+       "Establish a new theory or escalate",
+       "Ask the user to buy a new computer"
+      ],
+      "x": "If the theory is not confirmed, you go back and establish a new theory, or escalate if the issue is beyond your expertise."
+     }
+    },
+    {
+     "q": "قبل تنفيذ إصلاح قد يعرّض بيانات المستخدم للخطر، ما الإجراء الصحيح؟",
+     "o": [
+      "أخذ نسخة احتياطية وتجهيز خطة تراجع",
+      "التنفيذ فورًا لتوفير الوقت",
+      "حذف الملفات القديمة أولًا",
+      "تجاهل الأمر لأن الإصلاح صغير"
+     ],
+     "a": 0,
+     "x": "في خطوة خطة العمل تأخذ نسخة احتياطية من البيانات المعرّضة للخطر وتجهّز خطة تراجع إذا لم ينجح الإصلاح.",
+     "en": {
+      "q": "Before applying a fix that may put the user's data at risk, what is the right action?",
+      "o": [
+       "Take a backup and prepare a rollback plan",
+       "Apply it immediately to save time",
+       "Delete old files first",
+       "Ignore it because the fix is small"
+      ],
+      "x": "In the plan-of-action step you back up data at risk and prepare a rollback plan in case the fix does not work."
+     }
+    }
+   ],
+   "interview": [
+    {
+     "q": "كيف تتعامل مع مستخدم يقول إن جهازه «لا يعمل»؟",
+     "a": "أبدأ بأسئلة محددة: ما الذي يحدث بالضبط، ومتى بدأ، وهل ظهرت رسالة خطأ، وهل تغيّر شيء مؤخرًا. ثم أبدأ بالأسباب البسيطة مثل الكهرباء والكابلات، وأختبر كل احتمال، وبعد الحل أتأكد معه وأوثّق في التذكرة.",
+     "en": {
+      "q": "How do you handle a user who says their computer is \"not working\"?",
+      "a": "I start with specific questions: what exactly happens, when it started, whether there is an error message and whether anything changed recently. Then I check simple causes like power and cables first, test each theory, and after the fix I confirm with the user and document it in the ticket."
+     }
+    },
+    {
+     "q": "متى تصعّد المشكلة إلى مستوى أعلى؟",
+     "a": "أصعّد عندما يكون الحل خارج صلاحياتي أو خبرتي، أو عندما لا تثبت نظرياتي بعد اختبارها، أو إذا كان التغيير يحتاج موافقة. وأرسل مع التصعيد كل ما جمعته: الأعراض والخطوات التي جربتها ونتائجها، حتى لا يبدأ الزميل من الصفر.",
+     "en": {
+      "q": "When do you escalate an issue to a higher level?",
+      "a": "I escalate when the fix is beyond my permissions or expertise, when my theories fail after testing, or when a change needs approval. I include everything I collected: symptoms, steps tried and results, so my colleague does not start from zero."
+     }
+    },
+    {
+     "q": "لماذا يهم التوثيق بعد حل المشكلة؟",
+     "a": "لأن المشكلة قد تتكرر، والتوثيق يجعل الحل التالي أسرع لي ولزملائي. كما يساعد في اكتشاف الأعطال المتكررة ومنعها، ويعطي الإدارة صورة واضحة عن العمل المنجز.",
+     "en": {
+      "q": "Why does documentation matter after solving a problem?",
+      "a": "Because the problem may happen again, and documentation makes the next fix faster for me and my colleagues. It also helps spot recurring faults and prevent them, and gives management a clear picture of the work done."
+     }
+    }
+   ],
+   "sources": [
+    {
+     "title": "CompTIA – Use a Troubleshooting Methodology for More Efficient IT Support",
+     "url": "https://www.comptia.org/en/blog/use-a-troubleshooting-methodology-for-more-efficient-it-support/"
+    }
+   ]
   }
  ],
  "resources": [
@@ -5403,6 +5623,11 @@
    "date": "2026-12-23",
    "text": "الخجل من طلب المساعدة نوع خفي من التسويف؛ كثير من الوظائف تُشغل بترشيح من موظف داخل الشركة قبل أن تنتشر. المبادر لا يكتفي بالإعلانات، بل يسأل من يعرفهم مباشرة.",
    "action": "اختر زميلًا أو مديرًا سابقًا يعمل اليوم في شركة تقنية أو مبيعات، وأرسل له رسالة قصيرة تسأله فيها هل لديهم شواغر في مجالك وهل يمكنه ترشيحك، وأرفق سيرتك الذاتية."
+  },
+  {
+   "date": "2026-12-24",
+   "text": "التسويف يزداد حين نقيس أنفسنا بمن سبقونا ونشعر أننا متأخرون. لا تقارن بدايتك بنهاية غيرك؛ قارن نفسك اليوم بنفسك أمس، وكل طلب ترسله يقرّبك خطوة.",
+   "action": "اكتب الآن ثلاث مهارات أو إنجازات حقيقية من عملك السابق في رأس سيرتك الذاتية (ملخص مهني من 3 أسطر)، ثم أرسلها مع طلب واحد على الأقل من وظائف اليوم."
   }
  ]
 }
