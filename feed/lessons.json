@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-24T03:01:48Z",
+ "updatedAt": "2026-12-25T03:01:08Z",
  "lessons": [
   {
    "id": "it-001",
@@ -5496,6 +5496,226 @@
      "url": "https://www.comptia.org/en/blog/use-a-troubleshooting-methodology-for-more-efficient-it-support/"
     }
    ]
+  },
+  {
+   "id": "en-20261225",
+   "date": "2026-12-25",
+   "track": "en",
+   "level": "B1",
+   "topic": "Gerunds and infinitives",
+   "title": "الفعل بعد الفعل بالإنجليزية: متى نقول avoid doing ومتى decide to do؟ وعبارة I look forward to hearing",
+   "summary": "أخطاء شائعة جدًا في الرسائل والمقابلات: اختيار ‎-ing أو to + الفعل بعد أفعال مثل suggest وplan وconsider.",
+   "simple": "في الإنجليزية، بعض الأفعال «تحب» أن يأتي بعدها فعل بـ ‎-ing، وبعضها يأتي بعدها to + الفعل. مثل أن تقول بالعربية «أنوي أن أقدّم» و«أفكر في التقديم»: كل فعل له صيغته. احفظ الأفعال الشائعة في العمل كمجموعتين، وتذكّر أن حروف الجر مثل in وabout وto في look forward to يأتي بعدها ‎-ing دائمًا.",
+   "body": "المجموعة الأولى: أفعال يتبعها ‎-ing\nأفعال شائعة: enjoy, avoid, consider, suggest, finish, mind, admit, practise, give up, miss, can't help, feel like.\n• We should avoid restarting the server during working hours.\n• I suggest checking the cables first.\n• Would you mind sending me the quotation?\n• Have you considered upgrading to Microsoft 365?\n\nالمجموعة الثانية: أفعال يتبعها to + الفعل\nأفعال شائعة: want, decide, plan, agree, hope, expect, offer, promise, refuse, prepare, choose, afford, ask, would like.\n• We plan to install the new firewall next week.\n• The client agreed to sign the contract.\n• I would like to apply for the IT Specialist position.\n• They refused to pay the late fee.\n\nأفعال تقبل الصيغتين\nlike وlove تقبلان ‎-ing وto + الفعل، وكلاهما صحيح:\n• I like working in a team. / I like to work in a team.\n\nبعد حرف الجر: ‎-ing دائمًا\n• I am interested in joining your sales team.\n• Thank you for considering my application.\n• I'm good at solving network problems.\n• I look forward to hearing from you. (هنا to حرف جر وليست جزءًا من المصدر)\n\nأخطاء شائعة وتصحيحها\n✗ I suggest to check the logs. ← ✓ I suggest checking the logs.\n✗ I look forward to hear from you. ← ✓ I look forward to hearing from you.\n✗ We decided installing the update. ← ✓ We decided to install the update.\n✗ I am interested to join. ← ✓ I am interested in joining.\n✗ Thank you for consider my CV. ← ✓ Thank you for considering my CV.\n\nنصيحة عملية\nاكتب جملتين عن عملك لكل فعل من الأفعال الأكثر استخدامًا: suggest, avoid, consider, plan, agree, would like. استخدمها في رسالة التقديم القادمة.",
+   "quiz": [
+    {
+     "q": "Choose the correct sentence:",
+     "o": [
+      "I suggest to restart the router.",
+      "I suggest restarting the router.",
+      "I suggest restart the router.",
+      "I suggest to restarting the router."
+     ],
+     "a": 1,
+     "x": "Suggest is followed by the -ing form.",
+     "ar": {
+      "q": "اختر الجملة الصحيحة:",
+      "o": [
+       "I suggest to restart the router.",
+       "I suggest restarting the router.",
+       "I suggest restart the router.",
+       "I suggest to restarting the router."
+      ],
+      "x": "الفعل suggest يأتي بعده الفعل بصيغة ‎-ing."
+     }
+    },
+    {
+     "q": "Complete the email ending: \"I look forward to ___ from you.\"",
+     "o": [
+      "hear",
+      "heard",
+      "hearing",
+      "be hear"
+     ],
+     "a": 2,
+     "x": "In look forward to, 'to' is a preposition, so it is followed by -ing.",
+     "ar": {
+      "q": "أكمل نهاية الرسالة: \"I look forward to ___ from you.\"",
+      "o": [
+       "hear",
+       "heard",
+       "hearing",
+       "be hear"
+      ],
+      "x": "في look forward to تكون to حرف جر، لذلك يأتي بعدها الفعل بصيغة ‎-ing."
+     }
+    },
+    {
+     "q": "Choose the correct sentence:",
+     "o": [
+      "The client agreed signing the contract.",
+      "The client agreed to sign the contract.",
+      "The client agreed sign the contract.",
+      "The client agreed to signing the contract."
+     ],
+     "a": 1,
+     "x": "Agree is followed by to + infinitive.",
+     "ar": {
+      "q": "اختر الجملة الصحيحة:",
+      "o": [
+       "The client agreed signing the contract.",
+       "The client agreed to sign the contract.",
+       "The client agreed sign the contract.",
+       "The client agreed to signing the contract."
+      ],
+      "x": "الفعل agree يأتي بعده to + الفعل في صورته الأساسية."
+     }
+    }
+   ],
+   "interview": [
+    {
+     "q": "Why are you interested in this position?",
+     "a": "I am interested in joining your team because I enjoy solving technical problems and working with customers. I would like to grow my skills in IT governance, and I hope to contribute from the first month.",
+     "ar": {
+      "q": "لماذا أنت مهتم بهذه الوظيفة؟",
+      "a": "أنا مهتم بالانضمام إلى فريقكم لأنني أستمتع بحل المشكلات التقنية والعمل مع العملاء. أرغب في تطوير مهاراتي في حوكمة تقنية المعلومات، وآمل أن أساهم من الشهر الأول."
+     }
+    },
+    {
+     "q": "How do you handle a customer who refuses to accept your price?",
+     "a": "I avoid arguing. I suggest reviewing the value together, and I offer to adjust the scope or payment terms if possible. Often the customer agrees to continue when the benefits are clear.",
+     "ar": {
+      "q": "كيف تتعامل مع عميل يرفض قبول السعر؟",
+      "a": "أتجنب الجدال. أقترح أن نراجع القيمة معًا، وأعرض تعديل نطاق العمل أو شروط الدفع إن أمكن. وغالبًا يوافق العميل على الاستمرار حين تتضح الفوائد."
+     }
+    },
+    {
+     "q": "What are your plans for the next two years?",
+     "a": "I plan to get an ITIL or ISO 27001 certification, and I expect to take more responsibility in projects. I'm also practising presenting in English to improve my communication.",
+     "ar": {
+      "q": "ما خططك للسنتين القادمتين؟",
+      "a": "أخطط للحصول على شهادة ITIL أو ISO 27001، وأتوقع أن أتحمّل مسؤولية أكبر في المشاريع. كما أتدرّب على العرض بالإنجليزية لتحسين تواصلي."
+     }
+    }
+   ],
+   "sources": [
+    {
+     "title": "British Council LearnEnglish – Verbs followed by '-ing' or infinitive",
+     "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2/verbs-followed-ing-or-infinitive"
+    }
+   ]
+  },
+  {
+   "id": "it-20261225",
+   "date": "2026-12-25",
+   "track": "it",
+   "level": "متوسط",
+   "topic": "إدارة مستوى الخدمة (SLA) والموردين",
+   "title": "إدارة مستوى الخدمة في ITIL 4: اتفاقيات SLA وOLA والعقود الداعمة، ومؤشرات القياس، و«تأثير البطيخة»",
+   "summary": "اتفاقيات مستوى الخدمة (SLA) مطلوبة في 4 من الوظائف الأخيرة مع إدارة الموردين: كيف تحوّل توقعات العميل إلى أهداف قابلة للقياس وتتابعها.",
+   "simple": "تخيّل أنك تطلب غداء الشركة من مطعم في الخوير: تتفقان أن يصل الطعام قبل الساعة 1 ظهرًا وساخنًا. هذا الاتفاق المكتوب هو SLA. لكن المطعم يعتمد على سائق توصيل من شركة أخرى، فإن لم يلتزم السائق فشل الوعد كله؛ لذلك يحتاج المطعم اتفاقًا مع السائق أيضًا. وإن وصل الطعام في الوقت لكنه بارد، فالتقرير «أخضر» والموظفون غير راضين!",
+   "body": "ما هي إدارة مستوى الخدمة؟\nإدارة مستوى الخدمة (Service Level Management) من ممارسات إدارة الخدمات في ITIL 4. هدفها وضع أهداف واضحة مبنية على احتياجات العمل لمستويات الخدمة، والتأكد أن تقديم الخدمة يُقاس ويُراقَب ويُدار مقابل هذه الأهداف.\n\nثلاثة أنواع من الاتفاقيات\n• SLA (اتفاقية مستوى الخدمة): اتفاق موثّق بين مزوّد الخدمة والعميل، مثل: «البريد الإلكتروني متاح 99.5% شهريًا، والأعطال الحرجة يُستجاب لها خلال 30 دقيقة».\n• OLA (اتفاقية مستوى التشغيل): التزام داخلي بين فرق تقنية المعلومات نفسها، مثل التزام فريق الشبكات تجاه مكتب الخدمة.\n• UC (العقد الداعم / Underpinning Contract): مثل OLA لكن مع مورّد خارجي، ويحدد ما يجب أن يقدّمه، مثل عقد مزوّد الإنترنت أو صيانة الخوادم.\nالقاعدة الذهبية: لا تَعِد العميل في SLA بما لا تضمنه الـOLA والعقود الداعمة تحتها.\n\nمؤشرات قياس شائعة\n• نسبة تحقيق SLA (SLA achievement rate).\n• عدد مرات خرق SLA واتجاهها شهريًا.\n• متوسط زمن استعادة الخدمة MTRS، وزمن الاستجابة الأولى.\n• رضا المستخدم بعد حل التذكرة.\n\n«تأثير البطيخة» (Watermelon effect)\nلوحة مؤشرات خضراء من الخارج وحمراء من الداخل: كل الأرقام تحقق الهدف، لكن المستخدمين غير راضين. السبب غالبًا أن المؤشرات تقيس شيئًا تقنيًا (الخادم يعمل) لا تجربة المستخدم (النظام بطيء جدًا). العلاج: أضف قياس الرضا والملاحظات، واجتمع بالعميل دوريًا لمراجعة الخدمة.\n\nعلاقتها بإدارة الموردين\nإدارة الموردين (Supplier Management) ممارسة أخرى في ITIL 4 تضمن إدارة الموردين وأدائهم بما يدعم تقديم خدمة جيدة. عمليًا: اربط شروط العقد بأهداف SLA، وراجع أداء المورّد شهريًا، ووثّق الغرامات أو الحوافز.\n\nمثال من فندق في مسقط\nنظام الحجز يتعطل عند الذروة. تقرير المورّد يقول «متاح 99.9%» لكن الأعطال تحدث وقت دخول النزلاء تحديدًا. يطلب مدير IT إضافة هدف لزمن الاستجابة في ساعات الذروة إلى العقد، ومراجعة شهرية مع المورّد.",
+   "quiz": [
+    {
+     "q": "ما الفرق الأساسي بين OLA والعقد الداعم (UC)؟",
+     "o": [
+      "OLA مع العميل وUC مع الإدارة العليا",
+      "OLA بين فرق داخلية وUC مع مورّد خارجي",
+      "لا فرق بينهما",
+      "OLA للأجهزة وUC للبرامج"
+     ],
+     "a": 1,
+     "x": "OLA التزام داخلي بين فرق تقنية المعلومات، والعقد الداعم يحدد ما يجب أن يقدّمه مورّد خارجي.",
+     "en": {
+      "q": "What is the main difference between an OLA and an underpinning contract (UC)?",
+      "o": [
+       "An OLA is with the customer and a UC is with top management",
+       "An OLA is between internal teams and a UC is with an external supplier",
+       "There is no difference",
+       "An OLA is for hardware and a UC is for software"
+      ],
+      "x": "An OLA is an internal commitment between IT teams; an underpinning contract defines what an external supplier must deliver."
+     }
+    },
+    {
+     "q": "لوحة SLA كلها خضراء لكن شكاوى المستخدمين في ازدياد. ماذا يُسمى هذا؟",
+     "o": [
+      "تأثير البطيخة",
+      "خرق SLA",
+      "التصعيد الوظيفي",
+      "إدارة التغيير"
+     ],
+     "a": 0,
+     "x": "«تأثير البطيخة»: أخضر من الخارج وأحمر من الداخل؛ المؤشرات تحقق الهدف لكن تجربة المستخدم سيئة.",
+     "en": {
+      "q": "The SLA dashboard is all green, but user complaints are rising. What is this called?",
+      "o": [
+       "The watermelon effect",
+       "An SLA breach",
+       "Functional escalation",
+       "Change management"
+      ],
+      "x": "The watermelon effect: green outside, red inside; metrics meet targets but the user experience is poor."
+     }
+    },
+    {
+     "q": "تريد أن تَعِد العميل باستعادة خدمة الإنترنت خلال 4 ساعات. ما الذي يجب التأكد منه أولًا؟",
+     "o": [
+      "أن لوحة المؤشرات ملونة",
+      "أن عقد مزوّد الإنترنت يضمن إصلاحًا خلال مدة أقل من 4 ساعات",
+      "أن العميل لن يقرأ العقد",
+      "أن فريق المبيعات وافق"
+     ],
+     "a": 1,
+     "x": "SLA لا يكون موثوقًا إلا إذا كانت الـOLA والعقود الداعمة تحته قادرة على تحقيق الوعد.",
+     "en": {
+      "q": "You want to promise the customer that internet service is restored within 4 hours. What must you check first?",
+      "o": [
+       "That the dashboard is colourful",
+       "That the internet provider's contract guarantees a fix in less than 4 hours",
+       "That the customer will not read the contract",
+       "That the sales team agreed"
+      ],
+      "x": "An SLA is only credible if the OLAs and underpinning contracts beneath it can deliver the promise."
+     }
+    }
+   ],
+   "interview": [
+    {
+     "q": "ما الفرق بين SLA وOLA؟",
+     "a": "SLA اتفاق مع العميل يحدد مستوى الخدمة المتوقع مثل التوافر وزمن الاستجابة. OLA اتفاق داخلي بين فرق تقنية المعلومات يدعم تحقيق SLA. وأتأكد دائمًا أن أهداف OLA والعقود مع الموردين أقوى من وعد SLA.",
+     "en": {
+      "q": "What is the difference between an SLA and an OLA?",
+      "a": "An SLA is an agreement with the customer that sets the expected service level, such as availability and response time. An OLA is an internal agreement between IT teams that supports the SLA. I always make sure OLA targets and supplier contracts are stronger than the SLA promise."
+     }
+    },
+    {
+     "q": "كيف تتعامل مع مورّد يخرق SLA بشكل متكرر؟",
+     "a": "أجمع الأدلة من التقارير والتذاكر، ثم أعقد اجتماع مراجعة مع المورّد لتحليل السبب وخطة تحسين بمواعيد واضحة. أطبّق بنود العقد مثل الغرامات إن لزم، وإن استمر الأداء الضعيف أرفع الأمر للإدارة مع خيارات بديلة.",
+     "en": {
+      "q": "How do you deal with a supplier who repeatedly breaches the SLA?",
+      "a": "I collect evidence from reports and tickets, then hold a review meeting with the supplier to analyse the cause and agree an improvement plan with clear dates. I apply contract terms such as penalties if needed, and if poor performance continues I escalate to management with alternative options."
+     }
+    },
+    {
+     "q": "كيف تعرف أن الخدمة جيدة فعلًا وليس فقط على الورق؟",
+     "a": "لا أكتفي بمؤشرات التوافر؛ أضيف قياس رضا المستخدم بعد حل التذاكر، وأتابع اتجاه الشكاوى، وأجتمع بممثلي الأقسام دوريًا. بهذا أتجنب «تأثير البطيخة» حيث تكون الأرقام خضراء والمستخدمون غير راضين.",
+     "en": {
+      "q": "How do you know a service is really good, not just on paper?",
+      "a": "I don't rely only on availability metrics; I add user satisfaction after tickets are resolved, track the complaint trend, and meet department representatives regularly. This avoids the watermelon effect, where numbers are green but users are unhappy."
+     }
+    }
+   ],
+   "sources": [
+    {
+     "title": "PeopleCert – ITIL 4 Practitioner: Service Level Management",
+     "url": "https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/itil-1/itil-4-practitioner-service-level-management-3867"
+    },
+    {
+     "title": "AXELOS – ITIL 4 Practitioner: Service Level Management",
+     "url": "https://axelos.com/certifications/itil-service-management/itil-practices-manager/itil-4-specialist-collaborate-assure-and-improve/itil-4-practitioner-service-level-management"
+    }
+   ]
   }
  ],
  "resources": [
@@ -5628,6 +5848,11 @@
    "date": "2026-12-24",
    "text": "التسويف يزداد حين نقيس أنفسنا بمن سبقونا ونشعر أننا متأخرون. لا تقارن بدايتك بنهاية غيرك؛ قارن نفسك اليوم بنفسك أمس، وكل طلب ترسله يقرّبك خطوة.",
    "action": "اكتب الآن ثلاث مهارات أو إنجازات حقيقية من عملك السابق في رأس سيرتك الذاتية (ملخص مهني من 3 أسطر)، ثم أرسلها مع طلب واحد على الأقل من وظائف اليوم."
+  },
+  {
+   "date": "2026-12-25",
+   "text": "أيام العطلات والمناسبات تغري بتأجيل كل شيء إلى «بعد الإجازة»، لكن كثيرًا من الإعلانات المنشورة هذا الأسبوع تُغلق قبل نهاية الشهر. عشرون دقيقة اليوم تكفي لتبقى في السباق.",
+   "action": "افتح وظائف اليوم واختر إعلانًا واحدًا له موعد إغلاق قريب، وأرسل طلبك قبل الظهر مع سطر في رسالتك يذكر المسمى الوظيفي بالضبط."
   }
  ]
 }
