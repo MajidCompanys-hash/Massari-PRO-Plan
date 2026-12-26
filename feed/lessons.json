@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T03:01:08Z",
+ "updatedAt": "2026-12-26T02:58:20Z",
  "lessons": [
   {
    "id": "it-001",
@@ -5716,6 +5716,226 @@
      "url": "https://axelos.com/certifications/itil-service-management/itil-practices-manager/itil-4-specialist-collaborate-assure-and-improve/itil-4-practitioner-service-level-management"
     }
    ]
+  },
+  {
+   "id": "en-20261226",
+   "date": "2026-12-26",
+   "track": "en",
+   "level": "B1",
+   "topic": "Countable and uncountable nouns",
+   "title": "أسماء لا تُجمع بالإنجليزية: information وadvice وequipment، ولماذا نقول some information لا informations",
+   "summary": "خطأ شائع جدًا في رسائل العمل: جمع الأسماء غير المعدودة أو وضع a قبلها، وكيف تصححه بـ some وa lot of وa piece of.",
+   "simple": "في العربية نقول «معلومات» و«نصائح» و«معدات» بالجمع، لكن في الإنجليزية هذه الكلمات «كتلة واحدة» مثل الماء أو الأرز: لا تُعدّ ولا تُجمع. فكما لا تقول «three waters»، لا تقول «informations». إذا أردت العدد فاستخدم كلمة تعدّها، مثل a piece of advice أو two items of equipment.",
+   "body": "ما هو الاسم غير المعدود؟\nالأسماء غير المعدودة (uncountable nouns) لا نعدّها: لا نضع قبلها a/an، ولا نضيف لها s للجمع، ويأتي بعدها فعل مفرد.\nأمثلة يكثر استخدامها في العمل: information, advice, money, furniture, luggage, equipment, feedback, news, software, hardware, research, work.\n\nالقواعد الأساسية\n• لا a/an: ✗ an information ← ✓ some information / a piece of information\n• لا جمع: ✗ advices ← ✓ some advice / two pieces of advice\n• الفعل مفرد: ✓ The information is correct. ✓ The equipment has arrived. ✓ The news is good.\n• في الجملة المثبتة: some أو a lot of: We received a lot of feedback from customers.\n• في النفي والسؤال: any وmuch: We don't have much time. Is there any new information?\n• للسؤال عن الكمية: How much (لا How many): How much equipment do we need?\n\nكيف نعدّها؟\nنستخدم كلمة معدودة قبلها:\n• a piece of advice / information / software / equipment\n• an item of news\n• two laptops (بدل two hardwares)\n\nأمثلة من الدعم الفني والمبيعات\n• Could you send me more information about the package?\n• The new network equipment is installed in the server room.\n• Thank you for your feedback. It is very useful.\n• Our software helps you manage stock.\n\nأخطاء شائعة وتصحيحها\n✗ Please find the informations attached. ← ✓ Please find the information attached.\n✗ Thank you for your advices. ← ✓ Thank you for your advice.\n✗ We sell IT equipments. ← ✓ We sell IT equipment.\n✗ The news are good. ← ✓ The news is good.\n✗ How many money is the license? ← ✓ How much is the license?\n✗ I have a good news. ← ✓ I have some good news.\n\nنصيحة عملية\nقبل إرسال أي بريد بالإنجليزية ابحث عن الكلمات information وadvice وequipment وfeedback وsoftware، وتأكد أنه لا توجد s في آخرها ولا a قبلها.",
+   "quiz": [
+    {
+     "q": "Choose the correct sentence:",
+     "o": [
+      "Please find the informations attached.",
+      "Please find an information attached.",
+      "Please find the information attached.",
+      "Please find the informations are attached."
+     ],
+     "a": 2,
+     "x": "Information is uncountable: no plural -s and no a/an.",
+     "ar": {
+      "q": "اختر الجملة الصحيحة:",
+      "o": [
+       "Please find the informations attached.",
+       "Please find an information attached.",
+       "Please find the information attached.",
+       "Please find the informations are attached."
+      ],
+      "x": "كلمة information غير معدودة: لا تُجمع بـ s ولا يسبقها a/an."
+     }
+    },
+    {
+     "q": "Complete: \"How ___ equipment do we need for the new branch?\"",
+     "o": [
+      "many",
+      "much",
+      "a",
+      "few"
+     ],
+     "a": 1,
+     "x": "Equipment is uncountable, so we ask with how much.",
+     "ar": {
+      "q": "أكمل: \"How ___ equipment do we need for the new branch?\"",
+      "o": [
+       "many",
+       "much",
+       "a",
+       "few"
+      ],
+      "x": "equipment غير معدودة، لذلك نسأل بـ how much."
+     }
+    },
+    {
+     "q": "Which is the correct way to say «نصيحتان»?",
+     "o": [
+      "two advices",
+      "two advice",
+      "two pieces of advice",
+      "two advises"
+     ],
+     "a": 2,
+     "x": "We count uncountable nouns with a unit word such as pieces of.",
+     "ar": {
+      "q": "ما الطريقة الصحيحة لقول «نصيحتان»؟",
+      "o": [
+       "two advices",
+       "two advice",
+       "two pieces of advice",
+       "two advises"
+      ],
+      "x": "نعدّ الأسماء غير المعدودة بكلمة وحدة مثل pieces of."
+     }
+    }
+   ],
+   "interview": [
+    {
+     "q": "Can you give us some information about your last role?",
+     "a": "Of course. I worked as an IT support specialist for three years. I handled a lot of user requests and installed new network equipment in two branches.",
+     "ar": {
+      "q": "هل يمكنك أن تعطينا بعض المعلومات عن وظيفتك الأخيرة؟",
+      "a": "بالتأكيد. عملت أخصائي دعم فني ثلاث سنوات، وتعاملت مع عدد كبير من طلبات المستخدمين، وركّبت معدات شبكات جديدة في فرعين."
+     }
+    },
+    {
+     "q": "How do you deal with negative feedback from a customer?",
+     "a": "I listen carefully and thank the customer for the feedback. Then I check the facts, offer a solution and follow up to make sure the problem is solved.",
+     "ar": {
+      "q": "كيف تتعامل مع الملاحظات السلبية من العميل؟",
+      "a": "أستمع بانتباه وأشكر العميل على ملاحظاته، ثم أتحقق من الوقائع وأقترح حلًا وأتابع لأتأكد من حل المشكلة."
+     }
+    },
+    {
+     "q": "What advice would you give a new member of the sales team?",
+     "a": "My main piece of advice is to know the product well and to listen more than you talk. Good information about the customer's needs helps you close the deal.",
+     "ar": {
+      "q": "ما النصيحة التي تقدّمها لعضو جديد في فريق المبيعات؟",
+      "a": "نصيحتي الأهم أن يعرف المنتج جيدًا وأن يستمع أكثر مما يتكلم؛ فالمعلومات الجيدة عن احتياجات العميل تساعده على إتمام الصفقة."
+     }
+    }
+   ],
+   "sources": [
+    {
+     "title": "British Council LearnEnglish – Nouns: countable and uncountable",
+     "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2/nouns-countable-uncountable"
+    }
+   ]
+  },
+  {
+   "id": "it-20261226",
+   "date": "2026-12-26",
+   "track": "it",
+   "level": "متوسط",
+   "topic": "التفاوض في مبيعات B2B",
+   "title": "التفاوض في مبيعات الشركات (B2B): البديل الأفضل BATNA ونقطة الانسحاب ومنطقة الاتفاق الممكن ZOPA",
+   "summary": "مهارة التفاوض مطلوبة في 9 من الوظائف الأخيرة: كيف تعرف قوتك قبل الجلوس مع العميل، ومتى تقبل ومتى تنسحب.",
+   "simple": "تخيّل أنك تبيع سيارتك المستعملة في سوق مسقط، وعندك عرض مكتوب من معرض بـ 3,000 ريال. هذا العرض هو «بديلك الأفضل» (BATNA): لن تقبل من أي مشترٍ أقل منه. وإذا كان المشتري مستعدًا لدفع حتى 3,400، فالمسافة بين 3,000 و3,400 هي «منطقة الاتفاق الممكن» (ZOPA). من يعرف بديله قبل التفاوض لا يخاف ولا يتنازل بلا سبب.",
+   "body": "لماذا هذا الدرس؟\nإعلانات مديري المبيعات وتطوير الأعمال في عُمان تطلب «التفاوض التجاري» مع إدارة الحسابات الرئيسية والمناقصات. الفكرة الأساسية تأتي من مشروع هارفارد للتفاوض وكتاب Getting to Yes لروجر فيشر وويليام يوري وبروس باتون.\n\nثلاثة مفاهيم يجب أن تعرفها\n• BATNA (أفضل بديل لاتفاق تفاوضي): ما ستفعله إن لم تصل إلى اتفاق. مثال: عميل آخر جاهز يشتري الكمية نفسها، أو أن يبقى المشتري على مورّده الحالي.\n• نقطة الانسحاب (Reservation point / Walk-away point): أسوأ شروط تقبلها؛ تحددها من خلال تحليل BATNA.\n• ZOPA (منطقة الاتفاق الممكن): المساحة التي تتداخل فيها نقطة انسحابك مع نقطة انسحاب الطرف الآخر. إن لم يوجد تداخل فلا توجد ZOPA، والأفضل للطرفين الذهاب إلى بدائلهما.\n\nمثال رقمي\nأنت تبيع رخص برنامج لشركة في صحار. أقل سعر تقبله شركتك 18,000 ريال سنويًا، والعميل ميزانيته القصوى 21,000. منطقة الاتفاق: 18,000 – 21,000. لو كانت ميزانيته 16,000 فقط فلا توجد ZOPA في السعر وحده، وقد تبحث عن حل آخر مثل تقليل عدد الرخص.\n\nخطوات التحضير قبل الاجتماع\n• حدّد بدائل واقعية لا افتراضية، واختر أقواها.\n• قارن العروض على أساس متكافئ: السعر مع الدعم والضمان ومدة التنفيذ، لا السعر وحده.\n• قدّر بديل العميل: ماذا سيفعل إن لم يشترِ منك؟\n• أضف بنودًا غير السعر إلى الطاولة: مدة العقد، التدريب، شروط الدفع، مستوى الخدمة SLA.\n• أعد تقييم بديلك كلما ظهرت معلومات جديدة أثناء التفاوض.\n\nأخطاء شائعة\n• الدخول إلى الاجتماع دون معرفة نقطة الانسحاب، فتتنازل تحت الضغط.\n• الخلط بين السعر المستهدف ونقطة الانسحاب.\n• التركيز على المواقف («أريد خصم 20%») بدل المصالح («أحتاج أن يبقى المشروع ضمن ميزانية الربع الأول»).",
+   "quiz": [
+    {
+     "q": "ماذا يعني BATNA؟",
+     "o": [
+      "أعلى سعر يطلبه البائع",
+      "ما ستفعله إن لم تصل إلى اتفاق مع الطرف الآخر",
+      "نسبة الخصم المسموح بها",
+      "العقد النهائي الموقّع"
+     ],
+     "a": 1,
+     "x": "BATNA هو أفضل بديل لاتفاق تفاوضي، أي ما ستفعله إذا لم يتم الاتفاق.",
+     "en": {
+      "q": "What does BATNA mean?",
+      "o": [
+       "The highest price the seller asks for",
+       "What you will do if you do not reach an agreement with the other side",
+       "The allowed discount percentage",
+       "The final signed contract"
+      ],
+      "x": "BATNA is the Best Alternative to a Negotiated Agreement: what you will do if no deal is reached."
+     }
+    },
+    {
+     "q": "أقل سعر تقبله 18,000 ريال، وأقصى ميزانية للعميل 21,000. ما منطقة الاتفاق الممكن (ZOPA)؟",
+     "o": [
+      "من 0 إلى 18,000",
+      "من 18,000 إلى 21,000",
+      "أكثر من 21,000",
+      "لا توجد منطقة اتفاق"
+     ],
+     "a": 1,
+     "x": "ZOPA هي المساحة التي تتداخل فيها نقطتا الانسحاب: من 18,000 إلى 21,000.",
+     "en": {
+      "q": "Your lowest acceptable price is OMR 18,000 and the customer's maximum budget is OMR 21,000. What is the ZOPA?",
+      "o": [
+       "From 0 to 18,000",
+       "From 18,000 to 21,000",
+       "More than 21,000",
+       "There is no ZOPA"
+      ],
+      "x": "The ZOPA is the overlap between the two reservation points: 18,000 to 21,000."
+     }
+    },
+    {
+     "q": "عرض منافس أرخص بنسبة 30% يبدو بديلًا قويًا. ما أول ما يجب فعله؟",
+     "o": [
+      "قبوله فورًا",
+      "مقارنته بعرضك على أساس متكافئ يشمل الدعم والضمان ونطاق الخدمة",
+      "تجاهله تمامًا",
+      "رفع سعرك"
+     ],
+     "a": 1,
+     "x": "البديل يقيَّم بمقارنة متكافئة؛ قد يكون العرض الأرخص أقل في التغطية أو الخدمة.",
+     "en": {
+      "q": "A competitor's offer that is 30% cheaper looks like a strong alternative. What should you do first?",
+      "o": [
+       "Accept it immediately",
+       "Compare it with your offer on equivalent terms, including support, warranty and scope",
+       "Ignore it completely",
+       "Raise your price"
+      ],
+      "x": "An alternative must be compared on equivalent terms; a cheaper offer may include less coverage or service."
+     }
+    }
+   ],
+   "interview": [
+    {
+     "q": "كيف تستعد لاجتماع تفاوض مع عميل كبير؟",
+     "a": "أحدد بديلي الأفضل ونقطة الانسحاب قبل الاجتماع، وأقدّر بديل العميل وميزانيته. ثم أجهّز بنودًا غير السعر مثل مدة العقد والتدريب وشروط الدفع لأقدّم قيمة بدل الخصم المباشر.",
+     "en": {
+      "q": "How do you prepare for a negotiation meeting with a key customer?",
+      "a": "I define my BATNA and walk-away point before the meeting and estimate the customer's alternative and budget. I also prepare non-price items such as contract length, training and payment terms, so I can offer value instead of a direct discount."
+     }
+    },
+    {
+     "q": "العميل يطلب خصمًا كبيرًا لا تستطيع تقديمه. ماذا تفعل؟",
+     "a": "أسأل عن السبب الحقيقي خلف الطلب، مثل حدود الميزانية أو توقيتها. ثم أقترح بدائل كتقسيم الدفعات أو تقليل النطاق أو عقد أطول مقابل سعر أفضل، ولا أنزل عن نقطة الانسحاب.",
+     "en": {
+      "q": "The customer asks for a large discount you cannot give. What do you do?",
+      "a": "I ask about the real reason behind the request, such as budget limits or timing. Then I propose alternatives like staged payments, a reduced scope or a longer contract for a better price, without going below my walk-away point."
+     }
+    },
+    {
+     "q": "متى تنسحب من صفقة؟",
+     "a": "عندما لا توجد منطقة اتفاق ممكنة، أي أن أفضل ما يعرضه العميل أسوأ من بديلي الأفضل. الانسحاب المهذب مع إبقاء العلاقة جيدة أفضل من صفقة خاسرة.",
+     "en": {
+      "q": "When do you walk away from a deal?",
+      "a": "When there is no ZOPA, meaning the customer's best offer is worse than my BATNA. A polite walk-away that keeps the relationship good is better than a losing deal."
+     }
+    }
+   ],
+   "sources": [
+    {
+     "title": "Harvard PON – How to Find the ZOPA in Business Negotiations",
+     "url": "https://www.pon.harvard.edu/daily/business-negotiations/how-to-find-the-zopa-in-business-negotiations/"
+    },
+    {
+     "title": "Harvard PON – What is BATNA? How to Find Your Best Alternative to a Negotiated Agreement",
+     "url": "https://www.pon.harvard.edu/daily/batna/translate-your-batna-to-the-current-deal/"
+    }
+   ]
   }
  ],
  "resources": [
@@ -5853,6 +6073,11 @@
    "date": "2026-12-25",
    "text": "أيام العطلات والمناسبات تغري بتأجيل كل شيء إلى «بعد الإجازة»، لكن كثيرًا من الإعلانات المنشورة هذا الأسبوع تُغلق قبل نهاية الشهر. عشرون دقيقة اليوم تكفي لتبقى في السباق.",
    "action": "افتح وظائف اليوم واختر إعلانًا واحدًا له موعد إغلاق قريب، وأرسل طلبك قبل الظهر مع سطر في رسالتك يذكر المسمى الوظيفي بالضبط."
+  },
+  {
+   "date": "2026-12-26",
+   "text": "بعض الإعلانات تُغلق في اليوم التالي لنشرها، وإعلان أوتك اليوم مثال على ذلك. السبت ليس يوم راحة من الفرص؛ ساعة واحدة صباحًا قد تكون الفرق بين التقديم وفواتها.",
+   "action": "قبل الظهر، افتح إعلانًا واحدًا آخر موعده اليوم أو غدًا، وأكمل التسجيل في بوابة الشركة وارفع سيرتك الذاتية حتى لو لم تكن رسالة التقديم مثالية."
   }
  ]
 }
